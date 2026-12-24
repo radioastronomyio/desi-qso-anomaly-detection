@@ -96,3 +96,5 @@ dqad_audit/
 - [full_metrics.py](full_metrics.py) · fixed peers, list checks and C0.
 
 - [full_summary.py](full_summary.py) · paired effects with conditional intervals.
+
+- [full_atlas.py](full_atlas.py) · local review panels, controls and disagreement summaries.
