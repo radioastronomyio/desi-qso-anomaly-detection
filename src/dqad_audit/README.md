@@ -80,3 +80,5 @@ dqad_audit/
 | [01_file_inventory.py](../../scripts/01_file_inventory.py) | First consumer of this package |
 
 - [full_keys.py](full_keys.py) · W2 fixed contract and exact rank order.
+
+- [full_manifest.py](full_manifest.py) · W2 exclusion and tile assignment.
