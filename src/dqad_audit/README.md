@@ -82,3 +82,8 @@ dqad_audit/
 - [full_keys.py](full_keys.py) · W2 fixed contract and exact rank order.
 
 - [full_manifest.py](full_manifest.py) · W2 exclusion and tile assignment.
+
+- [full_cache.py](full_cache.py) · selected offsets and immutable grids.
+- [full_watch.py](full_watch.py) · Linux resource sampling.
+
+- [full_fit.py](full_fit.py) · disjoint PCA, calibration and projection replay.
