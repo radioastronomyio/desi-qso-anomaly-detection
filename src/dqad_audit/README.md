@@ -89,3 +89,10 @@ dqad_audit/
 - [full_fit.py](full_fit.py) · disjoint PCA, calibration and projection replay.
 
 - [full_rank.py](full_rank.py) · sealed rank tables, shuffle and tie audits.
+
+- [full_injections.py](full_injections.py) · 40 separate tile groups with shared matched-noise copies.
+- [full_rho.py](full_rho.py) · conditional tile uncertainty.
+
+- [full_metrics.py](full_metrics.py) · fixed peers, list checks and C0.
+
+- [full_summary.py](full_summary.py) · paired effects with conditional intervals.
