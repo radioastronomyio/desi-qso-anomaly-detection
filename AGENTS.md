@@ -8,12 +8,12 @@ Entry point for AI coding agents working on this repository.
 **Repository:** https://github.com/radioastronomyio/desi-qso-anomaly-detection
 **Purpose:** Systematic discovery of statistically anomalous quasar spectra in DESI DR1 using unsupervised machine learning. Consumes the Analysis-Ready Dataset built by [desi-cosmic-void-galaxies](https://github.com/radioastronomyio/desi-cosmic-void-galaxies) to identify rare physical states, unknown object classes, and unexpected phenomena across ~1.6 million QSO spectra.
 
-**Status:** Active. Stage 0 (spectral manifest audit) complete; next is the experimental loader implementing the measured corpus contract, then anomaly modeling.
+**Status:** Active. Stage 0 and the experimental loader are complete. W2 scoring uses the pinned development split.
 
 ## Current State
 
-**Phase:** Stage 0 (spectral manifest audit) complete. Next: the experimental loader implementing the measured corpus contract (arm merge policy per the findings report), then anomaly modeling.
-**Date:** August 2026
+**Phase:** W2 scoring comparison. The 192 reference rows are reserved for Gate 0 baseline replay only. No full-population release.
+**Date:** December 2026
 
 ### Prerequisites Before Work Begins
 
@@ -38,9 +38,9 @@ None. This repo is no longer blocked on upstream ARD Tier 2 compute; the corpus 
 
 ## Execution Environment
 
-**Primary execution:** ML01 (`/opt/agents/repos-archive/desi-qso-anomaly-detection/`)
-**Agent runtime:** OpenCode (global config at `~/.config/opencode/opencode.json`)
-**Session management:** aoe (Agent of Empires)
+**Primary execution:** ML01 CPU in a verified run directory under `/mnt/nvme01/dqad/`. Git and coordination on ml01a.
+**Agent runtime:** Codex Desktop in chat for W2, with ML01 shared Python.
+**Session management:** W2 dispatch evidence and central worklog on ml01a.
 **Strategic work:** Claude.ai Projects
 **Agentic coding:** Claude Code, OpenCode
 

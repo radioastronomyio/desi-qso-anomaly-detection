@@ -23,6 +23,7 @@ Project documentation for DESI QSO Anomaly Detection. Reference material, infras
 ```
 docs/
 ├── data-science-infrastructure.md  # Cluster resources reference
+├── experiments/                   # W2 scoring and recovery
 ├── documentation-standards/        # Templates for project docs
 │   └── README.md
 └── README.md                       # This file
@@ -42,6 +43,7 @@ docs/
 
 | Directory | Description |
 |-----------|-------------|
+| [experiments/](experiments/README.md) | W2 scoring, controls and decision tables |
 | [documentation-standards/](documentation-standards/README.md) | README, KB, and script header templates |
 
 ---

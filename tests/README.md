@@ -42,6 +42,11 @@ tests/
 
 | File | Description | Status |
 |------|-------------|--------|
+| [test_w2_design.py](test_w2_design.py) | Fold leakage and assignment | W2 scoring study |
+| [test_w2_scores.py](test_w2_scores.py) | Score parity and synthetic variance | W2 scoring study |
+| [test_w2_recovery.py](test_w2_recovery.py) | Signal profiles and noise propagation | W2 scoring study |
+| [test_w2_controls.py](test_w2_controls.py) | Ranks, control limits and label shuffling | W2 scoring study |
+| [test_w2_statistics.py](test_w2_statistics.py) | Bootstrap and tile swaps | W2 scoring study |
 | [conftest.py](conftest.py) | make_qso_table builder mirroring the measured corpus schema | Active |
 | [test_parsing.py](test_parsing.py) | Claim parsing, tile id zero padding, sorted discovery | Active |
 | [test_schema.py](test_schema.py) | serialize_schema, columns_dtypes, schema_diff cases | Active |

@@ -36,6 +36,7 @@ scripts/
 
 | File | Description | Status |
 |------|-------------|--------|
+| [07_w2_scoring.py](07_w2_scoring.py) | Reference and development stages in the [W2 reproduction index](../docs/experiments/2026-10-05-w2-scoring/README.md) | W2 scoring study |
 | [01_file_inventory.py](01_file_inventory.py) | Parallel, checkpointed scan of all corpus Parquet files; emits inventory.parquet, target_ids.parquet, reference_schema.json, corpus_snapshot.parquet, inventory_summary.json | Active |
 | [02_identity_duplication.py](02_identity_duplication.py) | Archive-wide analysis of work/target_ids.parquet (totals, repeat-count distribution, within/cross-tile split, rates, DR1 population gap with converter filter quotes, holdout verdict); emits identity_summary.json | Active |
 | [03_array_contract_audit.py](03_array_contract_audit.py) | Sampled audit of array contracts (alignment, monotonicity, arm overlaps, duplicate/near-duplicate wavelengths, ivar sanity, mask inventory, wavelength limits; deterministic seed-20260815 stride sampling); emits array_audit.parquet, array_audit_summary.json | Active |

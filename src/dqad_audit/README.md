@@ -32,6 +32,13 @@ dqad_audit/
 
 | File | Description | Status |
 |------|-------------|--------|
+| [w2_integrity.py](w2_integrity.py) | Reference hashes and ordered corpus inventories | W2 scoring study |
+| [w2_replay.py](w2_replay.py) | Original baseline and training-only export | W2 scoring study |
+| [w2_design.py](w2_design.py) | Frozen plan, tile assignments and fit boundaries | W2 scoring study |
+| [w2_scores.py](w2_scores.py) | Nested fits and V0–V3 scores | W2 scoring study |
+| [w2_recovery.py](w2_recovery.py) | Paired noise and signal controls | W2 scoring study |
+| [w2_controls.py](w2_controls.py) | Shuffled labels and peer ranks | W2 scoring study |
+| [w2_statistics.py](w2_statistics.py) | Tile bootstrap, paired contrasts and aggregate tables | W2 scoring study |
 | [__init__.py](__init__.py) | Corpus discovery, tile/claim parsing, row_uid, schema diff, chunk planning, part IO + resume, snapshot writer, scan_file/scan_chunk, identity/duplication analysis | Active |
 
 ---
