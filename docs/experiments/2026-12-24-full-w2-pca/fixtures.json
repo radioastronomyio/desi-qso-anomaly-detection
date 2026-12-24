@@ -1,0 +1,32 @@
+{
+  "tail_descending_ids": [
+    2,
+    0,
+    3,
+    1
+  ],
+  "primary_ties": 4,
+  "blend_parity_cases": 3125,
+  "reverse_invariant": true,
+  "intersection_union_supplement": [
+    [
+      100,
+      100,
+      125
+    ],
+    [
+      63,
+      137,
+      125
+    ],
+    [
+      0,
+      200,
+      125
+    ]
+  ],
+  "identity_mutations_rejected": 2,
+  "core_injection_copies": 149760,
+  "stress_copies": 345600,
+  "total_copy_evaluations": 495360
+}

@@ -78,3 +78,5 @@ dqad_audit/
 |----------|--------------|
 | [Parent](../README.md) | src/ package root |
 | [01_file_inventory.py](../../scripts/01_file_inventory.py) | First consumer of this package |
+
+- [full_keys.py](full_keys.py) · W2 fixed contract and exact rank order.

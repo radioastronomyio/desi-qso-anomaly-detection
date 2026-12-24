@@ -1,0 +1,64 @@
+{
+  "before_quality_rows": 144331,
+  "core": 105664,
+  "folds": [
+    {
+      "cal": 21133,
+      "eval_core": 21133,
+      "eval_tiles": 1434,
+      "eval_total": 28867,
+      "fit": 63398,
+      "fold": 0,
+      "score_only": 7734,
+      "score_only_tiles": 391
+    },
+    {
+      "cal": 21133,
+      "eval_core": 21133,
+      "eval_tiles": 1434,
+      "eval_total": 28867,
+      "fit": 63398,
+      "fold": 1,
+      "score_only": 7734,
+      "score_only_tiles": 391
+    },
+    {
+      "cal": 21133,
+      "eval_core": 21133,
+      "eval_tiles": 1435,
+      "eval_total": 28866,
+      "fit": 63398,
+      "fold": 2,
+      "score_only": 7733,
+      "score_only_tiles": 390
+    },
+    {
+      "cal": 21132,
+      "eval_core": 21133,
+      "eval_tiles": 1435,
+      "eval_total": 28866,
+      "fit": 63399,
+      "fold": 3,
+      "score_only": 7733,
+      "score_only_tiles": 391
+    },
+    {
+      "cal": 21133,
+      "eval_core": 21132,
+      "eval_tiles": 1434,
+      "eval_total": 28865,
+      "fit": 63399,
+      "fold": 4,
+      "score_only": 7733,
+      "score_only_tiles": 391
+    }
+  ],
+  "largest_centered_matrix_bytes": 268811760,
+  "paired_copies": 149760,
+  "panel_rows": 5760,
+  "per_mode_slots": 280,
+  "rankable_before_quality": 143586,
+  "score_only": 38667,
+  "tile_schedule_sha256": "048e7d0e7506a9c1b259ca2e74f5f49359f2331e4e11925815b5e3981f136538",
+  "tiles": 9126
+}

@@ -1,0 +1,15 @@
+profile,trial,family,position_or_direction,band
+trough,original,trough,1508,in
+emission,original,emission,1909,in
+doublet,original,doublet,2796/2803,in
+slope,original,slope,red,in
+trough-16,stress,trough,1492,in
+trough16,stress,trough,1524,in
+emission-12,stress,emission,1897,in
+emission12,stress,emission,1921,in
+doublet-8,stress,doublet,2788/2795,in
+doublet8,stress,doublet,2804/2811,in
+smooth,stress,trough,1508,in
+new_emission_2250,stress,emission,2250,out
+new_trough_2400,stress,trough,2400,out
+reverse,stress,slope,blue,out

@@ -54,3 +54,5 @@ docs/
 |----------|--------------|
 | [Project Root](../README.md) | Parent |
 | [Upstream ARD Schema](https://github.com/radioastronomyio/desi-cosmic-void-galaxies/blob/main/docs/ARD-SCHEMA-v2.md) | Data specifications |
+
+- [Full W2 PCA](experiments/2026-12-24-full-w2-pca/README.md) · five rotations, two rankings.
