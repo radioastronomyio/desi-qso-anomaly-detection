@@ -66,6 +66,10 @@ def standardized(ref, v):
 
 def exact(df, drop=None, unit=None):
     """Integer multiples of 1/(8*unit). Python integers avoid silent overflow."""
+    for c in CHANNELS:
+        for key in ("u" + c, "n" + c):
+            col = df[key].to_numpy()
+            require(np.isfinite(col).all() and np.all(col == col.astype(np.int64)), "noninteger cdf")
     if unit is None:
         unit = lcm(2, *(int(i) for c in CHANNELS for i in np.unique(df["n" + c])))
 
@@ -79,7 +83,7 @@ def exact(df, drop=None, unit=None):
         for n in np.unique(den):
             require(unit % int(n) == 0, "incompatible denominator")
             mask = den == n
-            out[mask] = num[mask].astype(object) * (unit // int(n))
+            out[mask] = num[mask].astype(np.int64).astype(object) * (unit // int(n))
         return out
 
     v, t, e, d, r = map(scaled, CHANNELS)
@@ -88,7 +92,7 @@ def exact(df, drop=None, unit=None):
 
 def fraction_key(vals):
     v, t, e, d, r = [Fraction(int(u), int(n)) for u, n in zip(vals[::2], vals[1::2], strict=True)]
-    return v, v + t / 4 + (e + d) / 8 + max(0, r - Fraction(1, 2)) / 2
+    return v, v + t / 4 + (e + d) / 8 + max(Fraction(0), r - Fraction(1, 2)) / 2
 
 
 def orders(df, policy="Z", drop=None):

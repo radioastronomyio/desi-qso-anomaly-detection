@@ -87,3 +87,5 @@ dqad_audit/
 - [full_watch.py](full_watch.py) · Linux resource sampling.
 
 - [full_fit.py](full_fit.py) · disjoint PCA, calibration and projection replay.
+
+- [full_rank.py](full_rank.py) · sealed rank tables, shuffle and tie audits.
