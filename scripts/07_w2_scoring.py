@@ -1,0 +1,35 @@
+#!/usr/bin/env python3
+"""Script Name  : 07_w2_scoring.py
+Description  : Run one frozen stage of the DESI W2 comparison.
+Repository   : desi-qso-anomaly-detection
+Author       : GPT
+Created      : 2026-12-24
+Link         : https://github.com/radioastronomyio/desi-qso-anomaly-detection
+Usage        : PYTHONPATH=src python scripts/07_w2_scoring.py --help
+"""
+
+import argparse
+from pathlib import Path
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    sub = p.add_subparsers(dest="stage", required=True)
+    for name in ("before", "replay", "after"):
+        parser = sub.add_parser(name)
+        for key in ("run", "manifests", "corpus", "out"):
+            parser.add_argument("--" + key, type=Path, required=True)
+    args = vars(p.parse_args())
+    stage = args.pop("stage")
+    if stage == "replay":
+        from dqad_audit.w2_replay import replay
+
+        replay(**args)
+    else:
+        from dqad_audit.w2_integrity import inventory
+
+        inventory(**args, phase=stage)
+
+
+if __name__ == "__main__":
+    main()

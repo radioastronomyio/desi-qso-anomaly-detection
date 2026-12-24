@@ -1,0 +1,17 @@
+<!--
+---
+title: "Experiments"
+description: "Experiments in the DESI W2 scoring study"
+author: "GPT"
+date: "2026-12-24"
+version: "1.0"
+status: "For review"
+tags:
+  - type: directory-readme
+  - domain: anomaly-detection
+---
+-->
+
+# Experiments
+
+[W2 scoring and recovery](2026-10-05-w2-scoring/README.md) compares four methods on a fixed development sample.
