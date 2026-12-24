@@ -191,7 +191,8 @@ def plot(data, title):
     fig.text(
         0.085,
         0.898,
-        "Tinted windows   T / E / D / colour       ·       Grey ticks   unused bins       ·       Amber ticks   arm overlap",
+        "Tinted windows   T / E / D / colour       ·       Grey ticks   unused bins       ·       "
+        "Amber ticks   arm overlap",
         fontsize=10,
         color="#466071",
     )

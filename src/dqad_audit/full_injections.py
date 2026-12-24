@@ -67,6 +67,7 @@ def trial(k):
             z, _ = signal(x, good, norm.scale, p, 0.0)
             zero, weight = (z, v) if mode == "native" else noisy(z, v, draw)
             require(np.array_equal(zero, sham, equal_nan=True) and np.array_equal(weight, w), "zero mismatch")
+        baseline = None  # Filled by the zero-strength copy at the start of each mode.
         for cell in range(43):
             if cell == 0:
                 y = sham

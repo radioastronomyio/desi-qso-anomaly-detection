@@ -1,0 +1,120 @@
+{
+ "clean_n": 143091,
+ "clean_support": {
+  "100": {
+   "V0_B": 3,
+   "V0_V3": 37,
+   "b_only": 97,
+   "jaccard": 0.015228426395939087,
+   "retain": 0.03,
+   "shared": 3,
+   "union": 197,
+   "v_only": 97
+  },
+  "1000": {
+   "V0_B": 121,
+   "V0_V3": 318,
+   "b_only": 844,
+   "jaccard": 0.08459869848156182,
+   "retain": 0.156,
+   "shared": 156,
+   "union": 1844,
+   "v_only": 844
+  },
+  "125": {
+   "V0_B": 3,
+   "V0_V3": 42,
+   "b_only": 120,
+   "jaccard": 0.02040816326530612,
+   "retain": 0.04,
+   "shared": 5,
+   "union": 245,
+   "v_only": 120
+  },
+  "50": {
+   "V0_B": 1,
+   "V0_V3": 18,
+   "b_only": 49,
+   "jaccard": 0.010101010101010102,
+   "retain": 0.02,
+   "shared": 1,
+   "union": 99,
+   "v_only": 49
+  },
+  "500": {
+   "V0_B": 39,
+   "V0_V3": 157,
+   "b_only": 452,
+   "jaccard": 0.05042016806722689,
+   "retain": 0.096,
+   "shared": 48,
+   "union": 952,
+   "v_only": 452
+  }
+ },
+ "depth": 25,
+ "digest": "7c68611e580d8f6a48be89a980d71dadad8c31cc8241a6d0ecd052a1cd009cfb",
+ "discovery": 143548,
+ "lists_sha": "a604755d35f819f48e600dbaa8f76bb2f2933a70c44e58cd8b827aed08eecad8",
+ "matched": {
+  "blend_mixed": 29,
+  "v3_blend": 5,
+  "v3_mixed": 101
+ },
+ "plateau": 23,
+ "previous": 37914,
+ "replayed": 2460,
+ "union": {
+  "100": {
+   "V0_B": 3,
+   "V0_V3": 35,
+   "b_only": 97,
+   "jaccard": 0.015228426395939087,
+   "retain": 0.03,
+   "shared": 3,
+   "union": 197,
+   "v_only": 97
+  },
+  "1000": {
+   "V0_B": 119,
+   "V0_V3": 318,
+   "b_only": 846,
+   "jaccard": 0.08342361863488625,
+   "retain": 0.154,
+   "shared": 154,
+   "union": 1846,
+   "v_only": 846
+  },
+  "125": {
+   "V0_B": 3,
+   "V0_V3": 42,
+   "b_only": 120,
+   "jaccard": 0.02040816326530612,
+   "retain": 0.04,
+   "shared": 5,
+   "union": 245,
+   "v_only": 120
+  },
+  "50": {
+   "V0_B": 1,
+   "V0_V3": 17,
+   "b_only": 49,
+   "jaccard": 0.010101010101010102,
+   "retain": 0.02,
+   "shared": 1,
+   "union": 99,
+   "v_only": 49
+  },
+  "500": {
+   "V0_B": 39,
+   "V0_V3": 157,
+   "b_only": 452,
+   "jaccard": 0.05042016806722689,
+   "retain": 0.096,
+   "shared": 48,
+   "union": 952,
+   "v_only": 452
+  }
+ },
+ "valid": 144293
+}

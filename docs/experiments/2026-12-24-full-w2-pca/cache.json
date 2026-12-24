@@ -1,0 +1,447 @@
+{
+ "cache_bytes": 1308737744,
+ "parity_rows": 1957,
+ "pilot": {
+  "array": 1.393435392063111,
+  "row": 4.214954011957161,
+  "serial": 23.195134724024683
+ },
+ "route": "array",
+ "seconds": 134.4238800460007,
+ "shards": [
+  {
+   "digest": "94fbb5653d17db3431e1161022333339f06a35e557aca10385ce61dc8abb7a99",
+   "file": "shard000.npz",
+   "ids": "afb2b4895f7928ab81b75c8a17099f65ce23519a6581b312e0570a168ef7dd09",
+   "rows": 1957
+  },
+  {
+   "digest": "9d59ece4f7c9e7e11dc0b37329d8563c01fa81c3c428eac52f94ac6b044ec4fb",
+   "file": "shard001.npz",
+   "ids": "31666518992c1dd8f31720459479d3dd8d060870ea4b1c3f24fd88dc89fe3cef",
+   "rows": 1987
+  },
+  {
+   "digest": "a9f4f7cee7e27331c8a11e3d5c1600af3ad89ea8aeb72aee7362b38e3f7b3088",
+   "file": "shard002.npz",
+   "ids": "4858143ddcc19da4dea176e7d4c837786c4988503198fb22f216744f5940b408",
+   "rows": 2027
+  },
+  {
+   "digest": "8ddb202e1221c3c1b754c66126be17695aab131673bf3d08929f96842c748b31",
+   "file": "shard003.npz",
+   "ids": "6592d47fa85e05764c8ee5536a88c7d9619ee20f4b0faf61db8f875865881ecf",
+   "rows": 2241
+  },
+  {
+   "digest": "0a36e9354cb3c77bd7218a467d99f7d35b84897a7ff3a0bdd11b030237e53d1d",
+   "file": "shard004.npz",
+   "ids": "3a43d58b34ba6ac52ca75544839761e7421f6f39609f76378e469de05535ea52",
+   "rows": 1736
+  },
+  {
+   "digest": "1cd1d6a669d476b0303547f028adec58243b33ab2dbf6081b0facc1bf876e042",
+   "file": "shard005.npz",
+   "ids": "d6b95c8438d87c5564c8fc8697e879e9be70fc57ef042e7436cca69bd0a026a6",
+   "rows": 2025
+  },
+  {
+   "digest": "fcff50d3cc81614aecff0e21703f9f5f6e3416e515e0deeb92fe4556016f82be",
+   "file": "shard006.npz",
+   "ids": "a9ea632a4602adf3f1ea8e5e56e4fe1e2cadd1923f2fea5c70336a38fb2a2820",
+   "rows": 1956
+  },
+  {
+   "digest": "44e4adf40f75a3966263e00b61b1f3309b5ba664045d99fa0005861477b50ed4",
+   "file": "shard007.npz",
+   "ids": "553ee0fcfe2bc490dfe6fe97c0f2bc045703b238fc18e757dd7b505cef49de34",
+   "rows": 2137
+  },
+  {
+   "digest": "370a7c390958f097886da3a606588f38ba7e9a8c8440b1f4b7d88bace987e1ac",
+   "file": "shard008.npz",
+   "ids": "70a30999e2a6e0227f832f1c59146d0ce2bf4cbed7b95e3959af8e51ddc8e5e5",
+   "rows": 2139
+  },
+  {
+   "digest": "d13b12da7a527c8223b8c03cd9d7f9ec797d83255ff3cd75be5fc23cbe08f52c",
+   "file": "shard009.npz",
+   "ids": "607a8028acddd133bcc9eb85e3e21c648145577501be9fa7e53dfac339ba37f5",
+   "rows": 2165
+  },
+  {
+   "digest": "5b33be60759205071c3e190791af5e533425ded2df6aba7b14f6559d4d4cfe86",
+   "file": "shard010.npz",
+   "ids": "fbb6a6b4b3444ce95c89d1746bbb9fcab60728b3551ea18882a58c4796dee9fd",
+   "rows": 2030
+  },
+  {
+   "digest": "17b85b6178e260ea7e9b18ae83ef32a45db75542f7c329005da171344426b323",
+   "file": "shard011.npz",
+   "ids": "fe0ab76b367df0d38e486f7ebf9fa2eb7e8c80bfb58f6c1eec4b80af51704531",
+   "rows": 1858
+  },
+  {
+   "digest": "1ed9d62896d47fac0408b5ac7770a2959e20bfb56b63f6963373de748a274366",
+   "file": "shard012.npz",
+   "ids": "d3447b3a86e88eedc76a709f7217b606a899f7bdcd8e3f49c5a79483832c04c3",
+   "rows": 1962
+  },
+  {
+   "digest": "14c9b56da180d3a4984903bdcd6177be359ba866a87c2beae65c36e8a3bf8941",
+   "file": "shard013.npz",
+   "ids": "2e16755192b35af1a4bc385adc8f04094883f5a4454aef70685539ed2fe32b45",
+   "rows": 1999
+  },
+  {
+   "digest": "e9b6d85e45c605badab6a3cb63c47b6342fc38e2aff819fc41b2eb8f2f2a9691",
+   "file": "shard014.npz",
+   "ids": "8ad2c818086aea75c834b9c663c1cd2ba026238682dd72e808a78108b44e2ab6",
+   "rows": 2159
+  },
+  {
+   "digest": "1dcd02365c6dc63bbd5325b8adbbd2295a3311271520861392f01db4acb9deef",
+   "file": "shard015.npz",
+   "ids": "4ba9d97a5f20615e4f812e8fbba5908a02505079d9a75537337e202ec31a93e5",
+   "rows": 2068
+  },
+  {
+   "digest": "6f05187cec6ab5a5c74624191d9346356f8b0c60bc3afadc7664160fb63c45e0",
+   "file": "shard016.npz",
+   "ids": "aa1e187c90abc9742dad1997f748fec6e10de9352528391a40d4c07e218ad7f6",
+   "rows": 2121
+  },
+  {
+   "digest": "dfa6114e6eb31fa1f9abefee4788112a69d065e261d78a214188638d3cc39da6",
+   "file": "shard017.npz",
+   "ids": "6341ec3dae38a2c217ed758dbf10c8fef3fd3417c29180f58369bd3c4426a558",
+   "rows": 2013
+  },
+  {
+   "digest": "5ae611deb097cbee6ce97dc85f3e2f3ee4530ae92364e236dcc888dd86d3faef",
+   "file": "shard018.npz",
+   "ids": "0a42f127aa9ce97bf52e7fc9d7f87e3cddbb05406485efc490a296173ac434e4",
+   "rows": 1950
+  },
+  {
+   "digest": "0322889f68d28829c4c89477401fe4c8a37d6c393f69c03d826b9d630319e751",
+   "file": "shard019.npz",
+   "ids": "745bf988b32f898adfb0fe6504ea765f4a5ad31310a93feb79902c5993eec063",
+   "rows": 2092
+  },
+  {
+   "digest": "6cfe694bc2de3ca344a2689e765a22519e449500ddd6692466a7ea7ff1d4e528",
+   "file": "shard020.npz",
+   "ids": "8f5351771fb6f92a71f834207df109119dd2fd3b45eb6680b26b8bf026436b8d",
+   "rows": 2011
+  },
+  {
+   "digest": "8b0a93e54ce33eaa9168e0064b93821b7bec8a1eb801f532e1450203af985ea6",
+   "file": "shard021.npz",
+   "ids": "4e2612cec89c695320ca6516e58ee60fd302fcd87cd7c3c793c6e6df2c9b889e",
+   "rows": 2073
+  },
+  {
+   "digest": "c6c15c3e11ff16f662d8780bc4d3ac96e3b652a4484827ca365926540fe2d9ef",
+   "file": "shard022.npz",
+   "ids": "8a1a2e63a244ae641206196947160391192d13bce2d2ab04b2c6c53b418e1884",
+   "rows": 2147
+  },
+  {
+   "digest": "3db84e57f08c06311a75e3759636b2f8bdc5127b3e56e04e714194d6434c027b",
+   "file": "shard023.npz",
+   "ids": "b4146dce243fec47d28df02ab001f6d6f743513005389b62c61b72883f7f5765",
+   "rows": 1989
+  },
+  {
+   "digest": "c526a30f94442c71695190bde9b572b5ed856005bb7d5df37010f2fd0206ca8e",
+   "file": "shard024.npz",
+   "ids": "fe1e3a5132867a9a996c8c60ddc1fb841de133cab34ae81b08db95c5d0d28546",
+   "rows": 2004
+  },
+  {
+   "digest": "91afd0f5220eb831a0f0b3eef11f0352ca32469d5d8e71a93a6d7db0c8bdfd9a",
+   "file": "shard025.npz",
+   "ids": "169090526cc81beff91a781c4bb8655e20c68a300c59e4ba3aaf5ebfb8c3b6ff",
+   "rows": 1961
+  },
+  {
+   "digest": "6592f3005a46c7353f5432021b6e4028d38e682b6be304e0d774d7ad5fc8227f",
+   "file": "shard026.npz",
+   "ids": "81bf28fb3768245f4ec2ea900ddbb0d0ee7277b45c913d26f6287f795a354304",
+   "rows": 2131
+  },
+  {
+   "digest": "e77632cb519998dd06db088903a931d3c1b3c73e58e98727b6bda51d4c645c7c",
+   "file": "shard027.npz",
+   "ids": "728e604c58b85fa544d8cbc973b85d70ee674f29f4b177c9f63f2874112e602f",
+   "rows": 2058
+  },
+  {
+   "digest": "7b0bc30d9d31bd5867608f78d650984eb3c85aada5cbb9fc2bba3ddedbfc754b",
+   "file": "shard028.npz",
+   "ids": "3a79f477b47a788b73d71f31c4de84b29f5a228363abac4900687d6c57108060",
+   "rows": 2103
+  },
+  {
+   "digest": "d956e50e195c5a3b33e193ffd6008affc1b1fbf6129b8995f3e269e0220f333a",
+   "file": "shard029.npz",
+   "ids": "438c9515792c906660255ad68e933635096994533ed1abbced8517e0dd969c96",
+   "rows": 1981
+  },
+  {
+   "digest": "4450a7d12d801ae9f35ba58ccb50ea0b024e6d32b3a6168b1a631c5baba20fa1",
+   "file": "shard030.npz",
+   "ids": "a226374f33f97e0ca576fa5b3989888bd86f01136476f6b7e641df7ed577601c",
+   "rows": 1912
+  },
+  {
+   "digest": "6de883aa9c36814e1b3b9fc120df716a6eb6d338e3b1bf14623d829887172505",
+   "file": "shard031.npz",
+   "ids": "0e99db1036304d639109b17677f4b42259881e1f85732459df5593bd1108ccf4",
+   "rows": 2133
+  },
+  {
+   "digest": "b0892b614da18862dbdae2fc1ad8d363243ec2c4aeccd628dd2066b9e3503bf0",
+   "file": "shard032.npz",
+   "ids": "79b9c7be687ef8ddcdf9ba5f8cc7f67f36ad2d5dcc9cd06706847447a5f1d3a9",
+   "rows": 1894
+  },
+  {
+   "digest": "3eee8fa424a1cb668a4473f7da642af6ac71a4f6a1b176d0ddc7f1418ab984be",
+   "file": "shard033.npz",
+   "ids": "70380dc17efb4ae45c529a6b6132a9dedb5c2068bc1b2b12d530dcfdca41df4d",
+   "rows": 1956
+  },
+  {
+   "digest": "75a90362d5cfc1f94601e36450686f517c50dd7b9e28e096871d43cfea3e5761",
+   "file": "shard034.npz",
+   "ids": "072ce8db62a54f6a35353a9cefd4d81832dc39c8ea7f1ae3aa179bd2d70c1088",
+   "rows": 2103
+  },
+  {
+   "digest": "26baff2c8906fa1fc927f9b88e1ddd71af8cef580f6bbb8a60965edd42ad2f16",
+   "file": "shard035.npz",
+   "ids": "f88f3f4bd61b5d7c98e25c070dca56ce74f081125b3f25972843bfa6de0fa1e7",
+   "rows": 2014
+  },
+  {
+   "digest": "1a401f69231182de0e65d83b45c3d48da1c39978cecedae6971f1609624dce0c",
+   "file": "shard036.npz",
+   "ids": "d7fb3badb3f78b71603fda36a04bfb59a22fb90bb828adbdef56166b4e7e57fb",
+   "rows": 2214
+  },
+  {
+   "digest": "79f6f77ae0c452d488d1a6346f406952639381b625a46c0608b0fca4b134ea82",
+   "file": "shard037.npz",
+   "ids": "ba37fe5b155b66764d6b80ce82ddbf2fd419bfd73b5b47cdd7e96513dfd35636",
+   "rows": 1792
+  },
+  {
+   "digest": "e8ffaa4a4ca677575b542c465384be42e234d2c8c00a268113c9c11207aa410c",
+   "file": "shard038.npz",
+   "ids": "ec65db36df79e31bc3bce5980860229e651fa24b5b1eac81fa5d71c29c9f2941",
+   "rows": 2202
+  },
+  {
+   "digest": "721fea9a2513eb9c23a2393f11015d901eed4acc1ac07b643ad0b0f8b33c717d",
+   "file": "shard039.npz",
+   "ids": "041fa2feff8a2be16962dd43f8db27f6a6141b2c9607ef64bf1ceda6f0448413",
+   "rows": 2116
+  },
+  {
+   "digest": "bbb940ae89e091f12c8cca029f0c5211a9617c93fc75c262b60c0be8e5361543",
+   "file": "shard040.npz",
+   "ids": "fb39d371a361ce4df2b360e7087cde7f9253be7375052a0c14ae7916f0a19d93",
+   "rows": 2002
+  },
+  {
+   "digest": "722dc9e109dc3496fb341c07dbf980d9aeebe5bf8878f7d4a1c1da9b43c246a7",
+   "file": "shard041.npz",
+   "ids": "573fe6077d5459e0c497eb40120d2085c579e54161f05033a062fd6c742a3633",
+   "rows": 2013
+  },
+  {
+   "digest": "af65744a6fb951bf0b6762bf8a0841c3f8a77a76f0ce398bcb2daa0f9c77ff9a",
+   "file": "shard042.npz",
+   "ids": "8e7325dd0bae6fb96668f8378701735f38cf7b9d37f0378d3d9bebae540e0e3d",
+   "rows": 1958
+  },
+  {
+   "digest": "9ca1a2463f2c36975faf1c8b6802bd16bb10f32a721f9409a62592713b502593",
+   "file": "shard043.npz",
+   "ids": "e3c4f6e6ec98391d4b4b086b915539a2de8a54b9ce8fa1cc549f21d71db400f4",
+   "rows": 1979
+  },
+  {
+   "digest": "ce25f5497b3ea1b6f6adf29e7bb21535060114b323aeb82d44d79d5319ba3f93",
+   "file": "shard044.npz",
+   "ids": "d3d37a090a962f71dd60a97674970d3a52b599e1a73933934694e06df93f1974",
+   "rows": 1934
+  },
+  {
+   "digest": "f7fc4b3aefe6f43ac7da8a1751d7b1724c81b8f57b35bf5effc12d440f3c664b",
+   "file": "shard045.npz",
+   "ids": "881bc24786014032dde67237b8b9a67b96e1aebba2ac872c831f61ccd95fe862",
+   "rows": 1943
+  },
+  {
+   "digest": "2af6a46b66ce2f8f479d3455e8c9c5af25987c3e921166588cfa8970e3f9f828",
+   "file": "shard046.npz",
+   "ids": "b489334525eada586d88ff5098c747047d85939d84b91fa686bd0a1b418fc9d3",
+   "rows": 2105
+  },
+  {
+   "digest": "005b7b4568d617f812f6bb769416451421eda3df511cd4a60e73512aa6e2697d",
+   "file": "shard047.npz",
+   "ids": "201ba81b05b66c129d55f3b400d11ef12618c9909337382757105d954e930e95",
+   "rows": 2052
+  },
+  {
+   "digest": "e2091e5d742770759daf200520b4ed36434a3fc522cdccc39be73420d9a6f36f",
+   "file": "shard048.npz",
+   "ids": "72f3cd9b9501e7459c9c1d9e6d9c5f1591cab10b1c230a5a06450c5e7e35b879",
+   "rows": 2270
+  },
+  {
+   "digest": "375158c7ff78a4a5abd89cc6b3cb2c0223113d391a1812f66c458460255bd42b",
+   "file": "shard049.npz",
+   "ids": "e910d93e665ccade1c5096a2c37af141f9ee0879d97498f538d64e16288b90e7",
+   "rows": 2114
+  },
+  {
+   "digest": "c766bb3388f1451ca53be8a1b382d820d01289e3d78443c26098a1a0d44ba4c9",
+   "file": "shard050.npz",
+   "ids": "6c7e27e9570b2e153c494b14f395c60df6cb78791adb53d4949fc4e0fef9ebec",
+   "rows": 1987
+  },
+  {
+   "digest": "7611e047f79a4bd4e2f0cb2374449b17df1c22244acccaae9df235fa30aa7345",
+   "file": "shard051.npz",
+   "ids": "14734fadaac3183852dfae614a700b1e79115204e07ca2b77fc5157ecc261316",
+   "rows": 2018
+  },
+  {
+   "digest": "a4ca1578b27e2486bbdf3f6535fbbe3a110ca7b00cd71004d09e2db3d47ce1c4",
+   "file": "shard052.npz",
+   "ids": "7e85bfeaa32e9f5cf205dd25feb2e55844f145e3aedd55d59afd4fa7aa907070",
+   "rows": 2029
+  },
+  {
+   "digest": "cb74a637128008b50131a2a42681053f90a529c60d82c43b601ad931038dd8c1",
+   "file": "shard053.npz",
+   "ids": "8f7a67b4620a2e15b5ea0310221eacef6e53b3a93ca05ac2cace9150319152c7",
+   "rows": 2046
+  },
+  {
+   "digest": "20b43f18da0d97ac6ec1357992e323e57b9c7f821dd00ca447af30b5e57d03fc",
+   "file": "shard054.npz",
+   "ids": "96eafd4ee39ab5b64d3dbe8b941bf6c5226d17e7fd1aa866bf67008e322f75f0",
+   "rows": 1860
+  },
+  {
+   "digest": "591b7c72708353451d23d90ceb6c149980914af928689d77cf9282d3ab7b909e",
+   "file": "shard055.npz",
+   "ids": "de8a3c6db933e5cb3e1cc4efda2cfb498eff381f59f6a089c2e6dea1f4324d4a",
+   "rows": 2108
+  },
+  {
+   "digest": "fb09afb8fd8ad995124bcedc1905f81591c8c650ef2504e6a17812ee00874723",
+   "file": "shard056.npz",
+   "ids": "a9d1c18267e1e68411277e65aafe8d07df2896abc66c1c449b5b30f2d64c9f08",
+   "rows": 1913
+  },
+  {
+   "digest": "be2019e99d7d3282e8a60d815489b26a52a00ef45744c3889ccbbe9258b34115",
+   "file": "shard057.npz",
+   "ids": "bd8f49da06ffb109276b72af0320c711181a5b392c75761716589464aa7f0bcc",
+   "rows": 1974
+  },
+  {
+   "digest": "ae5c78b4733f25ca381c810d505f10bd95cc0b33f8e88a803939d1249f126edc",
+   "file": "shard058.npz",
+   "ids": "281967ea6e8e8834dc6586294c1eb2c9339fcd134dd7e3b6c27e2da43744a14c",
+   "rows": 2025
+  },
+  {
+   "digest": "ea0e9565499a6ad8f33eb3bc75ec43da81ab1ebea5f06ac387e136ff0465532b",
+   "file": "shard059.npz",
+   "ids": "d2137e7a3eea8caf504ec51d2b32864c6c66304e9519d47fa6bc60f5dbe7d4e6",
+   "rows": 2060
+  },
+  {
+   "digest": "c97402a539a6ff52c0969d8a8b1168b3d4fcf87ecce26f43b0e3e36020d050ca",
+   "file": "shard060.npz",
+   "ids": "76daf74b38c28c873365732078ab4de624b17434e91328ebc92b1d3aac155352",
+   "rows": 1970
+  },
+  {
+   "digest": "8a7542b404209762be497b2fead7cf1cc821f8765c79806a8aefef8f1e50d150",
+   "file": "shard061.npz",
+   "ids": "7bf5c1c0421616a479ea9dd832a55d0f909345ea82d334921bc1265c0230f929",
+   "rows": 1896
+  },
+  {
+   "digest": "0872351c54e37cc93a8fdd5fb701048b45c2bb527c13497627efc7334c67d43b",
+   "file": "shard062.npz",
+   "ids": "35c071a8bc56115e06ce39d7f3fbaf12e44de4965ced14c4257c752f4cb12acd",
+   "rows": 1996
+  },
+  {
+   "digest": "b4077cea58410743074783183e3ccbeb0a53a0a5813974e20e40df208351f11b",
+   "file": "shard063.npz",
+   "ids": "8fa7804e71ce73b9a45644da4ff5b91a43a58131e87ce8c459f01afb45911531",
+   "rows": 1993
+  },
+  {
+   "digest": "1d9b3958c519727c502c0b48cd54521c19e0faf898c59e307d9678ebdf2777f7",
+   "file": "shard064.npz",
+   "ids": "75f2e2d3d7ae0caa79188304f7438373fc6145a547e9aad089be948c9f9f1de9",
+   "rows": 2083
+  },
+  {
+   "digest": "7d29c1b966ae1f37379a893d4ff731feac12d7359c3a7d5475e9a77a6745f715",
+   "file": "shard065.npz",
+   "ids": "0d01ba42eaeac601e9542dbf12fe4bc4fbd24787b1ffb4719061dbb9369e0afa",
+   "rows": 2156
+  },
+  {
+   "digest": "ade254daf5e915a309c8d679ea864add8cf0ca4d2221f049dd1b759b2cb6face",
+   "file": "shard066.npz",
+   "ids": "0f1f619a67e828ee75449fb9fad2f39eb6ed03942bab1df110b2b902c6ac0293",
+   "rows": 1855
+  },
+  {
+   "digest": "9305bf08d0ec915bb7f20fe7c941874671d71296de44acc4825320f1694cf5a3",
+   "file": "shard067.npz",
+   "ids": "12fa5bb1f5a25ee34c9df6c7abbf0f2e7aca32e77e70f5f89ec45b80efc4fe0b",
+   "rows": 1874
+  },
+  {
+   "digest": "104314f0b1dcaa9f88ab7084fa81c06f4dd296c20711dfe795401057645775cd",
+   "file": "shard068.npz",
+   "ids": "94780b7b12f95d75624c26cb2509fc175d9baf34d20d066910f700ee48bf80ba",
+   "rows": 1965
+  },
+  {
+   "digest": "6e92b253e104b84b1088db5bc3229d2bf2042901a864d53a84c91bc596d2837d",
+   "file": "shard069.npz",
+   "ids": "a3584b35c8767e93a680532923a53c9c02b20ca8a7793a6c45150d6ac38ebf06",
+   "rows": 1998
+  },
+  {
+   "digest": "5322644660a2e07c708bc2d8934fd7ba04a3104f17c1f79b4b258b10a9b71f8f",
+   "file": "shard070.npz",
+   "ids": "d906285c4736cf97fc2194ef04c99b38024d7345566e20b93ed13e16cb908d81",
+   "rows": 2146
+  },
+  {
+   "digest": "ed3bf70a9b5b0a89666e9bdae5c67c6da3b200ffa132c1ec560a71e566c24bc5",
+   "file": "shard071.npz",
+   "ids": "88dd4c898981b7e229ba4a3c5bb7864cb405a1fc145bef9a3695372b5425288b",
+   "rows": 593
+  }
+ ],
+ "source_bytes": 114902885790,
+ "workers": 8
+}

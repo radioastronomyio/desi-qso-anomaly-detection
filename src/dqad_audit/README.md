@@ -98,3 +98,5 @@ dqad_audit/
 - [full_summary.py](full_summary.py) · paired effects with conditional intervals.
 
 - [full_atlas.py](full_atlas.py) · local review panels, controls and disagreement summaries.
+
+- [full_close.py](full_close.py) · final inventory, ledger and artifact audit.

@@ -1,0 +1,290 @@
+{
+ "B": {
+  "cuts": {
+   "100": {
+    "crosses": false,
+    "policies": {
+     "H": {
+      "changed": 0,
+      "selected": 1
+     },
+     "V0": {
+      "changed": 0,
+      "selected": 1
+     },
+     "Z": {
+      "changed": 0,
+      "selected": 1
+     }
+    },
+    "total": 1
+   },
+   "1000": {
+    "crosses": false,
+    "policies": {
+     "H": {
+      "changed": 0,
+      "selected": 1
+     },
+     "V0": {
+      "changed": 0,
+      "selected": 1
+     },
+     "Z": {
+      "changed": 0,
+      "selected": 1
+     }
+    },
+    "total": 1
+   },
+   "125": {
+    "crosses": false,
+    "policies": {
+     "H": {
+      "changed": 0,
+      "selected": 1
+     },
+     "V0": {
+      "changed": 0,
+      "selected": 1
+     },
+     "Z": {
+      "changed": 0,
+      "selected": 1
+     }
+    },
+    "total": 1
+   },
+   "50": {
+    "crosses": false,
+    "policies": {
+     "H": {
+      "changed": 0,
+      "selected": 1
+     },
+     "V0": {
+      "changed": 0,
+      "selected": 1
+     },
+     "Z": {
+      "changed": 0,
+      "selected": 1
+     }
+    },
+    "total": 1
+   },
+   "500": {
+    "crosses": false,
+    "policies": {
+     "H": {
+      "changed": 0,
+      "selected": 1
+     },
+     "V0": {
+      "changed": 0,
+      "selected": 1
+     },
+     "Z": {
+      "changed": 0,
+      "selected": 1
+     }
+    },
+    "total": 1
+   }
+  },
+  "distinct": 141467,
+  "largest": 4
+ },
+ "V0": {
+  "cuts": {
+   "100": {
+    "crosses": false,
+    "policies": {
+     "H": {
+      "changed": 0,
+      "selected": 1
+     },
+     "V0": {
+      "changed": 0,
+      "selected": 1
+     },
+     "Z": {
+      "changed": 0,
+      "selected": 1
+     }
+    },
+    "total": 1
+   },
+   "1000": {
+    "crosses": false,
+    "policies": {
+     "H": {
+      "changed": 0,
+      "selected": 1
+     },
+     "V0": {
+      "changed": 0,
+      "selected": 1
+     },
+     "Z": {
+      "changed": 0,
+      "selected": 1
+     }
+    },
+    "total": 1
+   },
+   "125": {
+    "crosses": false,
+    "policies": {
+     "H": {
+      "changed": 0,
+      "selected": 1
+     },
+     "V0": {
+      "changed": 0,
+      "selected": 1
+     },
+     "Z": {
+      "changed": 0,
+      "selected": 1
+     }
+    },
+    "total": 1
+   },
+   "50": {
+    "crosses": false,
+    "policies": {
+     "H": {
+      "changed": 0,
+      "selected": 1
+     },
+     "V0": {
+      "changed": 0,
+      "selected": 1
+     },
+     "Z": {
+      "changed": 0,
+      "selected": 1
+     }
+    },
+    "total": 1
+   },
+   "500": {
+    "crosses": false,
+    "policies": {
+     "H": {
+      "changed": 0,
+      "selected": 1
+     },
+     "V0": {
+      "changed": 0,
+      "selected": 1
+     },
+     "Z": {
+      "changed": 0,
+      "selected": 1
+     }
+    },
+    "total": 1
+   }
+  },
+  "distinct": 143548,
+  "largest": 1
+ },
+ "V3": {
+  "cuts": {
+   "100": {
+    "crosses": true,
+    "policies": {
+     "H": {
+      "changed": 2,
+      "selected": 3
+     },
+     "V0": {
+      "changed": 0,
+      "selected": 3
+     },
+     "Z": {
+      "changed": 0,
+      "selected": 3
+     }
+    },
+    "total": 5
+   },
+   "1000": {
+    "crosses": true,
+    "policies": {
+     "H": {
+      "changed": 1,
+      "selected": 3
+     },
+     "V0": {
+      "changed": 0,
+      "selected": 3
+     },
+     "Z": {
+      "changed": 0,
+      "selected": 3
+     }
+    },
+    "total": 7
+   },
+   "125": {
+    "crosses": false,
+    "policies": {
+     "H": {
+      "changed": 0,
+      "selected": 1
+     },
+     "V0": {
+      "changed": 0,
+      "selected": 1
+     },
+     "Z": {
+      "changed": 0,
+      "selected": 1
+     }
+    },
+    "total": 1
+   },
+   "50": {
+    "crosses": false,
+    "policies": {
+     "H": {
+      "changed": 0,
+      "selected": 6
+     },
+     "V0": {
+      "changed": 0,
+      "selected": 6
+     },
+     "Z": {
+      "changed": 0,
+      "selected": 6
+     }
+    },
+    "total": 6
+   },
+   "500": {
+    "crosses": false,
+    "policies": {
+     "H": {
+      "changed": 0,
+      "selected": 1
+     },
+     "V0": {
+      "changed": 0,
+      "selected": 1
+     },
+     "Z": {
+      "changed": 0,
+      "selected": 1
+     }
+    },
+    "total": 1
+   }
+  },
+  "distinct": 56036,
+  "largest": 23
+ }
+}

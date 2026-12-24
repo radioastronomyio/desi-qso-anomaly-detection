@@ -1,0 +1,3629 @@
+{
+ "ablations": {
+  "D": {
+   "demotion": [
+    -39.1,
+    125.5,
+    305.3
+   ],
+   "enter": 63,
+   "exit": 63,
+   "retained": 37
+  },
+  "E": {
+   "demotion": [
+    -24.5,
+    165.5,
+    494.50000000000006
+   ],
+   "enter": 66,
+   "exit": 66,
+   "retained": 34
+  },
+  "R": {
+   "demotion": [
+    10.700000000000001,
+    196.0,
+    560.8000000000001
+   ],
+   "enter": 73,
+   "exit": 73,
+   "retained": 27
+  },
+  "T": {
+   "demotion": [
+    2.700000000000001,
+    76.5,
+    267.70000000000005
+   ],
+   "enter": 58,
+   "exit": 58,
+   "retained": 42
+  }
+ },
+ "atlas_sha": "3a26a3d66f1561bcf90a2425e1cf8526e6e279f5fe165d9f48aa386ba34b09d4",
+ "catalogue": "No compatible local BAL VAC identified in the checked DESI locations. Labels unknown.",
+ "checked": 27,
+ "exhibits": {
+  "B_only": {
+   "demoted_out": {
+    "D": 10,
+    "E": 10,
+    "R": 9,
+    "T": 8
+   },
+   "largest_power": {
+    "power_elsewhere": 12
+   },
+   "majority_overlap": 0,
+   "median_abs_promotion": 8202.0,
+   "n": 12,
+   "outside_top1000": 12,
+   "peak_concentration": 0.04758480453289945,
+   "positive_peaks": 3,
+   "proxies": {
+    "all": {
+     "R": {
+      "flagged": 9,
+      "fraction": 0.75,
+      "unmeasured_or_excluded": 0,
+      "valid": 12
+     },
+     "T": {
+      "flagged": 8,
+      "fraction": 0.6666666666666666,
+      "unmeasured_or_excluded": 0,
+      "valid": 12
+     },
+     "both": {
+      "flagged": 6,
+      "fraction": 0.5,
+      "unmeasured_or_excluded": 0,
+      "valid": 12
+     },
+     "either": {
+      "flagged": 11,
+      "fraction": 0.9166666666666666,
+      "unmeasured_or_excluded": 0,
+      "valid": 12
+     }
+    },
+    "invalid_color": 1,
+    "missingR": 0,
+    "missingT": 0,
+    "n": 12,
+    "poorR": 0,
+    "poorT": 0,
+    "quality": {
+     "R": {
+      "flagged": 8,
+      "fraction": 0.7272727272727273,
+      "unmeasured_or_excluded": 1,
+      "valid": 11
+     },
+     "T": {
+      "flagged": 8,
+      "fraction": 0.6666666666666666,
+      "unmeasured_or_excluded": 0,
+      "valid": 12
+     },
+     "both": {
+      "flagged": 5,
+      "fraction": 0.45454545454545453,
+      "unmeasured_or_excluded": 1,
+      "valid": 11
+     },
+     "either": {
+      "flagged": 10,
+      "fraction": 0.9090909090909091,
+      "unmeasured_or_excluded": 1,
+      "valid": 11
+     }
+    },
+    "unflagged": 1
+   }
+  },
+  "V3_only": {
+   "demoted_out": {
+    "D": 0,
+    "E": 0,
+    "R": 0,
+    "T": 0
+   },
+   "largest_power": {
+    "power_R": 1,
+    "power_elsewhere": 11
+   },
+   "majority_overlap": 0,
+   "median_abs_promotion": 23763.5,
+   "n": 12,
+   "outside_top1000": 12,
+   "peak_concentration": 0.05181996749847284,
+   "positive_peaks": 7,
+   "proxies": {
+    "all": {
+     "R": {
+      "flagged": 0,
+      "fraction": 0.0,
+      "unmeasured_or_excluded": 0,
+      "valid": 12
+     },
+     "T": {
+      "flagged": 0,
+      "fraction": 0.0,
+      "unmeasured_or_excluded": 0,
+      "valid": 12
+     },
+     "both": {
+      "flagged": 0,
+      "fraction": 0.0,
+      "unmeasured_or_excluded": 0,
+      "valid": 12
+     },
+     "either": {
+      "flagged": 0,
+      "fraction": 0.0,
+      "unmeasured_or_excluded": 0,
+      "valid": 12
+     }
+    },
+    "invalid_color": 1,
+    "missingR": 0,
+    "missingT": 0,
+    "n": 12,
+    "poorR": 0,
+    "poorT": 0,
+    "quality": {
+     "R": {
+      "flagged": 0,
+      "fraction": 0.0,
+      "unmeasured_or_excluded": 1,
+      "valid": 11
+     },
+     "T": {
+      "flagged": 0,
+      "fraction": 0.0,
+      "unmeasured_or_excluded": 0,
+      "valid": 12
+     },
+     "both": {
+      "flagged": 0,
+      "fraction": 0.0,
+      "unmeasured_or_excluded": 1,
+      "valid": 11
+     },
+     "either": {
+      "flagged": 0,
+      "fraction": 0.0,
+      "unmeasured_or_excluded": 1,
+      "valid": 11
+     }
+    },
+    "unflagged": 12
+   }
+  },
+  "shared": {
+   "demoted_out": {
+    "D": 2,
+    "E": 2,
+    "R": 2,
+    "T": 2
+   },
+   "largest_power": {
+    "power_R": 1,
+    "power_elsewhere": 2
+   },
+   "majority_overlap": 0,
+   "median_abs_promotion": 45.0,
+   "n": 3,
+   "outside_top1000": 0,
+   "peak_concentration": 0.06804910799558948,
+   "positive_peaks": 1,
+   "proxies": {
+    "all": {
+     "R": {
+      "flagged": 2,
+      "fraction": 0.6666666666666666,
+      "unmeasured_or_excluded": 0,
+      "valid": 3
+     },
+     "T": {
+      "flagged": 2,
+      "fraction": 0.6666666666666666,
+      "unmeasured_or_excluded": 0,
+      "valid": 3
+     },
+     "both": {
+      "flagged": 1,
+      "fraction": 0.3333333333333333,
+      "unmeasured_or_excluded": 0,
+      "valid": 3
+     },
+     "either": {
+      "flagged": 3,
+      "fraction": 1.0,
+      "unmeasured_or_excluded": 0,
+      "valid": 3
+     }
+    },
+    "invalid_color": 0,
+    "missingR": 0,
+    "missingT": 0,
+    "n": 3,
+    "poorR": 0,
+    "poorT": 0,
+    "quality": {
+     "R": {
+      "flagged": 2,
+      "fraction": 0.6666666666666666,
+      "unmeasured_or_excluded": 0,
+      "valid": 3
+     },
+     "T": {
+      "flagged": 2,
+      "fraction": 0.6666666666666666,
+      "unmeasured_or_excluded": 0,
+      "valid": 3
+     },
+     "both": {
+      "flagged": 1,
+      "fraction": 0.3333333333333333,
+      "unmeasured_or_excluded": 0,
+      "valid": 3
+     },
+     "either": {
+      "flagged": 3,
+      "fraction": 1.0,
+      "unmeasured_or_excluded": 0,
+      "valid": 3
+     }
+    },
+    "unflagged": 0
+   }
+  }
+ },
+ "plots": 245,
+ "populations": {
+  "B": {
+   "all": {
+    "R": {
+     "flagged": 61,
+     "fraction": 0.61,
+     "unmeasured_or_excluded": 0,
+     "valid": 100
+    },
+    "T": {
+     "flagged": 39,
+     "fraction": 0.39,
+     "unmeasured_or_excluded": 0,
+     "valid": 100
+    },
+    "both": {
+     "flagged": 26,
+     "fraction": 0.26,
+     "unmeasured_or_excluded": 0,
+     "valid": 100
+    },
+    "either": {
+     "flagged": 74,
+     "fraction": 0.74,
+     "unmeasured_or_excluded": 0,
+     "valid": 100
+    }
+   },
+   "by_exposure": {
+    "False": {
+     "all": {
+      "R": {
+       "flagged": 39,
+       "fraction": 0.5735294117647058,
+       "unmeasured_or_excluded": 0,
+       "valid": 68
+      },
+      "T": {
+       "flagged": 27,
+       "fraction": 0.39705882352941174,
+       "unmeasured_or_excluded": 0,
+       "valid": 68
+      },
+      "both": {
+       "flagged": 18,
+       "fraction": 0.2647058823529412,
+       "unmeasured_or_excluded": 0,
+       "valid": 68
+      },
+      "either": {
+       "flagged": 48,
+       "fraction": 0.7058823529411765,
+       "unmeasured_or_excluded": 0,
+       "valid": 68
+      }
+     },
+     "invalid_color": 4,
+     "missingR": 0,
+     "missingT": 0,
+     "n": 68,
+     "poorR": 0,
+     "poorT": 0,
+     "quality": {
+      "R": {
+       "flagged": 35,
+       "fraction": 0.546875,
+       "unmeasured_or_excluded": 4,
+       "valid": 64
+      },
+      "T": {
+       "flagged": 27,
+       "fraction": 0.39705882352941174,
+       "unmeasured_or_excluded": 0,
+       "valid": 68
+      },
+      "both": {
+       "flagged": 14,
+       "fraction": 0.21875,
+       "unmeasured_or_excluded": 4,
+       "valid": 64
+      },
+      "either": {
+       "flagged": 44,
+       "fraction": 0.6875,
+       "unmeasured_or_excluded": 4,
+       "valid": 64
+      }
+     },
+     "unflagged": 20
+    },
+    "True": {
+     "all": {
+      "R": {
+       "flagged": 22,
+       "fraction": 0.6875,
+       "unmeasured_or_excluded": 0,
+       "valid": 32
+      },
+      "T": {
+       "flagged": 12,
+       "fraction": 0.375,
+       "unmeasured_or_excluded": 0,
+       "valid": 32
+      },
+      "both": {
+       "flagged": 8,
+       "fraction": 0.25,
+       "unmeasured_or_excluded": 0,
+       "valid": 32
+      },
+      "either": {
+       "flagged": 26,
+       "fraction": 0.8125,
+       "unmeasured_or_excluded": 0,
+       "valid": 32
+      }
+     },
+     "invalid_color": 0,
+     "missingR": 0,
+     "missingT": 0,
+     "n": 32,
+     "poorR": 0,
+     "poorT": 0,
+     "quality": {
+      "R": {
+       "flagged": 22,
+       "fraction": 0.6875,
+       "unmeasured_or_excluded": 0,
+       "valid": 32
+      },
+      "T": {
+       "flagged": 12,
+       "fraction": 0.375,
+       "unmeasured_or_excluded": 0,
+       "valid": 32
+      },
+      "both": {
+       "flagged": 8,
+       "fraction": 0.25,
+       "unmeasured_or_excluded": 0,
+       "valid": 32
+      },
+      "either": {
+       "flagged": 26,
+       "fraction": 0.8125,
+       "unmeasured_or_excluded": 0,
+       "valid": 32
+      }
+     },
+     "unflagged": 6
+    }
+   },
+   "distribution": {
+    "B": [
+     1.5872294100599336,
+     1.5908845377985554,
+     1.5958712957389465,
+     1.6079033523958768,
+     1.628377004603247,
+     1.6466082085579996,
+     1.673456813366701
+    ],
+    "Rparent": [
+     0.7989208808510342,
+     0.8942557282486782,
+     0.928787018524066,
+     0.9629170353134602,
+     0.9821194694272796,
+     0.9949189441491401,
+     0.9999233679106609
+    ],
+    "T": [
+     -0.15981196047136384,
+     -0.0011697167347465866,
+     0.0855028418627665,
+     0.2552532699969468,
+     0.4914560233298236,
+     0.7486367074302352,
+     2.1551751149427156
+    ],
+    "Tparent": [
+     0.60906108061415,
+     0.8186432412851451,
+     0.8758046089113048,
+     0.9354919608771979,
+     0.972225318360409,
+     0.9884770251065845,
+     0.9995088750801125
+    ],
+    "V0": [
+     1.1927056622663232,
+     1.293508853148212,
+     1.42252738268127,
+     2.0523697462142154,
+     3.8021974682789477,
+     36.12385679356952,
+     246.7416535086651
+    ],
+    "V3": [
+     0.8979219320415613,
+     0.9480602967042157,
+     0.9682760539863643,
+     0.9867915747124779,
+     0.9931912996645995,
+     0.9977687497391022,
+     0.9998549252865225
+    ],
+    "mask": [
+     0.0,
+     0.0,
+     0.0,
+     0.0037845338715781504,
+     0.006938312097893276,
+     0.008717043017535009,
+     0.013119717421470922
+    ],
+    "overlap_pixel_fraction": [
+     0.026415094339622643,
+     0.02830188679245283,
+     0.02887399731507883,
+     0.03018867924528302,
+     0.030578306544959046,
+     0.03113447258440091,
+     0.03275529865125241
+    ],
+    "overlap_residual_fraction": [
+     0.0017093773861744772,
+     0.007459668749633208,
+     0.013663750387008199,
+     0.022284218461650553,
+     0.032185176798345955,
+     0.07666210165798575,
+     0.2615795137898989
+    ],
+    "pR": [
+     0.7992327365728901,
+     0.8947900575761831,
+     0.928880395797633,
+     0.9631417618646636,
+     0.9823522464541372,
+     0.994970318424939,
+     1.0
+    ],
+    "rank_B": [
+     1.0,
+     10.9,
+     25.75,
+     50.5,
+     75.25,
+     90.10000000000001,
+     100.0
+    ],
+    "rank_V0": [
+     11.0,
+     534.3000000000001,
+     10631.25,
+     23911.0,
+     44529.75,
+     55295.8,
+     69208.0
+    ],
+    "rank_V3": [
+     39.0,
+     343.40000000000003,
+     973.75,
+     1891.5,
+     4524.5,
+     7457.600000000001,
+     14611.0
+    ],
+    "score_without_overlap": [
+     1.208828912153597,
+     1.301597677996417,
+     1.3911387999067717,
+     2.0761367619758246,
+     3.880634326716369,
+     36.35186079200421,
+     253.11379458105458
+    ],
+    "shift": [
+     -1.0,
+     281.5,
+     895.0,
+     1820.5,
+     4472.5,
+     7444.300000000001,
+     14525.0
+    ],
+    "snr": [
+     0.2892081338568597,
+     0.5916689096899128,
+     0.897970886498902,
+     2.0599936430308183,
+     3.0754247036408993,
+     16.565926116876067,
+     31.642010023545666
+    ],
+    "valid_fraction": [
+     0.9509433962264151,
+     0.9639622641509434,
+     0.969811320754717,
+     0.9820754716981133,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "z": [
+     1.500648,
+     1.5217775,
+     1.5550325,
+     1.6274245,
+     1.6919929999999999,
+     1.7325901,
+     1.74985
+    ],
+    "zero": [
+     0.0,
+     0.0,
+     0.0,
+     0.0037845338715781504,
+     0.006938312097893276,
+     0.008717043017535009,
+     0.013119717421470922
+    ]
+   },
+   "fold": {
+    "0": 19,
+    "1": 16,
+    "2": 20,
+    "3": 17,
+    "4": 28
+   },
+   "invalid_color": 4,
+   "missingR": 0,
+   "missingT": 0,
+   "missing_any": 0,
+   "n": 100,
+   "overlap_sensitive": 0,
+   "per_tile_max": 2,
+   "poor": 1,
+   "poorR": 0,
+   "poorT": 0,
+   "previous": 32,
+   "quality": {
+    "R": {
+     "flagged": 57,
+     "fraction": 0.59375,
+     "unmeasured_or_excluded": 4,
+     "valid": 96
+    },
+    "T": {
+     "flagged": 39,
+     "fraction": 0.39,
+     "unmeasured_or_excluded": 0,
+     "valid": 100
+    },
+    "both": {
+     "flagged": 22,
+     "fraction": 0.22916666666666666,
+     "unmeasured_or_excluded": 4,
+     "valid": 96
+    },
+    "either": {
+     "flagged": 70,
+     "fraction": 0.7291666666666666,
+     "unmeasured_or_excluded": 4,
+     "valid": 96
+    }
+   },
+   "saturated": 0,
+   "third": {
+    "0": 45,
+    "1": 32,
+    "2": 23
+   },
+   "tiles": 99,
+   "unflagged": 26
+  },
+  "B_only": {
+   "all": {
+    "R": {
+     "flagged": 59,
+     "fraction": 0.6082474226804123,
+     "unmeasured_or_excluded": 0,
+     "valid": 97
+    },
+    "T": {
+     "flagged": 37,
+     "fraction": 0.38144329896907214,
+     "unmeasured_or_excluded": 0,
+     "valid": 97
+    },
+    "both": {
+     "flagged": 25,
+     "fraction": 0.25773195876288657,
+     "unmeasured_or_excluded": 0,
+     "valid": 97
+    },
+    "either": {
+     "flagged": 71,
+     "fraction": 0.7319587628865979,
+     "unmeasured_or_excluded": 0,
+     "valid": 97
+    }
+   },
+   "by_exposure": {
+    "False": {
+     "all": {
+      "R": {
+       "flagged": 39,
+       "fraction": 0.5735294117647058,
+       "unmeasured_or_excluded": 0,
+       "valid": 68
+      },
+      "T": {
+       "flagged": 27,
+       "fraction": 0.39705882352941174,
+       "unmeasured_or_excluded": 0,
+       "valid": 68
+      },
+      "both": {
+       "flagged": 18,
+       "fraction": 0.2647058823529412,
+       "unmeasured_or_excluded": 0,
+       "valid": 68
+      },
+      "either": {
+       "flagged": 48,
+       "fraction": 0.7058823529411765,
+       "unmeasured_or_excluded": 0,
+       "valid": 68
+      }
+     },
+     "invalid_color": 4,
+     "missingR": 0,
+     "missingT": 0,
+     "n": 68,
+     "poorR": 0,
+     "poorT": 0,
+     "quality": {
+      "R": {
+       "flagged": 35,
+       "fraction": 0.546875,
+       "unmeasured_or_excluded": 4,
+       "valid": 64
+      },
+      "T": {
+       "flagged": 27,
+       "fraction": 0.39705882352941174,
+       "unmeasured_or_excluded": 0,
+       "valid": 68
+      },
+      "both": {
+       "flagged": 14,
+       "fraction": 0.21875,
+       "unmeasured_or_excluded": 4,
+       "valid": 64
+      },
+      "either": {
+       "flagged": 44,
+       "fraction": 0.6875,
+       "unmeasured_or_excluded": 4,
+       "valid": 64
+      }
+     },
+     "unflagged": 20
+    },
+    "True": {
+     "all": {
+      "R": {
+       "flagged": 20,
+       "fraction": 0.6896551724137931,
+       "unmeasured_or_excluded": 0,
+       "valid": 29
+      },
+      "T": {
+       "flagged": 10,
+       "fraction": 0.3448275862068966,
+       "unmeasured_or_excluded": 0,
+       "valid": 29
+      },
+      "both": {
+       "flagged": 7,
+       "fraction": 0.2413793103448276,
+       "unmeasured_or_excluded": 0,
+       "valid": 29
+      },
+      "either": {
+       "flagged": 23,
+       "fraction": 0.7931034482758621,
+       "unmeasured_or_excluded": 0,
+       "valid": 29
+      }
+     },
+     "invalid_color": 0,
+     "missingR": 0,
+     "missingT": 0,
+     "n": 29,
+     "poorR": 0,
+     "poorT": 0,
+     "quality": {
+      "R": {
+       "flagged": 20,
+       "fraction": 0.6896551724137931,
+       "unmeasured_or_excluded": 0,
+       "valid": 29
+      },
+      "T": {
+       "flagged": 10,
+       "fraction": 0.3448275862068966,
+       "unmeasured_or_excluded": 0,
+       "valid": 29
+      },
+      "both": {
+       "flagged": 7,
+       "fraction": 0.2413793103448276,
+       "unmeasured_or_excluded": 0,
+       "valid": 29
+      },
+      "either": {
+       "flagged": 23,
+       "fraction": 0.7931034482758621,
+       "unmeasured_or_excluded": 0,
+       "valid": 29
+      }
+     },
+     "unflagged": 6
+    }
+   },
+   "distribution": {
+    "B": [
+     1.5872294100599336,
+     1.5908738814336032,
+     1.5955603909438982,
+     1.607565214219429,
+     1.6301436608719495,
+     1.6477019473932462,
+     1.673456813366701
+    ],
+    "Rparent": [
+     0.7989208808510342,
+     0.8950460837519071,
+     0.9296970245849676,
+     0.9629971506795874,
+     0.9820332583267731,
+     0.995162425196631,
+     0.9999233679106609
+    ],
+    "T": [
+     -0.15981196047136384,
+     -0.003208295818761535,
+     0.0858450343266494,
+     0.2501307239255559,
+     0.4921808234660421,
+     0.7548634167085385,
+     2.1551751149427156
+    ],
+    "Tparent": [
+     0.60906108061415,
+     0.8168898208264831,
+     0.8759822498397748,
+     0.934401733218157,
+     0.9722984646250732,
+     0.9886943740073008,
+     0.9995088750801125
+    ],
+    "V0": [
+     1.1927056622663232,
+     1.293008252317316,
+     1.4033999798003767,
+     2.002818339424448,
+     3.3952759983248804,
+     32.84260664968558,
+     105.27669833318002
+    ],
+    "V3": [
+     0.8979219320415613,
+     0.9478222814871687,
+     0.9678586336440795,
+     0.9856452529846503,
+     0.9927608232789212,
+     0.9969548759558534,
+     0.9992804720103612
+    ],
+    "mask": [
+     0.0,
+     0.0,
+     0.0,
+     0.0036583827425255458,
+     0.006938312097893276,
+     0.00875488835625079,
+     0.013119717421470922
+    ],
+    "overlap_pixel_fraction": [
+     0.026415094339622643,
+     0.02830188679245283,
+     0.028790786948176585,
+     0.03018867924528302,
+     0.030534351145038167,
+     0.03115267632982153,
+     0.03275529865125241
+    ],
+    "overlap_residual_fraction": [
+     0.0017093773861744772,
+     0.007658051289935537,
+     0.013814556746977857,
+     0.02278161266680543,
+     0.03291990449933914,
+     0.07910578889730412,
+     0.2615795137898989
+    ],
+    "pR": [
+     0.7992327365728901,
+     0.8954932479605988,
+     0.9297022512708787,
+     0.963236337828247,
+     0.9822803195352215,
+     0.9952112949914523,
+     1.0
+    ],
+    "rank_B": [
+     1.0,
+     10.600000000000001,
+     25.0,
+     52.0,
+     76.0,
+     90.4,
+     100.0
+    ],
+    "rank_V0": [
+     90.0,
+     619.0000000000001,
+     12207.0,
+     24784.0,
+     45840.0,
+     55343.200000000004,
+     69208.0
+    ],
+    "rank_V3": [
+     123.0,
+     442.0,
+     1021.0,
+     2044.0,
+     4601.0,
+     7495.400000000001,
+     14611.0
+    ],
+    "score_without_overlap": [
+     1.208828912153597,
+     1.2994331038476226,
+     1.3869291940447426,
+     1.9737165491328323,
+     3.464771087747637,
+     33.1457992905769,
+     108.3061103787078
+    ],
+    "shift": [
+     36.0,
+     394.20000000000005,
+     933.0,
+     2005.0,
+     4594.0,
+     7481.200000000001,
+     14525.0
+    ],
+    "snr": [
+     0.2892081338568597,
+     0.5888479244738848,
+     0.8802771262777938,
+     1.8681592134294225,
+     3.001129129479426,
+     14.179091817183156,
+     31.642010023545666
+    ],
+    "valid_fraction": [
+     0.9509433962264151,
+     0.9633962264150944,
+     0.969811320754717,
+     0.9830188679245283,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "z": [
+     1.500648,
+     1.521638,
+     1.552349,
+     1.62862,
+     1.691944,
+     1.7290588,
+     1.74985
+    ],
+    "zero": [
+     0.0,
+     0.0,
+     0.0,
+     0.0036583827425255458,
+     0.006938312097893276,
+     0.00875488835625079,
+     0.013119717421470922
+    ]
+   },
+   "fold": {
+    "0": 18,
+    "1": 15,
+    "2": 20,
+    "3": 16,
+    "4": 28
+   },
+   "invalid_color": 4,
+   "missingR": 0,
+   "missingT": 0,
+   "missing_any": 0,
+   "n": 97,
+   "overlap_sensitive": 0,
+   "per_tile_max": 2,
+   "poor": 1,
+   "poorR": 0,
+   "poorT": 0,
+   "previous": 29,
+   "quality": {
+    "R": {
+     "flagged": 55,
+     "fraction": 0.5913978494623656,
+     "unmeasured_or_excluded": 4,
+     "valid": 93
+    },
+    "T": {
+     "flagged": 37,
+     "fraction": 0.38144329896907214,
+     "unmeasured_or_excluded": 0,
+     "valid": 97
+    },
+    "both": {
+     "flagged": 21,
+     "fraction": 0.22580645161290322,
+     "unmeasured_or_excluded": 4,
+     "valid": 93
+    },
+    "either": {
+     "flagged": 67,
+     "fraction": 0.7204301075268817,
+     "unmeasured_or_excluded": 4,
+     "valid": 93
+    }
+   },
+   "saturated": 0,
+   "third": {
+    "0": 45,
+    "1": 31,
+    "2": 21
+   },
+   "tiles": 96,
+   "unflagged": 26
+  },
+  "V3": {
+   "all": {
+    "R": {
+     "flagged": 10,
+     "fraction": 0.1,
+     "unmeasured_or_excluded": 0,
+     "valid": 100
+    },
+    "T": {
+     "flagged": 10,
+     "fraction": 0.1,
+     "unmeasured_or_excluded": 0,
+     "valid": 100
+    },
+    "both": {
+     "flagged": 1,
+     "fraction": 0.01,
+     "unmeasured_or_excluded": 0,
+     "valid": 100
+    },
+    "either": {
+     "flagged": 19,
+     "fraction": 0.19,
+     "unmeasured_or_excluded": 0,
+     "valid": 100
+    }
+   },
+   "by_exposure": {
+    "False": {
+     "all": {
+      "R": {
+       "flagged": 8,
+       "fraction": 0.12698412698412698,
+       "unmeasured_or_excluded": 0,
+       "valid": 63
+      },
+      "T": {
+       "flagged": 6,
+       "fraction": 0.09523809523809523,
+       "unmeasured_or_excluded": 0,
+       "valid": 63
+      },
+      "both": {
+       "flagged": 0,
+       "fraction": 0.0,
+       "unmeasured_or_excluded": 0,
+       "valid": 63
+      },
+      "either": {
+       "flagged": 14,
+       "fraction": 0.2222222222222222,
+       "unmeasured_or_excluded": 0,
+       "valid": 63
+      }
+     },
+     "invalid_color": 2,
+     "missingR": 0,
+     "missingT": 0,
+     "n": 63,
+     "poorR": 0,
+     "poorT": 0,
+     "quality": {
+      "R": {
+       "flagged": 7,
+       "fraction": 0.11475409836065574,
+       "unmeasured_or_excluded": 2,
+       "valid": 61
+      },
+      "T": {
+       "flagged": 6,
+       "fraction": 0.09523809523809523,
+       "unmeasured_or_excluded": 0,
+       "valid": 63
+      },
+      "both": {
+       "flagged": 0,
+       "fraction": 0.0,
+       "unmeasured_or_excluded": 2,
+       "valid": 61
+      },
+      "either": {
+       "flagged": 13,
+       "fraction": 0.21311475409836064,
+       "unmeasured_or_excluded": 2,
+       "valid": 61
+      }
+     },
+     "unflagged": 49
+    },
+    "True": {
+     "all": {
+      "R": {
+       "flagged": 2,
+       "fraction": 0.05405405405405406,
+       "unmeasured_or_excluded": 0,
+       "valid": 37
+      },
+      "T": {
+       "flagged": 4,
+       "fraction": 0.10810810810810811,
+       "unmeasured_or_excluded": 0,
+       "valid": 37
+      },
+      "both": {
+       "flagged": 1,
+       "fraction": 0.02702702702702703,
+       "unmeasured_or_excluded": 0,
+       "valid": 37
+      },
+      "either": {
+       "flagged": 5,
+       "fraction": 0.13513513513513514,
+       "unmeasured_or_excluded": 0,
+       "valid": 37
+      }
+     },
+     "invalid_color": 0,
+     "missingR": 0,
+     "missingT": 0,
+     "n": 37,
+     "poorR": 0,
+     "poorT": 0,
+     "quality": {
+      "R": {
+       "flagged": 2,
+       "fraction": 0.05405405405405406,
+       "unmeasured_or_excluded": 0,
+       "valid": 37
+      },
+      "T": {
+       "flagged": 4,
+       "fraction": 0.10810810810810811,
+       "unmeasured_or_excluded": 0,
+       "valid": 37
+      },
+      "both": {
+       "flagged": 1,
+       "fraction": 0.02702702702702703,
+       "unmeasured_or_excluded": 0,
+       "valid": 37
+      },
+      "either": {
+       "flagged": 5,
+       "fraction": 0.13513513513513514,
+       "unmeasured_or_excluded": 0,
+       "valid": 37
+      }
+     },
+     "unflagged": 32
+    }
+   },
+   "distribution": {
+    "B": [
+     1.1266339869281046,
+     1.2059558853735837,
+     1.2772625296457225,
+     1.3671084875289234,
+     1.46714953030028,
+     1.5290355107055793,
+     1.6137928573479416
+    ],
+    "Rparent": [
+     9.404847327978376e-05,
+     0.13134461450575788,
+     0.3944715172457034,
+     0.6835164375831633,
+     0.8534184878398807,
+     0.9484206823042572,
+     0.9997108880265844
+    ],
+    "T": [
+     -23.987665066404844,
+     -0.7270070888486599,
+     -0.369109669037985,
+     -0.15075211391183585,
+     0.0037806086963811207,
+     0.28837584267255534,
+     0.8878114914138878
+    ],
+    "Tparent": [
+     3.4831554601944993e-06,
+     0.08571139967119014,
+     0.28035047510240474,
+     0.62482235907153,
+     0.8225872182127233,
+     0.9423990581547637,
+     0.9925286315378828
+    ],
+    "V0": [
+     2.4815989538375,
+     2.7716236268131746,
+     3.3918448257483877,
+     4.960210860691798,
+     162.97856446119533,
+     247.23228286425126,
+     610.0156828460393
+    ],
+    "V3": [
+     0.9994197011460902,
+     0.9994314951677089,
+     0.9994422681662042,
+     0.9996454794062846,
+     0.9998608598859051,
+     1.0,
+     1.0
+    ],
+    "mask": [
+     0.0,
+     0.0,
+     0.0,
+     0.003973760565157058,
+     0.006465245363946007,
+     0.007846600227072034,
+     0.012867415163365712
+    ],
+    "overlap_pixel_fraction": [
+     0.026415094339622643,
+     0.02743492718724917,
+     0.02830188679245283,
+     0.029354207436399216,
+     0.030274442846228072,
+     0.03107400551546976,
+     0.03207547169811321
+    ],
+    "overlap_residual_fraction": [
+     0.0003038560803730115,
+     0.007207281260124213,
+     0.008734530874740631,
+     0.013073921400027277,
+     0.021488310790095298,
+     0.039854676187223846,
+     0.29775585902456647
+    ],
+    "pR": [
+     0.0,
+     0.1317164974454392,
+     0.3952482844989848,
+     0.6845717502544644,
+     0.8533918970904582,
+     0.948852483565909,
+     0.9997217197718102
+    ],
+    "rank_B": [
+     40.0,
+     523.3000000000001,
+     1747.0,
+     5621.5,
+     11880.5,
+     18896.100000000013,
+     28529.0
+    ],
+    "rank_V0": [
+     1.0,
+     10.9,
+     31.75,
+     7655.5,
+     12225.25,
+     15820.000000000004,
+     18355.0
+    ],
+    "rank_V3": [
+     1.0,
+     10.9,
+     25.75,
+     50.5,
+     75.25,
+     90.10000000000001,
+     100.0
+    ],
+    "score_without_overlap": [
+     2.5157059389042904,
+     2.830259396325077,
+     3.444803925426514,
+     4.896675529505834,
+     166.47361013678028,
+     249.41060776259678,
+     623.2358317804676
+    ],
+    "shift": [
+     -28457.0,
+     -18832.899999999998,
+     -11827.5,
+     -5552.5,
+     -1679.75,
+     -463.99999999999966,
+     50.0
+    ],
+    "snr": [
+     0.24575105894508756,
+     0.8128147506742002,
+     1.0944735381024875,
+     2.7992105384460366,
+     35.489396686572945,
+     45.66777259366459,
+     81.71659182776743
+    ],
+    "valid_fraction": [
+     0.9490566037735849,
+     0.9641509433962264,
+     0.9716981132075472,
+     0.9811320754716981,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "z": [
+     1.504581,
+     1.5405358,
+     1.57123875,
+     1.6506965,
+     1.71448825,
+     1.7391607,
+     1.748648
+    ],
+    "zero": [
+     0.0,
+     0.0,
+     0.0,
+     0.003973760565157058,
+     0.006465245363946007,
+     0.007846600227072034,
+     0.012867415163365712
+    ]
+   },
+   "fold": {
+    "0": 21,
+    "1": 16,
+    "2": 20,
+    "3": 19,
+    "4": 24
+   },
+   "invalid_color": 2,
+   "missingR": 0,
+   "missingT": 0,
+   "missing_any": 0,
+   "n": 100,
+   "overlap_sensitive": 0,
+   "per_tile_max": 2,
+   "poor": 0,
+   "poorR": 0,
+   "poorT": 0,
+   "previous": 37,
+   "quality": {
+    "R": {
+     "flagged": 9,
+     "fraction": 0.09183673469387756,
+     "unmeasured_or_excluded": 2,
+     "valid": 98
+    },
+    "T": {
+     "flagged": 10,
+     "fraction": 0.1,
+     "unmeasured_or_excluded": 0,
+     "valid": 100
+    },
+    "both": {
+     "flagged": 1,
+     "fraction": 0.01020408163265306,
+     "unmeasured_or_excluded": 2,
+     "valid": 98
+    },
+    "either": {
+     "flagged": 18,
+     "fraction": 0.1836734693877551,
+     "unmeasured_or_excluded": 2,
+     "valid": 98
+    }
+   },
+   "saturated": 23,
+   "third": {
+    "0": 37,
+    "1": 28,
+    "2": 35
+   },
+   "tiles": 98,
+   "unflagged": 81
+  },
+  "V3_only": {
+   "all": {
+    "R": {
+     "flagged": 8,
+     "fraction": 0.08247422680412371,
+     "unmeasured_or_excluded": 0,
+     "valid": 97
+    },
+    "T": {
+     "flagged": 8,
+     "fraction": 0.08247422680412371,
+     "unmeasured_or_excluded": 0,
+     "valid": 97
+    },
+    "both": {
+     "flagged": 0,
+     "fraction": 0.0,
+     "unmeasured_or_excluded": 0,
+     "valid": 97
+    },
+    "either": {
+     "flagged": 16,
+     "fraction": 0.16494845360824742,
+     "unmeasured_or_excluded": 0,
+     "valid": 97
+    }
+   },
+   "by_exposure": {
+    "False": {
+     "all": {
+      "R": {
+       "flagged": 8,
+       "fraction": 0.12698412698412698,
+       "unmeasured_or_excluded": 0,
+       "valid": 63
+      },
+      "T": {
+       "flagged": 6,
+       "fraction": 0.09523809523809523,
+       "unmeasured_or_excluded": 0,
+       "valid": 63
+      },
+      "both": {
+       "flagged": 0,
+       "fraction": 0.0,
+       "unmeasured_or_excluded": 0,
+       "valid": 63
+      },
+      "either": {
+       "flagged": 14,
+       "fraction": 0.2222222222222222,
+       "unmeasured_or_excluded": 0,
+       "valid": 63
+      }
+     },
+     "invalid_color": 2,
+     "missingR": 0,
+     "missingT": 0,
+     "n": 63,
+     "poorR": 0,
+     "poorT": 0,
+     "quality": {
+      "R": {
+       "flagged": 7,
+       "fraction": 0.11475409836065574,
+       "unmeasured_or_excluded": 2,
+       "valid": 61
+      },
+      "T": {
+       "flagged": 6,
+       "fraction": 0.09523809523809523,
+       "unmeasured_or_excluded": 0,
+       "valid": 63
+      },
+      "both": {
+       "flagged": 0,
+       "fraction": 0.0,
+       "unmeasured_or_excluded": 2,
+       "valid": 61
+      },
+      "either": {
+       "flagged": 13,
+       "fraction": 0.21311475409836064,
+       "unmeasured_or_excluded": 2,
+       "valid": 61
+      }
+     },
+     "unflagged": 49
+    },
+    "True": {
+     "all": {
+      "R": {
+       "flagged": 0,
+       "fraction": 0.0,
+       "unmeasured_or_excluded": 0,
+       "valid": 34
+      },
+      "T": {
+       "flagged": 2,
+       "fraction": 0.058823529411764705,
+       "unmeasured_or_excluded": 0,
+       "valid": 34
+      },
+      "both": {
+       "flagged": 0,
+       "fraction": 0.0,
+       "unmeasured_or_excluded": 0,
+       "valid": 34
+      },
+      "either": {
+       "flagged": 2,
+       "fraction": 0.058823529411764705,
+       "unmeasured_or_excluded": 0,
+       "valid": 34
+      }
+     },
+     "invalid_color": 0,
+     "missingR": 0,
+     "missingT": 0,
+     "n": 34,
+     "poorR": 0,
+     "poorT": 0,
+     "quality": {
+      "R": {
+       "flagged": 0,
+       "fraction": 0.0,
+       "unmeasured_or_excluded": 0,
+       "valid": 34
+      },
+      "T": {
+       "flagged": 2,
+       "fraction": 0.058823529411764705,
+       "unmeasured_or_excluded": 0,
+       "valid": 34
+      },
+      "both": {
+       "flagged": 0,
+       "fraction": 0.0,
+       "unmeasured_or_excluded": 0,
+       "valid": 34
+      },
+      "either": {
+       "flagged": 2,
+       "fraction": 0.058823529411764705,
+       "unmeasured_or_excluded": 0,
+       "valid": 34
+      }
+     },
+     "unflagged": 32
+    }
+   },
+   "distribution": {
+    "B": [
+     1.1266339869281046,
+     1.2016607775236412,
+     1.2699771315698827,
+     1.3655399060158064,
+     1.4509352667074102,
+     1.5208733329349398,
+     1.5815661342591922
+    ],
+    "Rparent": [
+     9.404847327978376e-05,
+     0.13000912618518495,
+     0.3882355809757355,
+     0.6750590415415589,
+     0.8130072521822729,
+     0.9306988149892367,
+     0.9997108880265844
+    ],
+    "T": [
+     -23.987665066404844,
+     -0.748813274944609,
+     -0.382153680775853,
+     -0.15819833140000258,
+     -0.01172882319911942,
+     0.23245765586794623,
+     0.8878114914138878
+    ],
+    "Tparent": [
+     3.4831554601944993e-06,
+     0.08055354306573413,
+     0.26643701061665787,
+     0.6119242344024298,
+     0.8090986986931201,
+     0.9299014963635857,
+     0.9925286315378828
+    ],
+    "V0": [
+     2.4815989538375,
+     2.7587226595265477,
+     3.3831945477417067,
+     4.922831976912903,
+     160.36026224636873,
+     242.08537163280943,
+     610.0156828460393
+    ],
+    "V3": [
+     0.9994197011460902,
+     0.9994314951677089,
+     0.9994434395436205,
+     0.9997121888041445,
+     0.9998608598859051,
+     1.0,
+     1.0
+    ],
+    "mask": [
+     0.0,
+     0.0,
+     0.0,
+     0.0039106850006307555,
+     0.006433707581682856,
+     0.007922290904503597,
+     0.012867415163365712
+    ],
+    "overlap_pixel_fraction": [
+     0.026415094339622643,
+     0.027386767572526085,
+     0.02830188679245283,
+     0.029354207436399216,
+     0.030245746691871456,
+     0.031092138566733405,
+     0.03207547169811321
+    ],
+    "overlap_residual_fraction": [
+     0.0003038560803730115,
+     0.007270627021204368,
+     0.009032773131437917,
+     0.013099388606980109,
+     0.02252121623400344,
+     0.04034531285747204,
+     0.29775585902456647
+    ],
+    "pR": [
+     0.0,
+     0.13041460582150127,
+     0.3888162672476398,
+     0.6762364980102331,
+     0.8136761959488579,
+     0.930954838419237,
+     0.9997217197718102
+    ],
+    "rank_B": [
+     115.0,
+     649.6,
+     2175.0,
+     5706.0,
+     12509.0,
+     19367.40000000001,
+     28529.0
+    ],
+    "rank_V0": [
+     1.0,
+     11.200000000000003,
+     33.0,
+     7730.0,
+     12271.0,
+     15919.000000000002,
+     18355.0
+    ],
+    "rank_V3": [
+     1.0,
+     10.600000000000001,
+     25.0,
+     50.0,
+     74.0,
+     88.4,
+     100.0
+    ],
+    "score_without_overlap": [
+     2.5157059389042904,
+     2.814389510729008,
+     3.427511468545901,
+     4.789633201428045,
+     163.53139612484352,
+     243.72335799993851,
+     623.2358317804676
+    ],
+    "shift": [
+     -28457.0,
+     -19306.6,
+     -12486.0,
+     -5653.0,
+     -2138.0,
+     -616.3999999999997,
+     -58.0
+    ],
+    "snr": [
+     0.24575105894508756,
+     0.7932190522469927,
+     1.0888399197951495,
+     2.6390240462594425,
+     36.50533610207426,
+     45.8909084209487,
+     81.71659182776743
+    ],
+    "valid_fraction": [
+     0.9490566037735849,
+     0.9641509433962264,
+     0.9716981132075472,
+     0.9811320754716981,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "z": [
+     1.504581,
+     1.5396022,
+     1.574248,
+     1.650744,
+     1.713207,
+     1.7382258,
+     1.748648
+    ],
+    "zero": [
+     0.0,
+     0.0,
+     0.0,
+     0.0039106850006307555,
+     0.006433707581682856,
+     0.007922290904503597,
+     0.012867415163365712
+    ]
+   },
+   "fold": {
+    "0": 20,
+    "1": 15,
+    "2": 20,
+    "3": 18,
+    "4": 24
+   },
+   "invalid_color": 2,
+   "missingR": 0,
+   "missingT": 0,
+   "missing_any": 0,
+   "n": 97,
+   "overlap_sensitive": 0,
+   "per_tile_max": 2,
+   "poor": 0,
+   "poorR": 0,
+   "poorT": 0,
+   "previous": 34,
+   "quality": {
+    "R": {
+     "flagged": 7,
+     "fraction": 0.07368421052631578,
+     "unmeasured_or_excluded": 2,
+     "valid": 95
+    },
+    "T": {
+     "flagged": 8,
+     "fraction": 0.08247422680412371,
+     "unmeasured_or_excluded": 0,
+     "valid": 97
+    },
+    "both": {
+     "flagged": 0,
+     "fraction": 0.0,
+     "unmeasured_or_excluded": 2,
+     "valid": 95
+    },
+    "either": {
+     "flagged": 15,
+     "fraction": 0.15789473684210525,
+     "unmeasured_or_excluded": 2,
+     "valid": 95
+    }
+   },
+   "saturated": 23,
+   "third": {
+    "0": 37,
+    "1": 27,
+    "2": 33
+   },
+   "tiles": 95,
+   "unflagged": 81
+  },
+  "blend125": {
+   "all": {
+    "R": {
+     "flagged": 79,
+     "fraction": 0.632,
+     "unmeasured_or_excluded": 0,
+     "valid": 125
+    },
+    "T": {
+     "flagged": 45,
+     "fraction": 0.36,
+     "unmeasured_or_excluded": 0,
+     "valid": 125
+    },
+    "both": {
+     "flagged": 30,
+     "fraction": 0.24,
+     "unmeasured_or_excluded": 0,
+     "valid": 125
+    },
+    "either": {
+     "flagged": 94,
+     "fraction": 0.752,
+     "unmeasured_or_excluded": 0,
+     "valid": 125
+    }
+   },
+   "by_exposure": {
+    "False": {
+     "all": {
+      "R": {
+       "flagged": 51,
+       "fraction": 0.6,
+       "unmeasured_or_excluded": 0,
+       "valid": 85
+      },
+      "T": {
+       "flagged": 31,
+       "fraction": 0.36470588235294116,
+       "unmeasured_or_excluded": 0,
+       "valid": 85
+      },
+      "both": {
+       "flagged": 20,
+       "fraction": 0.23529411764705882,
+       "unmeasured_or_excluded": 0,
+       "valid": 85
+      },
+      "either": {
+       "flagged": 62,
+       "fraction": 0.7294117647058823,
+       "unmeasured_or_excluded": 0,
+       "valid": 85
+      }
+     },
+     "invalid_color": 4,
+     "missingR": 0,
+     "missingT": 0,
+     "n": 85,
+     "poorR": 0,
+     "poorT": 0,
+     "quality": {
+      "R": {
+       "flagged": 47,
+       "fraction": 0.5802469135802469,
+       "unmeasured_or_excluded": 4,
+       "valid": 81
+      },
+      "T": {
+       "flagged": 31,
+       "fraction": 0.36470588235294116,
+       "unmeasured_or_excluded": 0,
+       "valid": 85
+      },
+      "both": {
+       "flagged": 16,
+       "fraction": 0.19753086419753085,
+       "unmeasured_or_excluded": 4,
+       "valid": 81
+      },
+      "either": {
+       "flagged": 58,
+       "fraction": 0.7160493827160493,
+       "unmeasured_or_excluded": 4,
+       "valid": 81
+      }
+     },
+     "unflagged": 23
+    },
+    "True": {
+     "all": {
+      "R": {
+       "flagged": 28,
+       "fraction": 0.7,
+       "unmeasured_or_excluded": 0,
+       "valid": 40
+      },
+      "T": {
+       "flagged": 14,
+       "fraction": 0.35,
+       "unmeasured_or_excluded": 0,
+       "valid": 40
+      },
+      "both": {
+       "flagged": 10,
+       "fraction": 0.25,
+       "unmeasured_or_excluded": 0,
+       "valid": 40
+      },
+      "either": {
+       "flagged": 32,
+       "fraction": 0.8,
+       "unmeasured_or_excluded": 0,
+       "valid": 40
+      }
+     },
+     "invalid_color": 0,
+     "missingR": 0,
+     "missingT": 0,
+     "n": 40,
+     "poorR": 0,
+     "poorT": 0,
+     "quality": {
+      "R": {
+       "flagged": 28,
+       "fraction": 0.7,
+       "unmeasured_or_excluded": 0,
+       "valid": 40
+      },
+      "T": {
+       "flagged": 14,
+       "fraction": 0.35,
+       "unmeasured_or_excluded": 0,
+       "valid": 40
+      },
+      "both": {
+       "flagged": 10,
+       "fraction": 0.25,
+       "unmeasured_or_excluded": 0,
+       "valid": 40
+      },
+      "either": {
+       "flagged": 32,
+       "fraction": 0.8,
+       "unmeasured_or_excluded": 0,
+       "valid": 40
+      }
+     },
+     "unflagged": 8
+    }
+   },
+   "distribution": {
+    "B": [
+     1.5798129033689015,
+     1.5826205140436373,
+     1.590125761488542,
+     1.6022644819701062,
+     1.6197003374603884,
+     1.6409022271297382,
+     1.673456813366701
+    ],
+    "Rparent": [
+     0.7989208808510342,
+     0.8947904112356576,
+     0.9298433222100695,
+     0.9628369199473329,
+     0.9820088753892562,
+     0.9945166256801098,
+     0.9999233679106609
+    ],
+    "T": [
+     -0.15981196047136384,
+     -0.014106877583395348,
+     0.08145517716493476,
+     0.24676406687230842,
+     0.46836869273780357,
+     0.729417393351262,
+     2.1551751149427156
+    ],
+    "Tparent": [
+     0.60906108061415,
+     0.8071258394404659,
+     0.8735579736394795,
+     0.9335170117312676,
+     0.9698741884247778,
+     0.9876842589238443,
+     0.9995088750801125
+    ],
+    "V0": [
+     1.1927056622663232,
+     1.292674518430052,
+     1.4822533974383254,
+     2.0675424821697272,
+     3.3088025460165307,
+     33.633933668579935,
+     246.7416535086651
+    ],
+    "V3": [
+     0.8979219320415613,
+     0.9476636046758042,
+     0.9678586336440795,
+     0.9852628595720561,
+     0.9930536260072242,
+     0.997613586983055,
+     0.9998549252865225
+    ],
+    "mask": [
+     0.0,
+     0.0,
+     0.0,
+     0.004036836129683361,
+     0.006938312097893276,
+     0.008704427904629747,
+     0.014759682099154788
+    ],
+    "overlap_pixel_fraction": [
+     0.025193798449612403,
+     0.02830188679245283,
+     0.028462998102466792,
+     0.03018867924528302,
+     0.03076923076923077,
+     0.031189083820662766,
+     0.03275529865125241
+    ],
+    "overlap_residual_fraction": [
+     0.0017093773861744772,
+     0.007806002530812229,
+     0.013736617608554234,
+     0.02214565206367614,
+     0.03194026756468156,
+     0.07457061937174933,
+     0.2615795137898989
+    ],
+    "pR": [
+     0.7992327365728901,
+     0.8952682131467888,
+     0.9298096050014208,
+     0.9630471859010802,
+     0.9822569198012775,
+     0.9945954927245094,
+     1.0
+    ],
+    "rank_B": [
+     1.0,
+     13.4,
+     32.0,
+     63.0,
+     94.0,
+     112.60000000000001,
+     125.0
+    ],
+    "rank_V0": [
+     11.0,
+     598.0,
+     12610.0,
+     23652.0,
+     40846.0,
+     55374.8,
+     69208.0
+    ],
+    "rank_V3": [
+     39.0,
+     366.0,
+     993.0,
+     2097.0,
+     4601.0,
+     7520.600000000001,
+     14611.0
+    ],
+    "score_without_overlap": [
+     1.207953803158051,
+     1.2979900544150933,
+     1.4613779212757885,
+     2.077364161904237,
+     3.3675695784266266,
+     33.64840588619154,
+     253.11379458105458
+    ],
+    "shift": [
+     -58.0,
+     297.2,
+     898.0,
+     2007.0,
+     4488.0,
+     7505.800000000001,
+     14525.0
+    ],
+    "snr": [
+     0.2892081338568597,
+     0.5957613412393494,
+     0.9038688065726047,
+     2.2365686469352757,
+     2.9332758906947802,
+     14.448746740651227,
+     31.642010023545666
+    ],
+    "valid_fraction": [
+     0.9490566037735849,
+     0.9622641509433962,
+     0.969811320754717,
+     0.9811320754716981,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "z": [
+     1.500648,
+     1.521545,
+     1.557869,
+     1.617128,
+     1.69214,
+     1.7328106,
+     1.74985
+    ],
+    "zero": [
+     0.0,
+     0.0,
+     0.0,
+     0.004036836129683361,
+     0.006938312097893276,
+     0.008704427904629747,
+     0.014759682099154788
+    ]
+   },
+   "fold": {
+    "0": 21,
+    "1": 18,
+    "2": 27,
+    "3": 23,
+    "4": 36
+   },
+   "invalid_color": 4,
+   "missingR": 0,
+   "missingT": 0,
+   "missing_any": 0,
+   "n": 125,
+   "overlap_sensitive": 0,
+   "per_tile_max": 2,
+   "poor": 1,
+   "poorR": 0,
+   "poorT": 0,
+   "previous": 40,
+   "quality": {
+    "R": {
+     "flagged": 75,
+     "fraction": 0.6198347107438017,
+     "unmeasured_or_excluded": 4,
+     "valid": 121
+    },
+    "T": {
+     "flagged": 45,
+     "fraction": 0.36,
+     "unmeasured_or_excluded": 0,
+     "valid": 125
+    },
+    "both": {
+     "flagged": 26,
+     "fraction": 0.21487603305785125,
+     "unmeasured_or_excluded": 4,
+     "valid": 121
+    },
+    "either": {
+     "flagged": 90,
+     "fraction": 0.743801652892562,
+     "unmeasured_or_excluded": 4,
+     "valid": 121
+    }
+   },
+   "saturated": 0,
+   "third": {
+    "0": 53,
+    "1": 46,
+    "2": 26
+   },
+   "tiles": 123,
+   "unflagged": 31
+  },
+  "mixed125": {
+   "all": {
+    "R": {
+     "flagged": 29,
+     "fraction": 0.232,
+     "unmeasured_or_excluded": 0,
+     "valid": 125
+    },
+    "T": {
+     "flagged": 21,
+     "fraction": 0.168,
+     "unmeasured_or_excluded": 0,
+     "valid": 125
+    },
+    "both": {
+     "flagged": 10,
+     "fraction": 0.08,
+     "unmeasured_or_excluded": 0,
+     "valid": 125
+    },
+    "either": {
+     "flagged": 40,
+     "fraction": 0.32,
+     "unmeasured_or_excluded": 0,
+     "valid": 125
+    }
+   },
+   "by_exposure": {
+    "False": {
+     "all": {
+      "R": {
+       "flagged": 19,
+       "fraction": 0.24050632911392406,
+       "unmeasured_or_excluded": 0,
+       "valid": 79
+      },
+      "T": {
+       "flagged": 13,
+       "fraction": 0.16455696202531644,
+       "unmeasured_or_excluded": 0,
+       "valid": 79
+      },
+      "both": {
+       "flagged": 5,
+       "fraction": 0.06329113924050633,
+       "unmeasured_or_excluded": 0,
+       "valid": 79
+      },
+      "either": {
+       "flagged": 27,
+       "fraction": 0.34177215189873417,
+       "unmeasured_or_excluded": 0,
+       "valid": 79
+      }
+     },
+     "invalid_color": 3,
+     "missingR": 0,
+     "missingT": 0,
+     "n": 79,
+     "poorR": 0,
+     "poorT": 0,
+     "quality": {
+      "R": {
+       "flagged": 17,
+       "fraction": 0.2236842105263158,
+       "unmeasured_or_excluded": 3,
+       "valid": 76
+      },
+      "T": {
+       "flagged": 13,
+       "fraction": 0.16455696202531644,
+       "unmeasured_or_excluded": 0,
+       "valid": 79
+      },
+      "both": {
+       "flagged": 4,
+       "fraction": 0.05263157894736842,
+       "unmeasured_or_excluded": 3,
+       "valid": 76
+      },
+      "either": {
+       "flagged": 25,
+       "fraction": 0.32894736842105265,
+       "unmeasured_or_excluded": 3,
+       "valid": 76
+      }
+     },
+     "unflagged": 52
+    },
+    "True": {
+     "all": {
+      "R": {
+       "flagged": 10,
+       "fraction": 0.21739130434782608,
+       "unmeasured_or_excluded": 0,
+       "valid": 46
+      },
+      "T": {
+       "flagged": 8,
+       "fraction": 0.17391304347826086,
+       "unmeasured_or_excluded": 0,
+       "valid": 46
+      },
+      "both": {
+       "flagged": 5,
+       "fraction": 0.10869565217391304,
+       "unmeasured_or_excluded": 0,
+       "valid": 46
+      },
+      "either": {
+       "flagged": 13,
+       "fraction": 0.2826086956521739,
+       "unmeasured_or_excluded": 0,
+       "valid": 46
+      }
+     },
+     "invalid_color": 0,
+     "missingR": 0,
+     "missingT": 0,
+     "n": 46,
+     "poorR": 0,
+     "poorT": 0,
+     "quality": {
+      "R": {
+       "flagged": 10,
+       "fraction": 0.21739130434782608,
+       "unmeasured_or_excluded": 0,
+       "valid": 46
+      },
+      "T": {
+       "flagged": 8,
+       "fraction": 0.17391304347826086,
+       "unmeasured_or_excluded": 0,
+       "valid": 46
+      },
+      "both": {
+       "flagged": 5,
+       "fraction": 0.10869565217391304,
+       "unmeasured_or_excluded": 0,
+       "valid": 46
+      },
+      "either": {
+       "flagged": 13,
+       "fraction": 0.2826086956521739,
+       "unmeasured_or_excluded": 0,
+       "valid": 46
+      }
+     },
+     "unflagged": 33
+    }
+   },
+   "distribution": {
+    "B": [
+     1.1266339869281046,
+     1.213776209382929,
+     1.290031688244364,
+     1.406475113983258,
+     1.5663729139129796,
+     1.6409022271297382,
+     1.673456813366701
+    ],
+    "Rparent": [
+     9.404847327978376e-05,
+     0.16864702562995063,
+     0.4987251206955407,
+     0.7597653664755509,
+     0.9360923207679929,
+     0.9833624767491275,
+     0.9997108880265844
+    ],
+    "T": [
+     -23.987665066404844,
+     -0.6343149795130167,
+     -0.2680610950515138,
+     -0.06536169663256709,
+     0.19798592036720736,
+     0.5343362126545064,
+     2.107030485017807
+    ],
+    "Tparent": [
+     3.4831554601944993e-06,
+     0.11446972441273999,
+     0.41253448323905595,
+     0.7526646139270488,
+     0.9204133808900159,
+     0.9760964973388692,
+     0.9994601109036698
+    ],
+    "V0": [
+     1.1944800806255278,
+     1.7105802140230157,
+     2.8873081209261446,
+     4.3291955025731825,
+     138.42056213557393,
+     212.0116011342676,
+     610.0156828460393
+    ],
+    "V3": [
+     0.9061079545454546,
+     0.9698359169831091,
+     0.999424377608289,
+     0.9995736213757817,
+     0.9998579747195001,
+     1.0,
+     1.0
+    ],
+    "mask": [
+     0.0,
+     0.0,
+     0.0,
+     0.0039106850006307555,
+     0.006559858710735461,
+     0.008073672259366721,
+     0.013119717421470922
+    ],
+    "overlap_pixel_fraction": [
+     0.026415094339622643,
+     0.027450980392156862,
+     0.02830188679245283,
+     0.029354207436399216,
+     0.030245746691871456,
+     0.0311284046692607,
+     0.03207547169811321
+    ],
+    "overlap_residual_fraction": [
+     0.0003038560803730115,
+     0.007323507760863275,
+     0.009457730493794109,
+     0.01473766614458362,
+     0.02414524468961003,
+     0.04556334583662553,
+     0.29775585902456647
+    ],
+    "pR": [
+     0.0,
+     0.16892132476244853,
+     0.4999273783587509,
+     0.7603485838779956,
+     0.9363853391377616,
+     0.9833896678452634,
+     0.9997217197718102
+    ],
+    "rank_B": [
+     1.0,
+     13.4,
+     195.0,
+     3743.0,
+     10825.0,
+     18019.600000000006,
+     28529.0
+    ],
+    "rank_V0": [
+     1.0,
+     13.4,
+     50.0,
+     9083.0,
+     15035.0,
+     32534.000000000087,
+     68890.0
+    ],
+    "rank_V3": [
+     1.0,
+     13.4,
+     32.0,
+     63.0,
+     94.0,
+     4327.800000000006,
+     13428.0
+    ],
+    "score_without_overlap": [
+     1.217510900304551,
+     1.7059206011521124,
+     2.9227474853944138,
+     4.313798022066463,
+     142.80379863795048,
+     215.47404518811263,
+     623.2358317804676
+    ],
+    "shift": [
+     -28457.0,
+     -17961.2,
+     -10740.0,
+     -3647.0,
+     -166.0,
+     4319.200000000006,
+     13406.0
+    ],
+    "snr": [
+     0.24575105894508756,
+     0.6879681837771732,
+     1.0102743734903041,
+     2.2521716040584883,
+     25.05355583885467,
+     44.735502356275916,
+     81.71659182776743
+    ],
+    "valid_fraction": [
+     0.9490566037735849,
+     0.9641509433962264,
+     0.9716981132075472,
+     0.9811320754716981,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "z": [
+     1.501103,
+     1.5299386,
+     1.569502,
+     1.643974,
+     1.710651,
+     1.734706,
+     1.748648
+    ],
+    "zero": [
+     0.0,
+     0.0,
+     0.0,
+     0.0039106850006307555,
+     0.006559858710735461,
+     0.008073672259366721,
+     0.013119717421470922
+    ]
+   },
+   "fold": {
+    "0": 24,
+    "1": 21,
+    "2": 25,
+    "3": 24,
+    "4": 31
+   },
+   "invalid_color": 3,
+   "missingR": 0,
+   "missingT": 0,
+   "missing_any": 0,
+   "n": 125,
+   "overlap_sensitive": 0,
+   "per_tile_max": 2,
+   "poor": 0,
+   "poorR": 0,
+   "poorT": 0,
+   "previous": 46,
+   "quality": {
+    "R": {
+     "flagged": 27,
+     "fraction": 0.22131147540983606,
+     "unmeasured_or_excluded": 3,
+     "valid": 122
+    },
+    "T": {
+     "flagged": 21,
+     "fraction": 0.168,
+     "unmeasured_or_excluded": 0,
+     "valid": 125
+    },
+    "both": {
+     "flagged": 9,
+     "fraction": 0.07377049180327869,
+     "unmeasured_or_excluded": 3,
+     "valid": 122
+    },
+    "either": {
+     "flagged": 38,
+     "fraction": 0.3114754098360656,
+     "unmeasured_or_excluded": 3,
+     "valid": 122
+    }
+   },
+   "saturated": 23,
+   "third": {
+    "0": 51,
+    "1": 36,
+    "2": 38
+   },
+   "tiles": 123,
+   "unflagged": 85
+  },
+  "parent": {
+   "all": {
+    "R": {
+     "flagged": 7177,
+     "fraction": 0.04999895501696356,
+     "unmeasured_or_excluded": 5,
+     "valid": 143543
+    },
+    "T": {
+     "flagged": 7177,
+     "fraction": 0.049997213475631845,
+     "unmeasured_or_excluded": 0,
+     "valid": 143548
+    },
+    "both": {
+     "flagged": 554,
+     "fraction": 0.003859470681259274,
+     "unmeasured_or_excluded": 5,
+     "valid": 143543
+    },
+    "either": {
+     "flagged": 13800,
+     "fraction": 0.09613843935266785,
+     "unmeasured_or_excluded": 5,
+     "valid": 143543
+    }
+   },
+   "by_exposure": {
+    "False": {
+     "all": {
+      "R": {
+       "flagged": 5269,
+       "fraction": 0.049882134641055016,
+       "unmeasured_or_excluded": 5,
+       "valid": 105629
+      },
+      "T": {
+       "flagged": 5188,
+       "fraction": 0.04911297498911335,
+       "unmeasured_or_excluded": 0,
+       "valid": 105634
+      },
+      "both": {
+       "flagged": 400,
+       "fraction": 0.0037868388416059983,
+       "unmeasured_or_excluded": 5,
+       "valid": 105629
+      },
+      "either": {
+       "flagged": 10057,
+       "fraction": 0.09521059557507881,
+       "unmeasured_or_excluded": 5,
+       "valid": 105629
+      }
+     },
+     "invalid_color": 136,
+     "missingR": 5,
+     "missingT": 0,
+     "n": 105634,
+     "poorR": 15,
+     "poorT": 0,
+     "quality": {
+      "R": {
+       "flagged": 5141,
+       "fraction": 0.0487377112899709,
+       "unmeasured_or_excluded": 151,
+       "valid": 105483
+      },
+      "T": {
+       "flagged": 5188,
+       "fraction": 0.04911297498911335,
+       "unmeasured_or_excluded": 0,
+       "valid": 105634
+      },
+      "both": {
+       "flagged": 371,
+       "fraction": 0.0035171544229875905,
+       "unmeasured_or_excluded": 151,
+       "valid": 105483
+      },
+      "either": {
+       "flagged": 9925,
+       "fraction": 0.09409099096536883,
+       "unmeasured_or_excluded": 151,
+       "valid": 105483
+      }
+     },
+     "unflagged": 95577
+    },
+    "True": {
+     "all": {
+      "R": {
+       "flagged": 1908,
+       "fraction": 0.050324418420636174,
+       "unmeasured_or_excluded": 0,
+       "valid": 37914
+      },
+      "T": {
+       "flagged": 1989,
+       "fraction": 0.052460832410191484,
+       "unmeasured_or_excluded": 0,
+       "valid": 37914
+      },
+      "both": {
+       "flagged": 154,
+       "fraction": 0.004061824128290341,
+       "unmeasured_or_excluded": 0,
+       "valid": 37914
+      },
+      "either": {
+       "flagged": 3743,
+       "fraction": 0.09872342670253732,
+       "unmeasured_or_excluded": 0,
+       "valid": 37914
+      }
+     },
+     "invalid_color": 42,
+     "missingR": 0,
+     "missingT": 0,
+     "n": 37914,
+     "poorR": 7,
+     "poorT": 0,
+     "quality": {
+      "R": {
+       "flagged": 1869,
+       "fraction": 0.04935956688234518,
+       "unmeasured_or_excluded": 49,
+       "valid": 37865
+      },
+      "T": {
+       "flagged": 1989,
+       "fraction": 0.052460832410191484,
+       "unmeasured_or_excluded": 0,
+       "valid": 37914
+      },
+      "both": {
+       "flagged": 145,
+       "fraction": 0.0038293938993793743,
+       "unmeasured_or_excluded": 49,
+       "valid": 37865
+      },
+      "either": {
+       "flagged": 3702,
+       "fraction": 0.0977683876931203,
+       "unmeasured_or_excluded": 49,
+       "valid": 37865
+      }
+     },
+     "unflagged": 34171
+    }
+   },
+   "distribution": {
+    "B": [
+     0.03663195548990934,
+     0.3759690740918397,
+     0.5478371306718179,
+     0.8102682298820368,
+     1.0715592835486345,
+     1.2496132777472304,
+     1.673456813366701
+    ],
+    "Rparent": [
+     9.404847327978376e-05,
+     0.1000048765875034,
+     0.25000522491518223,
+     0.5000174163839407,
+     0.75,
+     0.8999811903053441,
+     0.9999233679106609
+    ],
+    "T": [
+     -23.987665066404844,
+     -0.677211851235508,
+     -0.3999508951671945,
+     -0.21809399164682897,
+     -0.06748525198075513,
+     0.13887114901732858,
+     7.6779028268730025
+    ],
+    "Tparent": [
+     3.4831554601944993e-06,
+     0.10000278652436816,
+     0.2500017415777301,
+     0.5,
+     0.74999825842227,
+     0.8999972134756319,
+     0.9999965168445398
+    ],
+    "V0": [
+     0.6736795966807931,
+     0.9741289501361895,
+     1.0455189637064075,
+     1.1792258951414318,
+     1.589042696668978,
+     2.990833478707112,
+     610.0156828460393
+    ],
+    "V3": [
+     0.0,
+     0.1009571924573093,
+     0.2506318449873631,
+     0.4994650042612446,
+     0.7515941618251382,
+     0.8996082982736109,
+     1.0
+    ],
+    "mask": [
+     0.0,
+     0.0,
+     0.00025230225810521004,
+     0.004667591774946386,
+     0.006812160968840671,
+     0.008830579033682352,
+     0.1884697868045919
+    ],
+    "overlap_pixel_fraction": [
+     0.023166023166023165,
+     0.02830188679245283,
+     0.028790786948176585,
+     0.03018867924528302,
+     0.030828516377649325,
+     0.031189083820662766,
+     0.03755868544600939
+    ],
+    "overlap_residual_fraction": [
+     0.0003038560803730115,
+     0.013359742002401661,
+     0.01915234862427652,
+     0.026813212199651715,
+     0.03625416591300003,
+     0.047602408625186485,
+     0.5255324491066186
+    ],
+    "pR": [
+     0.0,
+     0.10012929176842408,
+     0.25056689342403626,
+     0.5008503401360545,
+     0.7507443648194545,
+     0.9002949024013481,
+     1.0
+    ],
+    "rank_B": [
+     1.0,
+     14355.7,
+     35887.75,
+     71774.5,
+     107661.25,
+     129193.3,
+     143548.0
+    ],
+    "rank_V0": [
+     1.0,
+     14355.7,
+     35887.75,
+     71774.5,
+     107661.25,
+     129193.3,
+     143548.0
+    ],
+    "rank_V3": [
+     1.0,
+     14355.7,
+     35887.75,
+     71774.5,
+     107661.25,
+     129193.3,
+     143548.0
+    ],
+    "score_without_overlap": [
+     0.6624000370064792,
+     0.9718910518611142,
+     1.0440238502095363,
+     1.1775457764244819,
+     1.5890630834958395,
+     2.99904082937637,
+     623.2358317804676
+    ],
+    "shift": [
+     -42152.0,
+     -17530.0,
+     -10377.0,
+     -1263.0,
+     8585.0,
+     20213.600000000006,
+     56233.0
+    ],
+    "snr": [
+     8.138774676766338e-07,
+     0.714484955755438,
+     1.1219991103441553,
+     2.059677075281452,
+     4.119441530955339,
+     7.743755426459139,
+     81.71659182776743
+    ],
+    "valid_fraction": [
+     0.8018867924528302,
+     0.9622641509433962,
+     0.969811320754717,
+     0.9792452830188679,
+     0.9981132075471698,
+     1.0,
+     1.0
+    ],
+    "z": [
+     1.500009,
+     1.5247605,
+     1.56252875,
+     1.626212,
+     1.68778725,
+     1.725127,
+     1.749998
+    ],
+    "zero": [
+     0.0,
+     0.0,
+     0.00025230225810521004,
+     0.004667591774946386,
+     0.006812160968840671,
+     0.008830579033682352,
+     0.1884697868045919
+    ]
+   },
+   "fold": {
+    "0": 28724,
+    "1": 28701,
+    "2": 28708,
+    "3": 28710,
+    "4": 28705
+   },
+   "invalid_color": 178,
+   "missingR": 5,
+   "missingT": 0,
+   "missing_any": 33,
+   "n": 143548,
+   "overlap_sensitive": 1,
+   "per_tile_max": 49,
+   "poor": 279,
+   "poorR": 22,
+   "poorT": 0,
+   "previous": 37914,
+   "quality": {
+    "R": {
+     "flagged": 7010,
+     "fraction": 0.04890197282138572,
+     "unmeasured_or_excluded": 200,
+     "valid": 143348
+    },
+    "T": {
+     "flagged": 7177,
+     "fraction": 0.049997213475631845,
+     "unmeasured_or_excluded": 0,
+     "valid": 143548
+    },
+    "both": {
+     "flagged": 516,
+     "fraction": 0.0035996316655970088,
+     "unmeasured_or_excluded": 200,
+     "valid": 143348
+    },
+    "either": {
+     "flagged": 13627,
+     "fraction": 0.09506236571141558,
+     "unmeasured_or_excluded": 200,
+     "valid": 143348
+    }
+   },
+   "saturated": 23,
+   "third": {
+    "0": 47943,
+    "1": 47835,
+    "2": 47770
+   },
+   "tiles": 9122,
+   "unflagged": 129748
+  },
+  "shared": {
+   "all": {
+    "R": {
+     "flagged": 2,
+     "fraction": 0.6666666666666666,
+     "unmeasured_or_excluded": 0,
+     "valid": 3
+    },
+    "T": {
+     "flagged": 2,
+     "fraction": 0.6666666666666666,
+     "unmeasured_or_excluded": 0,
+     "valid": 3
+    },
+    "both": {
+     "flagged": 1,
+     "fraction": 0.3333333333333333,
+     "unmeasured_or_excluded": 0,
+     "valid": 3
+    },
+    "either": {
+     "flagged": 3,
+     "fraction": 1.0,
+     "unmeasured_or_excluded": 0,
+     "valid": 3
+    }
+   },
+   "by_exposure": {
+    "True": {
+     "all": {
+      "R": {
+       "flagged": 2,
+       "fraction": 0.6666666666666666,
+       "unmeasured_or_excluded": 0,
+       "valid": 3
+      },
+      "T": {
+       "flagged": 2,
+       "fraction": 0.6666666666666666,
+       "unmeasured_or_excluded": 0,
+       "valid": 3
+      },
+      "both": {
+       "flagged": 1,
+       "fraction": 0.3333333333333333,
+       "unmeasured_or_excluded": 0,
+       "valid": 3
+      },
+      "either": {
+       "flagged": 3,
+       "fraction": 1.0,
+       "unmeasured_or_excluded": 0,
+       "valid": 3
+      }
+     },
+     "invalid_color": 0,
+     "missingR": 0,
+     "missingT": 0,
+     "n": 3,
+     "poorR": 0,
+     "poorT": 0,
+     "quality": {
+      "R": {
+       "flagged": 2,
+       "fraction": 0.6666666666666666,
+       "unmeasured_or_excluded": 0,
+       "valid": 3
+      },
+      "T": {
+       "flagged": 2,
+       "fraction": 0.6666666666666666,
+       "unmeasured_or_excluded": 0,
+       "valid": 3
+      },
+      "both": {
+       "flagged": 1,
+       "fraction": 0.3333333333333333,
+       "unmeasured_or_excluded": 0,
+       "valid": 3
+      },
+      "either": {
+       "flagged": 3,
+       "fraction": 1.0,
+       "unmeasured_or_excluded": 0,
+       "valid": 3
+      }
+     },
+     "unflagged": 0
+    }
+   },
+   "distribution": {
+    "B": [
+     1.6111098491258844,
+     1.6114205613866148,
+     1.6118866297777101,
+     1.612663410429536,
+     1.6132281338887389,
+     1.6135669679642606,
+     1.6137928573479416
+    ],
+    "Rparent": [
+     0.8893014636729064,
+     0.9030234842521057,
+     0.9236065151209045,
+     0.9579115665689028,
+     0.9743752743080472,
+     0.9842534989515337,
+     0.9908389820471915
+    ],
+    "T": [
+     0.001978929334102112,
+     0.071432036281892,
+     0.17561169670357682,
+     0.34924446407305154,
+     0.34958293534887863,
+     0.3497860181143748,
+     0.34992140662470567
+    ],
+    "Tparent": [
+     0.8212061470727562,
+     0.847689274667707,
+     0.8874139660601332,
+     0.9536217850475103,
+     0.9536566166021122,
+     0.9536775155348733,
+     0.9536914481567141
+    ],
+    "V0": [
+     3.7551166800734204,
+     28.268741145935373,
+     65.03917784472829,
+     126.32323900938316,
+     186.53244625902414,
+     222.65797060880874,
+     246.7416535086651
+    ],
+    "V3": [
+     0.9994253699181153,
+     0.999426594968034,
+     0.9994284325429121,
+     0.9994314951677089,
+     0.9996432102271158,
+     0.9997702392627598,
+     0.9998549252865225
+    ],
+    "mask": [
+     0.0,
+     0.0009587485807997982,
+     0.002396871451999495,
+     0.00479374290399899,
+     0.005992178629998738,
+     0.006711240065598588,
+     0.0071906143559984865
+    ],
+    "overlap_pixel_fraction": [
+     0.029296875,
+     0.029475235849056605,
+     0.02974277712264151,
+     0.03018867924528302,
+     0.03050859781146617,
+     0.030700548951176063,
+     0.030828516377649325
+    ],
+    "overlap_residual_fraction": [
+     0.005143153037717093,
+     0.005712157019395266,
+     0.006565662991912524,
+     0.007988172946107956,
+     0.013244826350638075,
+     0.01639881839335615,
+     0.018501479755168197
+    ],
+    "pR": [
+     0.889671024278121,
+     0.9033513731462034,
+     0.9238718964483271,
+     0.9580727686185333,
+     0.9744665308347273,
+     0.9843027881644437,
+     0.9908602930509213
+    ],
+    "rank_B": [
+     40.0,
+     40.4,
+     41.0,
+     42.0,
+     44.0,
+     45.2,
+     46.0
+    ],
+    "rank_V0": [
+     11.0,
+     21.6,
+     37.5,
+     64.0,
+     5423.0,
+     8638.400000000001,
+     10782.0
+    ],
+    "rank_V3": [
+     39.0,
+     49.4,
+     65.0,
+     91.0,
+     91.5,
+     91.8,
+     92.0
+    ],
+    "score_without_overlap": [
+     3.8436130463488927,
+     28.620511743334575,
+     65.7858597888131,
+     127.7281065312773,
+     190.42095055616593,
+     228.03665697109912,
+     253.11379458105458
+    ],
+    "shift": [
+     -1.0,
+     8.200000000000001,
+     22.0,
+     45.0,
+     47.5,
+     49.0,
+     50.0
+    ],
+    "snr": [
+     2.8784800667885597,
+     6.3426593174633314,
+     11.538928193475488,
+     20.19937632016242,
+     24.579764857363045,
+     27.207997979683427,
+     28.960153394563676
+    ],
+    "valid_fraction": [
+     0.9660377358490566,
+     0.9686792452830189,
+     0.9726415094339622,
+     0.9792452830188679,
+     0.989622641509434,
+     0.9958490566037735,
+     1.0
+    ],
+    "z": [
+     1.569502,
+     1.5696067999999999,
+     1.569764,
+     1.570026,
+     1.6546775,
+     1.7054684,
+     1.739329
+    ],
+    "zero": [
+     0.0,
+     0.0009587485807997982,
+     0.002396871451999495,
+     0.00479374290399899,
+     0.005992178629998738,
+     0.006711240065598588,
+     0.0071906143559984865
+    ]
+   },
+   "fold": {
+    "0": 1,
+    "1": 1,
+    "3": 1
+   },
+   "invalid_color": 0,
+   "missingR": 0,
+   "missingT": 0,
+   "missing_any": 0,
+   "n": 3,
+   "overlap_sensitive": 0,
+   "per_tile_max": 1,
+   "poor": 0,
+   "poorR": 0,
+   "poorT": 0,
+   "previous": 3,
+   "quality": {
+    "R": {
+     "flagged": 2,
+     "fraction": 0.6666666666666666,
+     "unmeasured_or_excluded": 0,
+     "valid": 3
+    },
+    "T": {
+     "flagged": 2,
+     "fraction": 0.6666666666666666,
+     "unmeasured_or_excluded": 0,
+     "valid": 3
+    },
+    "both": {
+     "flagged": 1,
+     "fraction": 0.3333333333333333,
+     "unmeasured_or_excluded": 0,
+     "valid": 3
+    },
+    "either": {
+     "flagged": 3,
+     "fraction": 1.0,
+     "unmeasured_or_excluded": 0,
+     "valid": 3
+    }
+   },
+   "saturated": 0,
+   "third": {
+    "1": 1,
+    "2": 2
+   },
+   "tiles": 3,
+   "unflagged": 0
+  },
+  "v3125": {
+   "all": {
+    "R": {
+     "flagged": 15,
+     "fraction": 0.12,
+     "unmeasured_or_excluded": 0,
+     "valid": 125
+    },
+    "T": {
+     "flagged": 13,
+     "fraction": 0.104,
+     "unmeasured_or_excluded": 0,
+     "valid": 125
+    },
+    "both": {
+     "flagged": 1,
+     "fraction": 0.008,
+     "unmeasured_or_excluded": 0,
+     "valid": 125
+    },
+    "either": {
+     "flagged": 27,
+     "fraction": 0.216,
+     "unmeasured_or_excluded": 0,
+     "valid": 125
+    }
+   },
+   "by_exposure": {
+    "False": {
+     "all": {
+      "R": {
+       "flagged": 12,
+       "fraction": 0.15384615384615385,
+       "unmeasured_or_excluded": 0,
+       "valid": 78
+      },
+      "T": {
+       "flagged": 7,
+       "fraction": 0.08974358974358974,
+       "unmeasured_or_excluded": 0,
+       "valid": 78
+      },
+      "both": {
+       "flagged": 0,
+       "fraction": 0.0,
+       "unmeasured_or_excluded": 0,
+       "valid": 78
+      },
+      "either": {
+       "flagged": 19,
+       "fraction": 0.24358974358974358,
+       "unmeasured_or_excluded": 0,
+       "valid": 78
+      }
+     },
+     "invalid_color": 2,
+     "missingR": 0,
+     "missingT": 0,
+     "n": 78,
+     "poorR": 0,
+     "poorT": 0,
+     "quality": {
+      "R": {
+       "flagged": 11,
+       "fraction": 0.14473684210526316,
+       "unmeasured_or_excluded": 2,
+       "valid": 76
+      },
+      "T": {
+       "flagged": 7,
+       "fraction": 0.08974358974358974,
+       "unmeasured_or_excluded": 0,
+       "valid": 78
+      },
+      "both": {
+       "flagged": 0,
+       "fraction": 0.0,
+       "unmeasured_or_excluded": 2,
+       "valid": 76
+      },
+      "either": {
+       "flagged": 18,
+       "fraction": 0.23684210526315788,
+       "unmeasured_or_excluded": 2,
+       "valid": 76
+      }
+     },
+     "unflagged": 59
+    },
+    "True": {
+     "all": {
+      "R": {
+       "flagged": 3,
+       "fraction": 0.06382978723404255,
+       "unmeasured_or_excluded": 0,
+       "valid": 47
+      },
+      "T": {
+       "flagged": 6,
+       "fraction": 0.1276595744680851,
+       "unmeasured_or_excluded": 0,
+       "valid": 47
+      },
+      "both": {
+       "flagged": 1,
+       "fraction": 0.02127659574468085,
+       "unmeasured_or_excluded": 0,
+       "valid": 47
+      },
+      "either": {
+       "flagged": 8,
+       "fraction": 0.1702127659574468,
+       "unmeasured_or_excluded": 0,
+       "valid": 47
+      }
+     },
+     "invalid_color": 0,
+     "missingR": 0,
+     "missingT": 0,
+     "n": 47,
+     "poorR": 0,
+     "poorT": 0,
+     "quality": {
+      "R": {
+       "flagged": 3,
+       "fraction": 0.06382978723404255,
+       "unmeasured_or_excluded": 0,
+       "valid": 47
+      },
+      "T": {
+       "flagged": 6,
+       "fraction": 0.1276595744680851,
+       "unmeasured_or_excluded": 0,
+       "valid": 47
+      },
+      "both": {
+       "flagged": 1,
+       "fraction": 0.02127659574468085,
+       "unmeasured_or_excluded": 0,
+       "valid": 47
+      },
+      "either": {
+       "flagged": 8,
+       "fraction": 0.1702127659574468,
+       "unmeasured_or_excluded": 0,
+       "valid": 47
+      }
+     },
+     "unflagged": 39
+    }
+   },
+   "distribution": {
+    "B": [
+     1.1266339869281046,
+     1.2114259136395602,
+     1.2854756717501816,
+     1.3791732623399051,
+     1.4679989926608146,
+     1.5318121990019826,
+     1.673456813366701
+    ],
+    "Rparent": [
+     9.404847327978376e-05,
+     0.12911880063813633,
+     0.4046000153264179,
+     0.7173286053656396,
+     0.8616337961447093,
+     0.9541649540555792,
+     0.9997108880265844
+    ],
+    "T": [
+     -23.987665066404844,
+     -0.6928464674030436,
+     -0.39060333542605413,
+     -0.14759488994802422,
+     0.008651843329592731,
+     0.3221917434506091,
+     1.1320940494693295
+    ],
+    "Tparent": [
+     3.4831554601944993e-06,
+     0.09570944910413243,
+     0.25840485412544933,
+     0.6303292278540976,
+     0.8262915540446402,
+     0.9486339064285119,
+     0.9962416752584501
+    ],
+    "V0": [
+     2.392603402836482,
+     2.62764542014327,
+     3.3831945477417067,
+     4.6738757054099445,
+     160.36026224636873,
+     212.0116011342676,
+     610.0156828460393
+    ],
+    "V3": [
+     0.9992746264326128,
+     0.999297950014041,
+     0.999424377608289,
+     0.9995736213757817,
+     0.9998579747195001,
+     1.0,
+     1.0
+    ],
+    "mask": [
+     0.0,
+     0.0,
+     0.0,
+     0.004289138387788571,
+     0.006812160968840671,
+     0.008225053614229849,
+     0.012867415163365712
+    ],
+    "overlap_pixel_fraction": [
+     0.026415094339622643,
+     0.027418748321246307,
+     0.02830188679245283,
+     0.029354207436399216,
+     0.030534351145038167,
+     0.0311284046692607,
+     0.03207547169811321
+    ],
+    "overlap_residual_fraction": [
+     0.0003038560803730115,
+     0.005577359631495096,
+     0.008290189963361944,
+     0.013099388606980109,
+     0.023190275214331733,
+     0.04665184080040012,
+     0.29775585902456647
+    ],
+    "pR": [
+     0.0,
+     0.12954667807220932,
+     0.40564052195874845,
+     0.7182979918550766,
+     0.861839308488026,
+     0.954580055460601,
+     0.9997217197718102
+    ],
+    "rank_B": [
+     1.0,
+     489.8,
+     1729.0,
+     4986.0,
+     11187.0,
+     18280.2,
+     28529.0
+    ],
+    "rank_V0": [
+     1.0,
+     13.4,
+     33.0,
+     8218.0,
+     12271.0,
+     17000.0,
+     19253.0
+    ],
+    "rank_V3": [
+     1.0,
+     13.4,
+     32.0,
+     63.0,
+     94.0,
+     112.60000000000001,
+     125.0
+    ],
+    "score_without_overlap": [
+     2.4084960164291123,
+     2.643307500899852,
+     3.427511468545901,
+     4.581976684343082,
+     163.53139612484352,
+     215.47404518811263,
+     623.2358317804676
+    ],
+    "shift": [
+     -28457.0,
+     -18199.2,
+     -11117.0,
+     -4864.0,
+     -1679.0,
+     -429.2,
+     122.0
+    ],
+    "snr": [
+     0.24575105894508756,
+     0.8299890734307556,
+     1.172830995004364,
+     2.8406811253708035,
+     30.94585687344747,
+     44.735502356275916,
+     81.71659182776743
+    ],
+    "valid_fraction": [
+     0.939622641509434,
+     0.9641509433962264,
+     0.9716981132075472,
+     0.9811320754716981,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "z": [
+     1.504581,
+     1.5420134,
+     1.578013,
+     1.653502,
+     1.715923,
+     1.7385312,
+     1.748648
+    ],
+    "zero": [
+     0.0,
+     0.0,
+     0.0,
+     0.004289138387788571,
+     0.006812160968840671,
+     0.008225053614229849,
+     0.012867415163365712
+    ]
+   },
+   "fold": {
+    "0": 22,
+    "1": 20,
+    "2": 24,
+    "3": 28,
+    "4": 31
+   },
+   "invalid_color": 2,
+   "missingR": 0,
+   "missingT": 0,
+   "missing_any": 0,
+   "n": 125,
+   "overlap_sensitive": 0,
+   "per_tile_max": 2,
+   "poor": 0,
+   "poorR": 0,
+   "poorT": 0,
+   "previous": 47,
+   "quality": {
+    "R": {
+     "flagged": 14,
+     "fraction": 0.11382113821138211,
+     "unmeasured_or_excluded": 2,
+     "valid": 123
+    },
+    "T": {
+     "flagged": 13,
+     "fraction": 0.104,
+     "unmeasured_or_excluded": 0,
+     "valid": 125
+    },
+    "both": {
+     "flagged": 1,
+     "fraction": 0.008130081300813009,
+     "unmeasured_or_excluded": 2,
+     "valid": 123
+    },
+    "either": {
+     "flagged": 26,
+     "fraction": 0.21138211382113822,
+     "unmeasured_or_excluded": 2,
+     "valid": 123
+    }
+   },
+   "saturated": 23,
+   "third": {
+    "0": 44,
+    "1": 39,
+    "2": 42
+   },
+   "tiles": 123,
+   "unflagged": 98
+  }
+ },
+ "rank_gaps": {
+  "B_only": [
+   4,
+   19,
+   74
+  ],
+  "V3_only": [
+   4,
+   12,
+   81
+  ]
+ }
+}

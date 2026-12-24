@@ -1,0 +1,25 @@
+{
+ "copies": [
+  "6e3a41f21e0668e9125f6ea11ebd538a279fd978f9da4206b6d5081fcc23f26b",
+  "8181c347bfea7297e69810afab550f11d758d9bf10ed0d8aa35d8e2802d0d6d8",
+  "058ac1c332e78bceb116156b8bc036b3176140d35aaabe1184a981df5a7b53f7",
+  "46bf51e2da64208057faf9e5b84608165990bf43497685ca2c0b291215ba82aa",
+  "3d26d328a2a8400d195b9e4af39e62015dc438e37cccd5718cdd93eac98be449"
+ ],
+ "eligible": [
+  1434,
+  1434,
+  1435,
+  1435,
+  1434
+ ],
+ "group_sizes": [
+  1851,
+  1845,
+  2064
+ ],
+ "host_sha": "88d54266ecdcd38d54bb120df4afcfcb89372c3d38cb86e77bc08451c1941e30",
+ "hosts": 5760,
+ "opportunities": 495360,
+ "unique_tiles": 5760
+}
