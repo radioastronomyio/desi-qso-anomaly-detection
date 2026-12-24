@@ -19,7 +19,7 @@ def main():
         parser = sub.add_parser(name)
         for key in ("run", "manifests", "corpus", "out"):
             parser.add_argument("--" + key, type=Path, required=True)
-    for name in ["plan"]:
+    for name in ["plan", "score"]:
         parser = sub.add_parser(name)
         parser.add_argument("--study", type=Path, required=True)
     args = vars(p.parse_args())
@@ -28,6 +28,10 @@ def main():
         from dqad_audit.w2_design import plan
 
         return plan(**args)
+    if stage == "score":
+        from dqad_audit.w2_scores import score
+
+        return score(**args)
     if stage == "replay":
         from dqad_audit.w2_replay import replay
 
