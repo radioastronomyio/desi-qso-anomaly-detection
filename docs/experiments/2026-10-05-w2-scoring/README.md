@@ -15,3 +15,5 @@ tags:
 # W2 scoring
 
 [Reference replay](baseline.md) pins the inputs and verifies the original model.
+
+[Predeclared comparison plan](plan.md) fixes scoring, controls and uncertainty.
