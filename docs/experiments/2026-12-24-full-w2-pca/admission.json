@@ -1,0 +1,116 @@
+{
+ "census": {
+  "admitted_prior_rows": 745,
+  "archive_rows": 1030934,
+  "development_tiles": 543,
+  "eligible_before_quality": 144331,
+  "grid_bytes_2xf64_bool": 1300422310,
+  "input_grid_values": 76495430,
+  "max_per_tile": 49,
+  "other_seen_tiles": {
+   "prior_rows": 740,
+   "rows": 35305,
+   "tiles": 1774
+  },
+  "overlap_W3_held": 0,
+  "overlap_W3_rows": 170,
+  "previously_unsampled_tiles": {
+   "prior_rows": 0,
+   "rows": 105664,
+   "tiles": 7172
+  },
+  "previously_unselected_rows": 143586,
+  "protected_rows": 192,
+  "protected_siblings": {
+   "prior_rows": 5,
+   "rows": 3362,
+   "tiles": 180
+  },
+  "protected_tiles": 181,
+  "raw_tiles": 9127,
+  "selection_sha256": {
+   "W1-selection.csv": "5426c3b89f288eaaf7e96600021ffb891b8e109a91ef69109640bcc86a2004b0",
+   "W2-selection.csv": "229e16debf3688edb3799876e5424d7050a49f3dfa55928ca2995bb2b56cc997",
+   "W3-selection.csv": "4d87c2ad2ecd9d186e0f630162f839e3360ccf2c3d9d62d9348e9c09872335a0"
+  },
+  "tiles_with_eligible_rows": 9126,
+  "touched_tile_file_bytes": 114902885790,
+  "training_rows": 576,
+  "w2": 144523
+ },
+ "denied": 192,
+ "eligible_sha": "7e98ef92a8efc9fccfc88c737d0fb2f55805a59f267ed30f219f0827e572c209",
+ "evaluated_once": 144331,
+ "prior_preserved": 46,
+ "role_sha": [
+  "54f36e66fda8c6adbc267e763895b85dabd6402b6083636ff8abe15faf0ace67",
+  "6fda600cb5e419892b5e929be8f2985e309ed8a000b29b3053ff5aa514a3a77d",
+  "33abc3dbe323204af4b197de5a67b30a57258600a6d490d8076025cff75a923e",
+  "c53cdc9d0d81882b7f613a5cfebf125184f18cde38f1f7ead72b69a0b8ab37cc",
+  "13a4b459d0c89aee0efde7f7568b15ffaf8eeb3a0b6c91720bcf76fb7f4e1e81"
+ ],
+ "schedule": {
+  "before_quality_rows": 144331,
+  "core": 105664,
+  "folds": [
+   {
+    "cal": 21133,
+    "eval_core": 21133,
+    "eval_tiles": 1434,
+    "eval_total": 28867,
+    "fit": 63398,
+    "fold": 0,
+    "score_only": 7734,
+    "score_only_tiles": 391
+   },
+   {
+    "cal": 21133,
+    "eval_core": 21133,
+    "eval_tiles": 1434,
+    "eval_total": 28867,
+    "fit": 63398,
+    "fold": 1,
+    "score_only": 7734,
+    "score_only_tiles": 391
+   },
+   {
+    "cal": 21133,
+    "eval_core": 21133,
+    "eval_tiles": 1435,
+    "eval_total": 28866,
+    "fit": 63398,
+    "fold": 2,
+    "score_only": 7733,
+    "score_only_tiles": 390
+   },
+   {
+    "cal": 21132,
+    "eval_core": 21133,
+    "eval_tiles": 1435,
+    "eval_total": 28866,
+    "fit": 63399,
+    "fold": 3,
+    "score_only": 7733,
+    "score_only_tiles": 391
+   },
+   {
+    "cal": 21133,
+    "eval_core": 21132,
+    "eval_tiles": 1434,
+    "eval_total": 28865,
+    "fit": 63399,
+    "fold": 4,
+    "score_only": 7733,
+    "score_only_tiles": 391
+   }
+  ],
+  "largest_centered_matrix_bytes": 268811760,
+  "paired_copies": 149760,
+  "panel_rows": 5760,
+  "per_mode_slots": 280,
+  "rankable_before_quality": 143586,
+  "score_only": 38667,
+  "tile_schedule_sha256": "048e7d0e7506a9c1b259ca2e74f5f49359f2331e4e11925815b5e3981f136538",
+  "tiles": 9126
+ }
+}

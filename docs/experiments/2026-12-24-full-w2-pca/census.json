@@ -1,0 +1,39 @@
+{
+  "admitted_prior_rows": 745,
+  "archive_rows": 1030934,
+  "development_tiles": 543,
+  "eligible_before_quality": 144331,
+  "grid_bytes_2xf64_bool": 1300422310,
+  "input_grid_values": 76495430,
+  "max_per_tile": 49,
+  "other_seen_tiles": {
+    "prior_rows": 740,
+    "rows": 35305,
+    "tiles": 1774
+  },
+  "overlap_W3_held": 0,
+  "overlap_W3_rows": 170,
+  "previously_unsampled_tiles": {
+    "prior_rows": 0,
+    "rows": 105664,
+    "tiles": 7172
+  },
+  "previously_unselected_rows": 143586,
+  "protected_rows": 192,
+  "protected_siblings": {
+    "prior_rows": 5,
+    "rows": 3362,
+    "tiles": 180
+  },
+  "protected_tiles": 181,
+  "raw_tiles": 9127,
+  "selection_sha256": {
+    "W1-selection.csv": "5426c3b89f288eaaf7e96600021ffb891b8e109a91ef69109640bcc86a2004b0",
+    "W2-selection.csv": "229e16debf3688edb3799876e5424d7050a49f3dfa55928ca2995bb2b56cc997",
+    "W3-selection.csv": "4d87c2ad2ecd9d186e0f630162f839e3360ccf2c3d9d62d9348e9c09872335a0"
+  },
+  "tiles_with_eligible_rows": 9126,
+  "touched_tile_file_bytes": 114902885790,
+  "training_rows": 576,
+  "w2": 144523
+}

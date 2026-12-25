@@ -1,0 +1,70 @@
+{
+  "aux": 999,
+  "base": "e7abcd3ef76a6d5fb39ff51bbe16143ad1a40d14",
+  "bins": 530,
+  "bootstrap": 2000,
+  "budget": [
+    7,
+    9,
+    100,
+    125
+  ],
+  "calibration_minimum": 1000,
+  "components": 8,
+  "control_limits": [
+    0.1,
+    45,
+    55
+  ],
+  "cut": 0.8,
+  "depths": [
+    50,
+    100,
+    125,
+    500,
+    1000
+  ],
+  "order": "ACT-20261224-fa588d",
+  "panels": [
+    5,
+    8,
+    144
+  ],
+  "pins": {
+    "census.json": "bac635439943e82d27a6c02410d493f5428604029eea6d0b638b2b1b988955c0",
+    "fixtures.json": "fbd101932e60b3b488cdae78f5de147405f06aeff34b7a6945b4baf05c34bf35",
+    "inventory.json": "4564c2e0f7ae1d40f587aeb8a472e531ad9c43b09c9923ff09de7d6f99516190",
+    "profiles.csv": "2baeb390b25b776b0cbd1509ade4225690793e046c270b4d7e17f38d1cee7142",
+    "protocol.md": "2a307463525f9dd8918f52841ce136687d585fa970cbe586295acd8fc5092d41",
+    "schedule.json": "2415ece18f2e70aece2bf2cb952a9edb822151da56ba41cac80d0b17222aaf4c"
+  },
+  "positive_cells": [
+    33,
+    9
+  ],
+  "prior_sha256": "53200c664e5386a6e13631e73695ff5d08998ddf7da54b218e791cb6b32392fe",
+  "roles": [
+    "evaluate",
+    "calibrate",
+    "fit",
+    "fit",
+    "fit"
+  ],
+  "rules": [
+    "V0",
+    "V3",
+    "B=V3+T/4+E/8+D/8+max(R-0.5,0)/2"
+  ],
+  "seeds": {
+    "clean": 2026122403,
+    "groups": 2026122406,
+    "noise": 2026122402,
+    "recovery": 2026122404,
+    "swaps": 2026122405,
+    "tiles": 2026122407
+  },
+  "shams": 2,
+  "spec_sha256": "2a307463525f9dd8918f52841ce136687d585fa970cbe586295acd8fc5092d41",
+  "stratum": "clean training SNR third",
+  "version": "0.2"
+}

@@ -1,0 +1,26 @@
+{
+  "bytes": 115994008603,
+  "count": 10793,
+  "files": {
+    "W2-arrays.npz": "b9336aed9917658b3ef34c8d22690a3e13c7db56c0a58323323f1f77402d6130",
+    "W2-diagnostics.json": "682e3463693c5f11e68926cdbff23bd057fc37fe72e245ab39a026f519391bc4",
+    "W2-model.npz": "97f53f3c451739a02896bd64d37f5ba0c9fb7112264c0dfa020c2c03f87ff393",
+    "W2-predictions.npz": "0b03e5f9abb5b6af593611a95e467c66f56bc67dd4843ff399fea8a7e2204056",
+    "W2-scores.csv": "49a70c1606d2c3cd74fc31285a2c8b69bebf315c0fd8939b083333e06e3159cc",
+    "W2-selection.csv": "229e16debf3688edb3799876e5424d7050a49f3dfa55928ca2995bb2b56cc997"
+  },
+  "manifests": {
+    "manifest_provenance.json": "3503f9d9cf11965395782b5a45526fa1b714b7c930118ab07d14aa0b3a0a81d2",
+    "qso_file_manifest_v1.parquet": "2fb6a9297f9a40c8d1b4016e730e7dbd7f15a43283eee2eb018ae7ff4f736579",
+    "qso_object_manifest_v1.parquet": "cc7a38ab5ec75b65f5799461e937c992916d3a90acf77e3ee1088ca70d21b477"
+  },
+  "python": "3.12.3",
+  "table_sha256": "06414b09199c4ba824f6ac67db795440bfce1013f15187c3250687d9b7467d7d",
+  "versions": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.4.3",
+    "pandas": "3.0.1",
+    "pyarrow": "23.0.1",
+    "scipy": "1.17.1"
+  }
+}

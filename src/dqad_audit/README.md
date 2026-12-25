@@ -78,3 +78,25 @@ dqad_audit/
 |----------|--------------|
 | [Parent](../README.md) | src/ package root |
 | [01_file_inventory.py](../../scripts/01_file_inventory.py) | First consumer of this package |
+
+- [full_keys.py](full_keys.py) · W2 fixed contract and exact rank order.
+
+- [full_manifest.py](full_manifest.py) · W2 exclusion and tile assignment.
+
+- [full_cache.py](full_cache.py) · selected offsets and immutable grids.
+- [full_watch.py](full_watch.py) · Linux resource sampling.
+
+- [full_fit.py](full_fit.py) · disjoint PCA, calibration and projection replay.
+
+- [full_rank.py](full_rank.py) · sealed rank tables, shuffle and tie audits.
+
+- [full_injections.py](full_injections.py) · 40 separate tile groups with shared matched-noise copies.
+- [full_rho.py](full_rho.py) · conditional tile uncertainty.
+
+- [full_metrics.py](full_metrics.py) · fixed peers, list checks and C0.
+
+- [full_summary.py](full_summary.py) · paired effects with conditional intervals.
+
+- [full_atlas.py](full_atlas.py) · local review panels, controls and disagreement summaries.
+
+- [full_close.py](full_close.py) · final inventory, ledger and artifact audit.
