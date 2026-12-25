@@ -40,6 +40,8 @@ Spearman correlations across the eligible discovery population use midranks. The
 
 V3 reduces absolute SNR correlation by 0.644 relative to V0, with paired 95% interval for the reduction [0.640, 0.649]. There is residual dependence on both SNR and masking. Correlation alone cannot establish which ranking finds better candidates.
 
+The 0.147 for V3 is pooled over SNR thirds. Within the low, middle and high thirds, its raw SNR correlation is [0.209, 0.372 and 0.729](rho.json). Within each fold, V3 keeps V0's order within a third, so its high-SNR targets may be bright ordinary quasars.
+
 ## What a reviewer would see
 
 [Rank receipts](ranking.json) · [Tie audit](ties.json) · [Counts by third and fold](composition.json) · [Disagreement analysis](atlas.json)
@@ -107,7 +109,7 @@ The panel contained 1,851 low, 1,845 middle and 2,064 high SNR hosts. Two modes 
 | All eleven targeted | 0.798 | 0.925 | 2.370 | +1.445 [1.176, 1.717] |
 | Emission 2250 Å | 3.612 | 3.907 | 2.327 | −1.580 [−2.072, −1.123] |
 | Trough 2400 Å | 1.887 | 1.817 | 1.157 | −0.660 [−1.019, −0.318] |
-| Reverse tilt | 1.082 | 1.036 | −0.567 | −1.603 [−1.910, −1.331] |
+| Reverse tilt | 1.082 | 1.036 | −0.567 | −1.603 [−1.910, −1.302] |
 | All three transfer probes | 2.193 | 2.253 | 0.972 | −1.281 [−1.605, −0.974] |
 
 For transfer, V3 went from 4.86% sham entry to 7.11% with signal. B went from 4.86% to 5.83%. Matched rank lift also fell from 7.01 to 5.50 (difference −1.51 [−1.58, −1.44]). The three probes cover limited directions and share the same underlying hosts.
