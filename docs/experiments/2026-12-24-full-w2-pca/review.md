@@ -3,7 +3,7 @@ title: "W2 PCA · why the rankings disagree"
 description: "Five out-of-sample rotations over W2, a paired signal study and an offline candidate atlas"
 author: "GPT"
 date: "2026-12-24"
-version: "1.0"
+version: "1.1"
 status: "Independent review requested"
 tags: [type/experiment, domain/astronomy]
 ---
@@ -40,7 +40,7 @@ Spearman correlations across the eligible discovery population use midranks. The
 
 V3 reduces absolute SNR correlation by 0.644 relative to V0, with paired 95% interval for the reduction [0.640, 0.649]. There is residual dependence on both SNR and masking. Correlation alone cannot establish which ranking finds better candidates.
 
-The 0.147 for V3 is pooled over SNR thirds. Within the low, middle and high thirds, its raw SNR correlation is [0.209, 0.372 and 0.729](rho.json). Within each fold, V3 keeps V0's order within a third, so its high-SNR targets may be bright ordinary quasars.
+The 0.147 for V3 is pooled over SNR thirds. Within the low, middle and high thirds, its raw SNR correlation is [0.209, 0.372 and 0.729](rho.json). Within a given fold and SNR third, V3 maps V0 to a calibration percentile. Two different V0 scores can tie under V3, but their order cannot reverse. The high-SNR picks may include bright ordinary quasars.
 
 ## What a reviewer would see
 
