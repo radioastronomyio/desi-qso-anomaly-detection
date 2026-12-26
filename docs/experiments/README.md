@@ -17,3 +17,5 @@ tags:
 [W2 scoring and recovery](2026-10-05-w2-scoring/README.md) compares four methods on a fixed development sample.
 
 - [Full W2 PCA](2026-12-24-full-w2-pca/README.md) · frozen design and matched review.
+
+- [Order A instruments](2026-12-25-order-a-instruments/README.md) · synthetic qualification and reproduction.

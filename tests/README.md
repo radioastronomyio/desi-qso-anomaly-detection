@@ -76,3 +76,5 @@ Warnings are treated as errors (pyproject `[tool.pytest.ini_options]`), keeping 
 |----------|--------------|
 | [Project Root](../README.md) | Parent |
 | [dqad_audit](../src/dqad_audit/README.md) | Package under test |
+
+[Order A synthetic tests](../docs/experiments/2026-12-25-order-a-instruments/synthetic-run.md#reproduction) live beside the instrument code. Run the directory and the standalone screen file together.
