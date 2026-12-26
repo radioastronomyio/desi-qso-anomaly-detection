@@ -9,7 +9,6 @@ status: "Complete"
 tags:
   - type: worklog
   - domain: documentation
-  - phase: setup
 related_documents:
   - "[Work Logs](../README.md)"
   - "[Project README](../../README.md)"

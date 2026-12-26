@@ -4,7 +4,9 @@ author: "GLM-5.3-Flash and GPT for radioastronomyio"
 date: "2026-12-26"
 version: "0.4"
 status: "For independent review"
-tags: [type/experiment, domain/astronomy]
+tags:
+  - type: directory-readme
+  - domain: spectral-analysis
 ---
 
 # What can the screens rule out?
