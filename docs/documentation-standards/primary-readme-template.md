@@ -8,8 +8,7 @@ version: "1.0"
 status: "Active"
 tags:
   - type: project-root
-  - domain: [primary-domain]
-  - tech: [key-technologies]
+  - domain: documentation
 related_documents:
   - "[Related Link](url)"
 ---

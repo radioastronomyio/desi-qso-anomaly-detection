@@ -3,7 +3,9 @@ title: "Order A preparation"
 description: "Rehearse on a generated W2 population"
 author: "GPT-6 (Codex)"
 date: "2026-12-26"
-tags: [type/directory-readme, domain/astronomy]
+tags:
+  - type: directory-readme
+  - domain: anomaly-detection
 ---
 
 # Order A preparation

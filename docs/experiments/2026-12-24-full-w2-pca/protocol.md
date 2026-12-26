@@ -5,7 +5,9 @@ author: "GPT, for Don and Claude"
 date: "2026-12-24"
 version: "0.2"
 status: "Proposed for decision"
-tags: [type/specification, domain/astronomy, domain/anomaly-detection]
+tags:
+  - type: specification
+  - domain: spectral-analysis
 ---
 
 # DESI QSO 02 · Full W2 PCA and candidate review

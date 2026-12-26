@@ -5,7 +5,9 @@ author: "GPT for radioastronomyio"
 date: "2026-12-26"
 version: "0.4"
 status: "For independent review"
-tags: [type/experiment, domain/astronomy]
+tags:
+  - type: report
+  - domain: spectral-analysis
 ---
 
 # What the replay checked

@@ -8,7 +8,7 @@ version: "1.0"
 status: "Active"
 tags:
   - type: directory-readme
-  - domain: [see tagging-strategy.md for allowed values]
+  - domain: documentation
 ---
 -->
 
