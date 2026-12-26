@@ -1,0 +1,29 @@
+{
+  "attempts": 259200,
+  "baseline_tests": 102,
+  "canonical": {
+    "after.json": "341e43eca69d24b66a218212326d13476e99df287a8b38af9a926a3781185962",
+    "challenge.json": "9a5c91be3b832446a7151f80fd4618ee95fbb67b85727c905c3a08bbcdff3b48",
+    "draws.npz": "cd9c3ced0e46a3756f93b2f74fa51a74f30951b1a3d4637b43608a6ddfd27aaa",
+    "freeze.json": "c4550e9ce63a8c8fbefbc4b5066e2e55a1f4c13b8b6372e7f5d8bcccdf8ec11b",
+    "ledger.parquet": "75c95a057a135098d0527ab148f5259d291e0bf814197b7dd3493bcee7efa429",
+    "pools.npz": "3c3641b5ff58da721ea0f01f3ab3632024d89de5ddad05d922ee752c0fe4ec7b",
+    "schedule.json": "b3f56751e386af17b8146fa8c2cbe4b5eaaf302fca1ce5856fc433376d7b45e4",
+    "thresholds.json": "c58d49ac0cab190c44caeafb7118d774ee640c6e7fbbf234de23b4de5ab6b772",
+    "witness.json": "f75b82c412079387c82607bf0d9d84549fe5e9f16759036edfc84e64c4825e00"
+  },
+  "coverage": "e42c0f235cb9774eaf45db8f539fedbed9baa4095a32c2c505b6395fcdbf5f74",
+  "discovery": 143548,
+  "eligible": 144331,
+  "full_rehearsals": 2,
+  "full_resorts": 7776,
+  "invented": true,
+  "matched_canonical_files": 9,
+  "ordinary": 102562,
+  "sampled": 2592,
+  "segments": 362,
+  "shams": 5760,
+  "source": "871a2e066362175ee58a639d15efbca432f59cb8ebb5e60521fd2850702d4053",
+  "spec04": "c738842de30534d7eba019c7c090a63c225bd2ac1ef608a0cf930d51a1fde3a9",
+  "total_tests": 151
+}

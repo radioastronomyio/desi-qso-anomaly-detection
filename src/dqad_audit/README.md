@@ -101,6 +101,8 @@ dqad_audit/
 
 - [full_close.py](full_close.py) · final inventory, ledger and artifact audit.
 
+[Order A preparation](vetting/preparation/README.md) rehearses input verification, native screens, ranking audits and mock custody on generated data.
+
 ## Directory guide
 
 The `dqad_audit` package includes the [vetting instruments](vetting/README.md).

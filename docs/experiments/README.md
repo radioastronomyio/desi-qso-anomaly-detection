@@ -19,3 +19,5 @@ tags:
 - [Full W2 PCA](2026-12-24-full-w2-pca/README.md) · frozen design and matched review.
 
 - [Order A instruments](2026-12-25-order-a-instruments/README.md) · synthetic qualification and reproduction.
+
+- [Order A preparation](2026-12-26-order-a-preparation/README.md) · two offline rehearsals, source-indexed coverage and unresolved live requirements.

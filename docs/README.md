@@ -37,6 +37,7 @@ docs/
 | Document | Purpose |
 |----------|---------|
 | [design.md](design.md) | How the project works and why: corpus contract, W2 scoring, holdouts and vetting orders |
+| [Order A readiness](experiments/2026-12-26-order-a-preparation/README.md) | Synthetic reproducibility, tests and review questions |
 | [data-science-infrastructure.md](data-science-infrastructure.md) | Compute cluster specs and configuration |
 
 ---
