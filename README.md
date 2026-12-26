@@ -8,7 +8,7 @@ version: "2.1"
 status: "Active"
 tags:
   - type: project-root
-  - domain: [ard-consumer, anomaly-detection, machine-learning]
+  - domain: [ard-consumer, anomaly-detection]
   - tech: [python, pytorch, postgresql, desi]
 related_documents:
   - "[DESI Cosmic Void Galaxies (ARD Provider)](https://github.com/radioastronomyio/desi-cosmic-void-galaxies)"
@@ -274,3 +274,7 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
 ---
 
 Last Updated: 2026-08-15 | Status: Active (Stage 0 complete; Phase 01 next)
+
+## Directory guide
+
+[Assets](assets/README.md) · [Documentation](docs/README.md) · [Scripts](scripts/README.md) · [Shared resources](shared/README.md) · [Source](src/README.md) · [Tests](tests/README.md) · [Work logs](work-logs/README.md)

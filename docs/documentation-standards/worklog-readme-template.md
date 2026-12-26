@@ -8,7 +8,7 @@ version: "1.0"
 status: "Complete|In Progress|Blocked"
 tags:
   - type: worklog
-  - domain: [see tagging-strategy.md for allowed values]
+  - domain: documentation
 related_documents:
   - "[Related Doc](path/to/doc.md)"
 ---

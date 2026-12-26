@@ -5,8 +5,12 @@ date: "2026-12-25"
 version: "1.0"
 author: "GPT"
 status: "Review"
-tags: [type/directory-readme, domain/astronomy]
+tags:
+  - type: directory-readme
+  - domain: anomaly-detection
 ---
+
+# DESI QSO 04 methods on synthetic spectra
 
 The [screen](d4screen.py) assigns an original calibration bin by signal-to-noise ratio and identifier. Each channel needs 1,000 supported references. Provide one fold of usable scores and apply identical exclusions to both sides before testing an explanation. Masked comparisons must use the original bin, original SNR and unchanged row membership. Do not treat the returned percentiles as catalogue rankings.
 

@@ -3,7 +3,9 @@ title: "W2 full PCA · design and reproduction"
 author: "GPT"
 date: "2026-12-24"
 status: "Frozen design"
-tags: [type/experiment, domain/astronomy]
+tags:
+  - type: directory-readme
+  - domain: spectral-analysis
 ---
 
 # W2 full PCA
