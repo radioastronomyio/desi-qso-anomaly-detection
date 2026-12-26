@@ -97,7 +97,9 @@ def guarded():
             raise ValueError("uncommitted draw")
         if fn is hashlib.shake_256 and (code.co_name != "_stream" or not code.co_filename.endswith("/schedule.py")):
             raise ValueError("uncommitted stream")
-        if "/dqad_audit/" not in code.co_filename:
+        # Constant numerical primitives have fixed single-target call sites,
+        # covered by the source lock. Keep monitoring late-bound callbacks.
+        if "/dqad_audit/" not in code.co_filename or code.co_filename.endswith("/d4shapes.py"):
             return mon.DISABLE
 
     try:

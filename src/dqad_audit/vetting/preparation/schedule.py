@@ -8,6 +8,7 @@
 """One sealed, purpose-separated schedule. No system entropy or study key."""
 
 import hashlib
+import sys
 from dataclasses import dataclass
 
 import numpy as np
@@ -42,6 +43,7 @@ def attempt(family, level, position):
 
 def _stream(key, record, count):
     # Only factory entry. No unlabelled random generators exist downstream.
+    check(sys._getframe(1).f_code is Factory.take.__code__, "stream outside custodian")
     raw = hashlib.shake_256(encode([key, record])).digest(8 * count)
     return np.frombuffer(raw, dtype="<u8")
 

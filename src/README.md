@@ -47,3 +47,5 @@ src/
 | [Tests](../tests/README.md) | Unit tests for this package |
 
 [Synthetic vetting instruments](dqad_audit/vetting/) and [replay contract](../docs/experiments/2026-12-25-order-a-instruments/README.md).
+
+[Order A preparation](dqad_audit/vetting/preparation/README.md) binds invented tables, reserves controls and exercises the frozen methods.

@@ -3,7 +3,7 @@ title: "DESI QSO anomaly detection design"
 description: "How the project finds unusual DESI DR1 quasar spectra: corpus contract, W2 scoring, holdouts, vetting orders and where each piece runs"
 author: "Claude (claude-opus-5-5), for Don"
 date: "2026-12-25"
-version: "0.2"
+version: "0.3"
 status: "Draft"
 owner: "Astronomy PMO (Don)"
 repository: "radioastronomyio/desi-qso-anomaly-detection"
@@ -15,7 +15,7 @@ tags:
 
 # DESI QSO anomaly detection design
 
-**Design status.** This is the first design document, written after Specs 01 and 02 merged and while Spec 04 Order A is in synthetic engineering. It describes the system as built at `78a1d58` plus the adopted Spec 04 contract. Start the review at sections 5 and 8. Section 8 lists open questions and risks.
+**Design status.** Specs 01 and 02 supply the frozen scoring baseline. Spec 05 supplies the synthetic instruments. [Spec 06](experiments/2026-12-26-order-a-preparation/README.md) exercises them on invented inputs. Orders on observed spectra still require separate approval.
 
 **Locked** decisions have approval. **Tunable** values are starting points for agreed rules. **Proposed** choices await review. **Deferred** ideas stay out of the current build.
 
@@ -27,7 +27,7 @@ The project looks for statistically unusual quasar spectra in the DESI DR1 QSO s
 |---|---|
 | The corpus contract measured by the Stage 0 audit (`scripts/01` to `06`, `src/dqad_audit/__init__.py`) | Building the Parquet corpus. That belongs to `desi-cosmic-void-galaxies`, whose converter produced it |
 | W2 scoring, rankings and recovery studies (`scripts/07`, `src/dqad_audit/w2_*.py`, `full_*.py`) | The analysis-ready dataset methodology (`analysis-ready-dataset`) |
-| The vetting instruments and orders in Spec 04 (`src/dqad_audit/vetting/` when built) | Literature retrieval (`astronomy-rag-corpus`) |
+| The vetting instruments and orders in Spec 04 (`src/dqad_audit/vetting/`) | Literature retrieval (`astronomy-rag-corpus`) |
 | Aggregate experiment evidence under `docs/experiments/` | Object-level arrays, identities and scores, which stay on ML01 |
 
 ### Shared resources
@@ -59,6 +59,7 @@ flowchart LR
 | W2 study (`scripts/07`, `w2_*.py`) | ML01 CPU, run `20261224T060230Z-58723e` | SNR-aware scoring comparison on the pinned development split (Spec 01) |
 | Full W2 PCA (`full_*.py`) | ML01 CPU, run `20261224T082339Z-fa588d` | Eight-component PCA, five-fold tile cross-fit, V0, V3 and B rankings (Spec 02) |
 | Vetting (`vetting/`, Spec 04) | Code and synthetic tests anywhere; real orders on ML01 CPU as `crainbramp` | Screens, signal challenge, blinded panels, human ratings |
+| Synthetic preparation (`vetting/preparation/`) | ml01a, offline | Bind invented W2 layouts, measure held-apart controls and exercise paired ranks and mock projections |
 | Git, review and coordination | ml01a | Branches, PRs, office records |
 
 ## 3. Data
@@ -76,6 +77,8 @@ flowchart LR
 | Interface | Direction | Contract | Consumers |
 |---|---|---|---|
 | Merge contract | In | Stable sort by wavelength, then drop exactly equal wavelengths (177 per row at the B/R and R/Z overlaps) | Loader, every later stage |
+| Preparation | Local | Generate all inputs internally. Only one fresh output directory is accepted. Bind code, selections and draws before fitting cuts. Verify cuts before challenge | Offline review |
+| Mock projections | Local | Separately signed private manifest, disposable test keys, minimal completion and capability, counts-only state v1 | Synthetic role tests only |
 | Rankings | Out | V0, V3 and B with the exact tie keys in the Spec 02 contract. V3 for broad ranking, B for targeted signals | Spec 04 vetting |
 | Experiment folder | Out | `README.md`, frozen plan or contract, aggregate JSON, `SHA256SUMS`, and an offline `verify.py` that needs no survey access | Reviewers, Don |
 | `dqad_audit` package | Internal | Public helpers in `src/dqad_audit/`. Merged Spec 01 and 02 modules are frozen yardsticks | Scripts, tests, vetting |
@@ -91,6 +94,9 @@ flowchart LR
 - No external queries, catalogue lookups, resolvers or downloads during vetting orders.
 - Models (GLM included) never receive candidate pages, data, ratings, private outputs or the blinding map. Papers and the reference corpus stay on no-train routes.
 - Each Spec 04 order needs Don's separate order. Approvals never roll forward.
+
+- The full unlabelled reference distribution stays intact. Only ordinary development and selection remove previous hosts, history files, both top lists and reserved pools.
+- Every independent feature witness needs local measurement support and a verified cut. A missing band cannot clear a cause. Secondary estimates require at least 200 distinct hosts in two files per family and strength.
 
 ## 6. Decisions
 
@@ -108,6 +114,7 @@ flowchart LR
 
 | Concern | Approach |
 |---|---|
+| Rehearse | From the [offline instructions](experiments/2026-12-26-order-a-preparation/README.md), generate a new synthetic tree and check its canonical manifest. All real roots stay closed |
 | Deploy | Stage a verified copy of the reviewed branch on ML01 (compare relative paths and SHA-256 with the authoring checkout). No installation |
 | Run | One fresh run folder per approved run, two numerical threads, ML01 CPU. Record elapsed time, memory and bytes at the first batch, fold and family |
 | Observe | Run receipts in the run folder, dispatch evidence and the worklog on ml01a, `SHA256SUMS` and `verify.py` in the experiment folder |
@@ -119,6 +126,9 @@ flowchart LR
 |---|---|---|---|
 | `AGENTS.md` lists `radio-pgsql01` and `radio-fs02`. No current spec uses them | question | Platform, Don | Confirm or retire the rows |
 | The high-third V3 correlation with SNR is 0.729 | risk | Spec 04 | Spec 04's own-SNR diagnostic reports it alongside every candidate |
+| Native fixtures omit validated resolution and do not qualify sensitivity | risk | Science lead | Freeze real recipes and test runtime separately before calibration |
+| Mock roles cannot establish OS denials or key custody | risk | Custodian, CAB owner | Verify actual separation, agree job aliases and verify timing under a separate order |
+| The fixed plateau intersects both previous footprints | limit | Science lead | Leave the secondary pooled comparison unavailable |
 | Order B needs an approved reader delivery route (Claude's B1) | question | GPT, Don | Settle before Order B |
 | Redshift screens Z1 and Z2 return unknown without a validated template, which blocks promotion (Claude's B2) | risk | Spec 04 | State at Stop A whether promotion is possible, with a template acquisition option |
 | Spec 03 (holdout and identity contract, issues 3 and 4) is held pending this design backfill | question | Astronomy PMO | Review this document, then reconsider Spec 03 |
@@ -127,5 +137,6 @@ flowchart LR
 
 | Date | Spec | Sections changed |
 |---|---|---|
+| 2026-12-26 | Spec 06 synthetic preparation (D-015) | 1, 2, 4, 5, 7, 8 |
 | 2026-12-26 | D-007 settled: PCA is the method, VAE a later comparison (ACT-20261226-ccd968) | 6, 8 |
 | 2026-12-25 | First version, written for the PMO design backfill (ACT-20261226-a2b7e2) | All |

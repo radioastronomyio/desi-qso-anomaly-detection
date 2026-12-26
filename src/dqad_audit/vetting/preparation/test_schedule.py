@@ -155,3 +155,8 @@ def test_sealed_roles():
     for bad in (dict(hosts=a, validation=b, reader=c), dict(hosts=a, reader=b), dict(roles, extra=c)):
         with pytest.raises(ValueError):
             replace(sealed, pools=bad).verify(sealed.pin)
+
+
+def test_direct_stream():
+    with pytest.raises(ValueError):
+        s._stream("fake", [], 2)
