@@ -45,3 +45,11 @@ Spec 02 also requires before and after verification of both manifests and proven
 | Z1, Z2 | No validated template, digest, trials grid or fit covers z 0.05–6.8 | Both unknown. D4 blocked and promotion impossible |
 
 The K continuum excludes the union of all intersecting blue intervals and all K5/K6 measurement windows. K4 uses the invented native continuum of one. Error propagation on division multiplies weight by the squared curve. The native and rest fixtures exercise different measurements and are generated independently for each identity. No native resolution, instrumental identification or performance on observed spectra follows from these controls.
+
+## What counts as evidence
+
+[Feature resolution](witness.py) accepts one bound measurement and a fresh calibration seal. The binding covers the target and reference order, rotation, third, own-SNR bin, redshift, original rest intervals, native pixels, support, model and threshold digest. The function derives corroboration, coverage, conflict and remaining witnesses internally. No claim about a feature can be supplied in place of the measurements.
+
+A1 and A2 can explain a local spike only with supported differences between the two native arms at that location. Require the overlap χ² and local χ² to exceed the same frozen cut. A feature five standard deviations from the invented unit continuum in both arms contradicts this interpretation. For A3 to A5 the rehearsal has no independent instrumental witness. For K1 to K4 it has no independently validated physical corroboration. A6, A7, K5 and K6 are descriptive. None of these can explain a feature on its own. A8 stays absent. Z1 and Z2 remain unknown over 0.05 to 6.8. D4 and promotion remain blocked.
+
+For every original feature the diagnostic excludes intersecting rest bins from the target and all references before a positive power-law nuisance fit per spectrum. Rest flux divides by that curve and inverse variance multiplies by its square. Reprojection uses unchanged PCA, membership and SNR bin. Reference support of 1,000 per channel is necessary. A surviving channel wins, otherwise every channel must pass its strict floor for explanation. Any remaining feature prevents retirement. A no-op bypasses nuisance fitting and preserves original support and percentiles. Original ranking keeps its separate missing-feature convention.

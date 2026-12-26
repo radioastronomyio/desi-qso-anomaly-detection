@@ -38,6 +38,8 @@
   "vetting/preparation/test_bind.py": "30778d0445e8697d56f1a83055fd95372684293fe249d1a57d6f0f900c914dc4",
   "vetting/preparation/test_measure.py": "2a4356f805fb53970dbdcdab48cfbb9c85fed575b6586b1ee13f1865b8f04887",
   "vetting/preparation/test_schedule.py": "2c12689bf79208b47c0f63f99e68651d4865cb3e468bf34a5f97ec6d14b0da12",
+  "vetting/preparation/test_witness.py": "4c039621fcc01b00b8884bab3a2269e81b075e438014c8e65374ecb4e23403cb",
+  "vetting/preparation/witness.py": "e139abcc7b6ac953545212c55597f6b56d1a712dd7759182acbe4e87d9fd5bc9",
   "vetting/projection.py": "473fa680c2ba57520f1e3553b35e3db61294d04aa401420d710dd72d1a79c0b1",
   "vetting/receipt.py": "29c5afb1d40c800d6750db742bf2ff64121552d8ce9d1f3ec393a688ff10b9ae",
   "vetting/run_toy.py": "e54092cfdd0123314500efd0d94991e5c16b757a4f0c72c6765d45656b119801",
