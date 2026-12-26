@@ -9,7 +9,7 @@ owner: "Astronomy PMO (Don)"
 repository: "radioastronomyio/desi-qso-anomaly-detection"
 kind: "research"
 tags:
-  - type: design
+  - type: specification
   - domain: anomaly-detection
 ---
 

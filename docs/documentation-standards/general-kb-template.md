@@ -7,9 +7,8 @@ date: "YYYY-MM-DD"
 version: "1.0"
 status: "Draft|Active|Archived"
 tags:
-  - type: [guide/reference/specification/report/runbook/policy/procedure]
-  - domain: [see tagging-strategy.md for allowed values]
-  - tech: [relevant-technologies]
+  - type: reference
+  - domain: documentation
 related_documents:
   - "[Related Doc](path/to/doc.md)"
 ---

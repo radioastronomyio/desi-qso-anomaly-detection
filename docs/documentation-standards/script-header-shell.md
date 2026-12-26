@@ -1,3 +1,11 @@
+<!--
+---
+title: "Shell Script Header Template"
+tags:
+  - type: reference
+  - domain: documentation
+---
+-->
 # Shell Script Header Template
 
 > Template Version: 2.0

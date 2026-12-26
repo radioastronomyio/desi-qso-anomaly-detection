@@ -5,7 +5,9 @@ author: "GPT"
 date: "2026-12-24"
 version: "1.1"
 status: "Independent review requested"
-tags: [type/experiment, domain/astronomy]
+tags:
+  - type: report
+  - domain: spectral-analysis
 ---
 
 # Only three targets appear in both top 100s

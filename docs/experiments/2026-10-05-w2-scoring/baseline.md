@@ -7,7 +7,7 @@ date: "2026-12-24"
 version: "1.0"
 status: "For review"
 tags:
-  - type: experiment
+  - type: report
   - domain: anomaly-detection
 ---
 -->

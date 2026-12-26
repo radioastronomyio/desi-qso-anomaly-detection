@@ -1,3 +1,11 @@
+<!--
+---
+title: "Python Script Header Template"
+tags:
+  - type: reference
+  - domain: documentation
+---
+-->
 # Python Script Header Template
 
 > Template Version: 2.0
