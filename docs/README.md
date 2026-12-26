@@ -22,6 +22,7 @@ Project documentation for DESI QSO Anomaly Detection. Reference material, infras
 
 ```
 docs/
+├── design.md                     # Design document
 ├── data-science-infrastructure.md  # Cluster resources reference
 ├── experiments/                   # W2 scoring and recovery
 ├── documentation-standards/        # Templates for project docs
@@ -35,6 +36,7 @@ docs/
 
 | Document | Purpose |
 |----------|---------|
+| [design.md](design.md) | How the project works and why: corpus contract, W2 scoring, holdouts and vetting orders |
 | [data-science-infrastructure.md](data-science-infrastructure.md) | Compute cluster specs and configuration |
 
 ---
