@@ -19,8 +19,8 @@ def classes(i):
     slope = rng.uniform(-0.1, 0.1)
     x = (wave / 2500) ** slope * (1 + rng.normal(0, 0.01, len(wave)))
     y = x * wave / 2500
-    for l in (1549, 1909, 2800):
-        y[np.abs(wave - l) < 12] *= 1.4
+    for line in (1549, 1909, 2800):
+        y[np.abs(wave - line) < 12] *= 1.4
     y[(wave >= 2250) & (wave < 2650)] *= 1.2
     clean = k_metrics(wave, x, one, one)
     planted = k_metrics(wave, y, one, one)
@@ -36,8 +36,8 @@ def classes(i):
     native = np.arange(5100.0, 5700.0, 0.5)
     flux = np.ones_like(native) + rng.normal(0, 0.003, len(native))
     plant = flux.copy()
-    for l in K4_LINES[:3]:
-        plant[native == 2 * l] = 0.6
+    for line in K4_LINES[:3]:
+        plant[native == 2 * line] = 0.6
     metrics["K4"] = tuple(
         int(lower_z(native, t, np.ones_like(native) * 400, 1.0, 1.6, 2.0) == "positive") for t in (flux, plant)
     )

@@ -9,6 +9,7 @@
 
 import numpy as np
 import pytest
+
 from ..experiment import fit_baseline
 from ..full_fit import score
 from . import projection as pj

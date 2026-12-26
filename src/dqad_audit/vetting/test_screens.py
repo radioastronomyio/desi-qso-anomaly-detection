@@ -34,8 +34,8 @@ def test_line_support():
     x = np.ones_like(wave)
     w = x * 400.0
     assert lower_z(wave, x, w, 1.0, 1.6, 2.0) == "negative"
-    for l in K4_LINES[:2]:
-        x[wave == l * 2] = 0.6
+    for line in K4_LINES[:2]:
+        x[wave == line * 2] = 0.6
     assert lower_z(wave, x, w, 1.0, 1.6, 2.0) == "unknown"
     x[wave == 2 * K4_LINES[-1]] = 0.6
     assert lower_z(wave, x, w, 1.0, 1.6, 2.0) == "positive"
@@ -49,8 +49,8 @@ def test_continuum_exclusion():
     x = (wave / 2500) ** 0.7
     a = np.ones_like(x)
     y = x.copy()
-    for l in [1549.0, 1909.0, 2800.0]:
-        y[np.abs(wave - l) < 12] *= 1.5
+    for line in [1549.0, 1909.0, 2800.0]:
+        y[np.abs(wave - line) < 12] *= 1.5
     y[(wave >= 2250) & (wave < 2650)] *= 1.3
     slope, ew, iron = k_metrics(wave, y, a, a)
     assert abs(slope - 0.7) < 1.0e-12

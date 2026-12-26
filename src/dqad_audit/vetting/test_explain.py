@@ -11,8 +11,8 @@ import numpy as np
 import pytest
 
 from ..experiment import fit_baseline
+from .explain import _curve, _strip, explain
 from .projection import project
-from .explain import explain, _curve, _strip
 
 
 @pytest.fixture(scope="module")
