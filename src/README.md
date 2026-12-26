@@ -45,3 +45,5 @@ src/
 | [Project Root](../README.md) | Parent |
 | [Scripts](../scripts/README.md) | Audit stage scripts that consume this package |
 | [Tests](../tests/README.md) | Unit tests for this package |
+
+[Synthetic vetting instruments](dqad_audit/vetting/) and [replay contract](../docs/experiments/2026-12-25-order-a-instruments/README.md).
