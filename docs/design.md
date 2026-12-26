@@ -3,7 +3,7 @@ title: "DESI QSO anomaly detection design"
 description: "How the project finds unusual DESI DR1 quasar spectra: corpus contract, W2 scoring, holdouts, vetting orders and where each piece runs"
 author: "Claude (claude-opus-5-5), for Don"
 date: "2026-12-25"
-version: "0.1"
+version: "0.2"
 status: "Draft"
 owner: "Astronomy PMO (Don)"
 repository: "radioastronomyio/desi-qso-anomaly-detection"
@@ -15,7 +15,7 @@ tags:
 
 # DESI QSO anomaly detection design
 
-**Design status.** This is the first design document, written after Specs 01 and 02 merged and while Spec 04 Order A is in synthetic engineering. It describes the system as built at `78a1d58` plus the adopted Spec 04 contract. Start the review at sections 5 and 8. Section 8 lists places where this document and `AGENTS.md` disagree.
+**Design status.** This is the first design document, written after Specs 01 and 02 merged and while Spec 04 Order A is in synthetic engineering. It describes the system as built at `78a1d58` plus the adopted Spec 04 contract. Start the review at sections 5 and 8. Section 8 lists open questions and risks.
 
 **Locked** decisions have approval. **Tunable** values are starting points for agreed rules. **Proposed** choices await review. **Deferred** ideas stay out of the current build.
 
@@ -96,6 +96,7 @@ flowchart LR
 
 | Date | Decision | Alternatives considered | Why | Status and authority |
 |---|---|---|---|---|
+| 2026-12-26 | PCA is the method. A Spender-style VAE returns later as an A4000 comparison and is adopted only if it beats PCA on the same vetting instruments | VAE as the primary method; dropping the VAE | All built and reviewed work is PCA, and the VAE keeps the GPU path open without displacing it | Locked: ACT-20261226-ccd968 (D-007) |
 | 2026-12-25 | Spec 04 Order A adopted for code and invented fixtures only | Running Order A on real data immediately | Build and review instruments before any real data opens | Locked: ACT-20261225-91c62a |
 | 2026-12-25 | Spec 04 uses three orders and 120 blinded panels | One combined run | A human boundary between methods, screening and ratings | Locked: ACT-20261225-a3db23 |
 | 2026-12-25 | Keep V3 for broad ranking and blend B for targeted signals | Selecting one method | Neither dominated across families | Locked: ACT-20261225-097314 (W2-Q01 to Q03) |
@@ -116,7 +117,6 @@ flowchart LR
 
 | Item | Kind | Owner | Next step |
 |---|---|---|---|
-| `AGENTS.md` names a Spender-based VAE as the primary method. The built work is PCA (Spec 02) | question | Don | Confirm whether the VAE is still planned, then correct `AGENTS.md` or this document |
 | `AGENTS.md` lists `radio-pgsql01` and `radio-fs02`. No current spec uses them | question | Platform, Don | Confirm or retire the rows |
 | The high-third V3 correlation with SNR is 0.729 | risk | Spec 04 | Spec 04's own-SNR diagnostic reports it alongside every candidate |
 | Order B needs an approved reader delivery route (Claude's B1) | question | GPT, Don | Settle before Order B |
@@ -127,4 +127,5 @@ flowchart LR
 
 | Date | Spec | Sections changed |
 |---|---|---|
+| 2026-12-26 | D-007 settled: PCA is the method, VAE a later comparison (ACT-20261226-ccd968) | 6, 8 |
 | 2026-12-25 | First version, written for the PMO design backfill (ACT-20261226-a2b7e2) | All |
