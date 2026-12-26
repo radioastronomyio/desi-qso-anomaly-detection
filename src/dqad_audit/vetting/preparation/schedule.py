@@ -202,7 +202,9 @@ class Schedule:
         check(self.pin == pin and self.commitment == digest(encode(self.body())), "unsealed schedule")
 
 
-def seal(p, pin, keys, select):
+def seal(p, pin, keys):
+    from .controls import select
+
     check(pin == freeze(p.source.anchor), "changed freeze")
     factory = Factory(pin, keys)
     pools = select(p, factory)
