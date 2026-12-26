@@ -17,3 +17,5 @@ These components do not bind real rankings, fit nuisance terms or templates, ass
 ```sh
 PYTHONPATH=src python -B -m pytest -p no:cacheprovider -q src/dqad_audit/vetting/test_methods.py src/dqad_audit/vetting/d4screen.py
 ```
+
+[Preparation](preparation/README.md) exercises the reviewed instruments on generated W2 layouts. See the [readiness review](../../../docs/experiments/2026-12-26-order-a-preparation/review.md) for limitations.
