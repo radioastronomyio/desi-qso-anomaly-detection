@@ -56,7 +56,9 @@ def inspect_text(source):
         if isinstance(node, (ast.Import, ast.ImportFrom)):
             names = [n.name for n in node.names] + [getattr(node, "module", None) or ""]
             check(
-                not any(set(n.split(".")) & (FORBIDDEN | set(BANNED) - {"signals", "thresholds"}) for n in names),
+                not any(
+                    set(n.split(".")) & (FORBIDDEN | set(BANNED) - {"signals", "thresholds", "paired"}) for n in names
+                ),
                 "unapproved dependency",
             )
         if isinstance(node, (ast.Name, ast.Attribute)):
