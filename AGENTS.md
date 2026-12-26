@@ -34,7 +34,7 @@ None. This repo is no longer blocked on upstream ARD Tier 2 compute; the corpus 
 - The Stage 0 corpus is the local QSO Parquet archive at /mnt/nvme01/desidr1-parquet-tiles/desi-qad: 10,793 files, 1,030,934 unique target_ids, zero duplication
 - The loader must implement the measured merge contract: stable-sort by wavelength, then deduplicate exactly equal wavelengths (40.0 Angstrom B-R and 100.0 Angstrom R-Z arm overlaps, 177 duplicate wavelengths per row)
 - rr_chi2 is absent from the archive and is not part of the measured contract
-- The VAE architecture (Spender-based) will be the primary anomaly detection method
+- PCA reconstruction scoring (Spec 02) is the anomaly detection method. A Spender-style VAE is a later comparison on the ML01 A4000 GPU, adopted only if it beats PCA on the same vetting instruments (D-007, ACT-20261226-ccd968)
 
 ## Execution Environment
 

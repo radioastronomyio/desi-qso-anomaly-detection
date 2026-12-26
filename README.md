@@ -29,7 +29,7 @@ related_documents:
 
 > Systematic discovery of statistically anomalous quasar spectra in DESI DR1 using unsupervised machine learning.
 
-This project consumes the Analysis-Ready Dataset (ARD) built by [desi-cosmic-void-galaxies](https://github.com/radioastronomyio/desi-cosmic-void-galaxies) to perform large-scale anomaly detection across ~1.6 million QSO spectra. Using a Variational Autoencoder architecture, the goal is to systematically identify rare physical states, unknown object classes, and unexpected phenomena that would be missed by traditional catalog queries.
+This project consumes the Analysis-Ready Dataset (ARD) built by [desi-cosmic-void-galaxies](https://github.com/radioastronomyio/desi-cosmic-void-galaxies) to perform large-scale anomaly detection across ~1.6 million QSO spectra. Using reconstruction-based scoring (PCA today, with a variational autoencoder planned as a later comparison), the goal is to systematically identify rare physical states, unknown object classes, and unexpected phenomena that would be missed by traditional catalog queries.
 
 Current Status: Active. Stage 0 (spectral manifest audit) complete; next is the experimental spectral loader, then anomaly modeling.
 
@@ -54,7 +54,7 @@ Anomaly detection inverts this: instead of asking "which objects match my criter
 
 ### How Does It Work?
 
-A Variational Autoencoder (VAE) learns to compress spectra into a low-dimensional latent space and reconstruct them. Most spectra compress and reconstruct well; they're "normal" in the statistical sense. Anomalies are spectra the model struggles with:
+A reconstruction model learns to compress spectra into a low-dimensional representation and reconstruct them. The current method is PCA (Spec 02). A Variational Autoencoder (VAE) is a planned later comparison that must beat PCA on the same tests. Most spectra compress and reconstruct well; they're "normal" in the statistical sense. Anomalies are spectra the model struggles with:
 
 - High reconstruction error: The output doesn't match the input
 - Latent space isolation: The compressed representation is far from other objects
@@ -254,7 +254,7 @@ This project runs on the [radioastronomy.io](https://github.com/radioastronomyio
 | Resource | Description |
 |----------|-------------|
 | [DESI DR1 Portal](https://data.desi.lbl.gov/doc/releases/dr1/) | Official data documentation |
-| [Spender](https://github.com/pmelchior/spender) | Spectral autoencoder architecture |
+| [Spender](https://github.com/pmelchior/spender) | Spectral autoencoder architecture, for the planned VAE comparison (not yet used) |
 | [AGN/QSO VAC](https://data.desi.lbl.gov/doc/releases/dr1/vac/agnqso/) | BAL flags and QSO properties |
 
 ---
