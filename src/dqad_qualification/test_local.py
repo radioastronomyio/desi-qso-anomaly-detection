@@ -169,6 +169,13 @@ def test_cut_support_and_localization_contradiction_and_second_feature():
     assert distant["verdict"] == "indeterminate"
     assert verdict(3.0, 1)["verdict"] == "explained"
     contradictory = verdict(3.0, 1, np.array([12.0, 5.0]))
+    # Unit errors in each arm give a combined error of sqrt(2).
+    # Retain the original pair. Its 7/sqrt(2) discrepancy is below five.
+    assert 7 / np.sqrt(2) < 5 < 8 / np.sqrt(2)
+    assert contradictory["conflict"] and not contradictory["positive"]
+    assert contradictory["verdict"] == "indeterminate"
+    # A simultaneous discrepancy and a protected shared line still veto retirement.
+    contradictory = verdict(3.0, 1, np.array([13.0, 5.0]))
     assert contradictory["conflict"] and contradictory["positive"]
     assert contradictory["verdict"] == "indeterminate"
     assert verdict(3.0, 1, pct={**PTS, "R": 0.998}, second=True)["verdict"] == "survives"

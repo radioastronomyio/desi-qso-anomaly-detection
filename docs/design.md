@@ -3,7 +3,7 @@ title: "DESI QSO anomaly detection design"
 description: "How the project finds unusual DESI DR1 quasar spectra: corpus contract, W2 scoring, holdouts, vetting orders and where each piece runs"
 author: "Claude (claude-opus-5-5), for Don"
 date: "2026-12-25"
-version: "0.3"
+version: "0.4"
 status: "Draft"
 owner: "Astronomy PMO (Don)"
 repository: "radioastronomyio/desi-qso-anomaly-detection"
@@ -15,7 +15,7 @@ tags:
 
 # DESI QSO anomaly detection design
 
-**Design status.** Specs 01 and 02 supply the frozen scoring baseline. Spec 05 supplies the synthetic instruments. [Spec 06](experiments/2026-12-26-order-a-preparation/README.md) exercises them on invented inputs. Orders on observed spectra still require separate approval.
+**Design status.** Specs 01 and 02 supply the frozen scoring baseline. Spec 05 supplies the synthetic instruments. [Spec 06](experiments/2026-12-26-order-a-preparation/README.md) exercises them on invented inputs. [Spec 07](experiments/2026-12-27-synthetic-qualification/README.md) checks paired ranks, measured line protection and restart behavior on ml01a. Orders on observed spectra still require separate approval.
 
 **Locked** decisions have approval. **Tunable** values are starting points for agreed rules. **Proposed** choices await review. **Deferred** ideas stay out of the current build.
 
@@ -60,6 +60,7 @@ flowchart LR
 | Full W2 PCA (`full_*.py`) | ML01 CPU, run `20261224T082339Z-fa588d` | Eight-component PCA, five-fold tile cross-fit, V0, V3 and B rankings (Spec 02) |
 | Vetting (`vetting/`, Spec 04) | Code and synthetic tests anywhere; real orders on ML01 CPU as `crainbramp` | Screens, signal challenge, blinded panels, human ratings |
 | Synthetic preparation (`vetting/preparation/`) | ml01a, offline | Bind invented W2 layouts, measure held-apart controls and exercise paired ranks and mock projections |
+| Synthetic qualification (`dqad_qualification/`) | ml01a, offline | Test exact repeatability, two ranking paths, recovery and matched controls. Require installed-role, audit and reader evidence before live use |
 | Git, review and coordination | ml01a | Branches, PRs, office records |
 
 ## 3. Data
@@ -137,6 +138,7 @@ flowchart LR
 
 | Date | Spec | Sections changed |
 |---|---|---|
+| 2026-12-27 | Spec 07 synthetic qualification (D-023) | 1, 2 |
 | 2026-12-26 | Spec 06 synthetic preparation (D-015) | 1, 2, 4, 5, 7, 8 |
 | 2026-12-26 | D-007 settled: PCA is the method, VAE a later comparison (ACT-20261226-ccd968) | 6, 8 |
 | 2026-12-25 | First version, written for the PMO design backfill (ACT-20261226-a2b7e2) | All |
