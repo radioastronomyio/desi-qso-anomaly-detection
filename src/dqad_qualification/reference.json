@@ -1,0 +1,34 @@
+{
+  "06": {
+    "files": {
+      "audit/after.json": "07cd89c07d11e16d51b68ea8ab735c08142ba9d69d5c059c9d34b2f534007366",
+      "audit/challenge.json": "cbf7517e78dd2d5675fd2052ce478fe49d77dbcd2e1e82816d645abfbb6e1e89",
+      "audit/draws.npz": "53546ca8ec242f87a167a4e83b9e25e804eb2ce73c870cc613eb3e6e5acca6d6",
+      "audit/freeze.json": "3737f9c412cb5cf02fd51aa1dfcb308237abbfc33c72e5fa612f3db0d79ff047",
+      "audit/ledger.parquet": "75c95a057a135098d0527ab148f5259d291e0bf814197b7dd3493bcee7efa429",
+      "audit/pools.npz": "3c3641b5ff58da721ea0f01f3ab3632024d89de5ddad05d922ee752c0fe4ec7b",
+      "audit/schedule.json": "fad650f4a65ceda9007b949bc2a7785d70d32d1baa4d8f5334094974c3b505cc",
+      "audit/thresholds.json": "3fce2037d0b074e4b7cecd15340e3a0f076d99deae905c3942cb80ab16cbffb4",
+      "audit/witness.json": "f75b82c412079387c82607bf0d9d84549fe5e9f16759036edfc84e64c4825e00"
+    },
+    "runtime": "57c6147a8061230abb4702c72320f58586d986cb78681283d9901ed3a77e4f1b",
+    "science": "11b9c84249a362b1882d0eaf05333e4b5102541bf9ad9c0b3405f0e84a902a6f",
+    "sources": "c5b5f19159daa569c7d10fcdd4adbd20e2da4beed49f6fef6344c24cd9dcf4b7",
+    "suite": "06"
+  },
+  "07": {
+    "files": {
+      "fixture.npz": "c73af5b943ddb0ab804af0ab12ae8540082987d86ed3d6bf69590f4d5f87acd9",
+      "invalid.parquet": "f3a25ee85cffe4a694bd32581a545fc9c4b10395d895ef81bb7a97a9be2cefa5",
+      "ledger.parquet": "5f8afe03f8f482d0c8cf1e6dfdbe1b82b274fa64c52f34147f2d9c1d32924063",
+      "manifest.json": "c5a78f9007b3483860a23e5ed8ea84580bdd9754e3fec7c3dd2fb23ea4d2783b",
+      "outcomes.json": "3543c62c4d3e5148ccd35b368acb652187ca61b74b67276e171cf407c4b6f41c",
+      "scores.npz": "49d2a90f37663d51f657b83df853ee8e0078cb871c0c0c535ec0712a844aa01a",
+      "signature": "ca32e97a06624447362c0a5a0fee27d62a4e09fb25b691df61aabf55898b6c89"
+    },
+    "runtime": "57c6147a8061230abb4702c72320f58586d986cb78681283d9901ed3a77e4f1b",
+    "science": "32ed5b6c0b8cee0712eb2e326e17d19a39a870897ab22463fece0dcf7b37fd35",
+    "sources": "c5b5f19159daa569c7d10fcdd4adbd20e2da4beed49f6fef6344c24cd9dcf4b7",
+    "suite": "07"
+  }
+}
