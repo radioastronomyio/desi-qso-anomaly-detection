@@ -1,0 +1,249 @@
+{
+  "scope": "engineering only",
+  "unit": "vacuum angstrom, f_lambda, inverse variance per flux squared, reject nonzero masks before scoring",
+  "source_schemas": {
+    "rows": [
+      144523,
+      192,
+      38,
+      745,
+      143548
+    ],
+    "unions": [
+      3,
+      97,
+      97,
+      197,
+      1846,
+      131
+    ],
+    "folds": 5,
+    "roles": [
+      5760,
+      3000,
+      3000
+    ]
+  },
+  "source_pins": {
+    "04": "c738842de30534d7eba019c7c090a63c225bd2ac1ef608a0cf930d51a1fde3a9",
+    "06": "3bbb500b0a5a198bd7d780996499f8a92c66866129b7e2c9cdc604fb1f21139a",
+    "cab": "8de552a20d53c55c4d38bd60f2c4e950f4a8e6ce26d3ac3e97507fd93fc419b5"
+  },
+  "fixture_06": "577a85db326414561587fe0e3200910bc4cccedd0b0c3d3541d0cba60c7a2c0f",
+  "screens": {
+    "A1": "B/R [5760,5800) 50, 25 usable, adjacent 100 per arm half each, independent global and 46 local means, > cut, earliest tie",
+    "A2": "R/Z [7520,7620) 125, 63 usable, same side rule, 121 local means, every pair supported",
+    "A3": "Residual power separately [5570,5585),[6295,6308),[6358,6372)",
+    "A4": "Power [6860,6950),[7580,7700) separately",
+    "A5": "Power [3600,3800)",
+    "A6": "First peak +/-2 samples mask proximity only",
+    "A7": "Same file only, omit self, descriptive",
+    "A8": "omit",
+    "K1": "1549 blue 3000..21000 km/s, ratio <.9 contiguous 2000 and 5 sigma",
+    "K2": "1857,2800 analogous, half-open intervals and support per 06",
+    "K3": "Continuum weighted log slope [-5,5], exclude lines and fit supported bins",
+    "K4": "2796,2803 with 2586 or 2600. Physical resolution absent, unknown",
+    "K5": "1549,1909,2800 +/-24, q01/q99 descriptive",
+    "K6": "2250..2650 excess descriptive",
+    "Z1": "unknown [0.05,6.8]",
+    "Z2": "unknown [0.05,6.8]"
+  },
+  "synthetic": {
+    "implementation": "06 preparation measures and projection, all ordinary plants fixed by guarded source tree",
+    "grid": [
+      7927,
+      7750,
+      530,
+      424,
+      8
+    ],
+    "native_response": "independent unit-area responses; no physical source",
+    "ordered_bins": 12,
+    "selection": "stable raw SNR, UID. clamp outside. 5 rotations, development (k+1) mod 5",
+    "minimum_hosts": 1000,
+    "scan": 5,
+    "strict_linear_quantile": 0.99,
+    "unprotected_target": [
+      2,
+      5
+    ],
+    "strong_target": [
+      6,
+      8
+    ],
+    "weak_fraction": 0.75,
+    "unprotected_min": 200,
+    "protected_rule": "both measured >=5",
+    "false_upper": 0.02,
+    "recover_min": 0.5,
+    "z95": 1.959963984540054,
+    "projection": "own bin, independently masked, 1000 per channel, survive .99 or .9975, explanation all below .95/.9875; conflict or second surviving feature prevents retirement",
+    "uncertainty": "paired hosts by file, Wilson per cell. Missing support is indeterminate"
+  },
+  "future": "reserve rating namespace, no draws, deny reader and network, unavailable redshift blocks promotion. Require both tested implementations before B.",
+  "B": {
+    "groups": [
+      3,
+      36,
+      36,
+      24,
+      12,
+      9
+    ],
+    "thirds": [
+      12,
+      12,
+      8,
+      4
+    ],
+    "practice": 10,
+    "repeat": "3 per exclusive side and ordinary, one per third. First in 1..60. Repeat in 61..120. Count first only.",
+    "render": "1440 to 3560 rest A, tick 200. 1200x720, 14px sans, normalized flux [-1,4], no smoothing, clipping ticks. Fixed zero, unity, common lines and seam marks. Same-third ordinary 16/84 envelope excludes all reserved. One sigma band.",
+    "deny": "metadata, source, method, sky position, redshift, SNR, ranks, paths, network, hidden map. Opaque labels only. D-006 unsettled, no delivery.",
+    "form": {
+      "quality": [
+        "clean",
+        "suspect",
+        "bad"
+      ],
+      "unusual": [
+        "none",
+        "maybe",
+        "clear"
+      ],
+      "interpretation": [
+        "broad absorption",
+        "red continuum",
+        "narrow absorption",
+        "weak or missing lines",
+        "odd emission",
+        "redshift",
+        "two objects",
+        "artifact",
+        "cannot say"
+      ],
+      "confidence": [
+        1,
+        2,
+        3
+      ],
+      "location": [
+        "closed supported interval",
+        "global",
+        "no-location"
+      ]
+    }
+  },
+  "C": {
+    "read": 75,
+    "unread": 122,
+    "lock": "Bind one ID per row, all fields complete, immutable before join.",
+    "controls": "ordinary clear <=4/24, planted clear >=7/12, agreement >=7/9. Otherwise quarantine 75.",
+    "D": [
+      "supported original score",
+      "adequate artifact survival",
+      "adequate class survival",
+      "validated full-domain redshift",
+      "three same-sign adjacent bins and >=5 sigma before/after strongest removal",
+      "first quality clean unusual clear non-artifact confidence 2/3"
+    ],
+    "truth": {
+      "000000": "wait",
+      "000001": "wait",
+      "000010": "wait",
+      "000011": "wait",
+      "000100": "wait",
+      "000101": "wait",
+      "000110": "wait",
+      "000111": "wait",
+      "001000": "wait",
+      "001001": "wait",
+      "001010": "wait",
+      "001011": "wait",
+      "001100": "wait",
+      "001101": "wait",
+      "001110": "wait",
+      "001111": "wait",
+      "010000": "wait",
+      "010001": "wait",
+      "010010": "wait",
+      "010011": "wait",
+      "010100": "wait",
+      "010101": "wait",
+      "010110": "wait",
+      "010111": "wait",
+      "011000": "wait",
+      "011001": "wait",
+      "011010": "wait",
+      "011011": "wait",
+      "011100": "wait",
+      "011101": "wait",
+      "011110": "wait",
+      "011111": "wait",
+      "100000": "wait",
+      "100001": "wait",
+      "100010": "wait",
+      "100011": "wait",
+      "100100": "wait",
+      "100101": "wait",
+      "100110": "wait",
+      "100111": "wait",
+      "101000": "wait",
+      "101001": "wait",
+      "101010": "wait",
+      "101011": "wait",
+      "101100": "wait",
+      "101101": "wait",
+      "101110": "wait",
+      "101111": "wait",
+      "110000": "wait",
+      "110001": "wait",
+      "110010": "wait",
+      "110011": "wait",
+      "110100": "wait",
+      "110101": "wait",
+      "110110": "wait",
+      "110111": "wait",
+      "111000": "wait",
+      "111001": "wait",
+      "111010": "wait",
+      "111011": "wait",
+      "111100": "wait",
+      "111101": "wait",
+      "111110": "wait",
+      "111111": "eligible"
+    },
+    "precedence": "Quarantine first. Retire on fully supported negative D1 or all features conclusively explained. Conflict waits. Unavailable D4 blocks promotion. Rank by S descending then UID digest and UID, maximum ten.",
+    "report": "197 conserved. Inverse inclusion stratified comparison with finite-population variance. Singleton or degenerate variance inconclusive. See pinned 04."
+  },
+  "expected": {
+    "A0": [
+      "mixed offsets allowed only at admitted UIDs",
+      "deny both identity collisions and any anchor drift"
+    ],
+    "A1": [
+      "5 rotations, 3000 validation, 0 reserved reader calls",
+      "199 supported negatives unknown, 200/100/0 passes, 200/100/1 fails"
+    ],
+    "A2": [
+      "259200 attempts, 2592 audit addresses, 2000 whole file draws",
+      "invalid rank 0 excluded, intervals require 1900 valid draws"
+    ],
+    "B3": [
+      "197 unique targets",
+      "a missing test is inconclusive, R alone cannot veto"
+    ],
+    "B4": [
+      "111 distinct, 9 repeats, 10 separate practice",
+      "metadata leak or duplicate ID stops"
+    ],
+    "C5": [
+      "4,7,7 passes",
+      "5,7,7 or 4,6,7 or 4,7,6 fails. Incomplete form rejected."
+    ],
+    "C6": [
+      "all true eligible under complete D4, cap tie by digest then UID",
+      "unknown Z waits. Failed reader gives 75 waiting and 122 unread. No promotion here."
+    ]
+  }
+}
