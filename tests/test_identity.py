@@ -32,10 +32,15 @@ Examples
 
 from __future__ import annotations
 
+import importlib.util
 import json
 import shlex
+import sys
+from pathlib import Path
 from typing import Any
 
+import pyarrow as pa
+import pyarrow.parquet as pq
 import pytest
 
 from dqad_audit import (
@@ -364,18 +369,36 @@ def test_summary_rejects_inconsistent_totals(converter_source) -> None:
         )
 
 
-def test_identity_main_uses_supplied_paths_and_population(tmp_path, converter_source, monkeypatch):
-    import importlib.util
-    import sys
-    from pathlib import Path
-
-    import pyarrow as pa
-    import pyarrow.parquet as pq
-
+@pytest.fixture
+def identity_cli(monkeypatch):
+    """Use the real script with temporary files and restore its import path."""
+    monkeypatch.setattr(sys, "path", list(sys.path))
     path = Path(__file__).resolve().parents[1] / "scripts" / "02_identity_duplication.py"
     spec = importlib.util.spec_from_file_location("identity_script", path)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
+    return module
+
+
+@pytest.mark.parametrize("fraction", ["-0.1", "1.1", "nan", "inf", "-inf"])
+def test_identity_cli_rejects_bad_split_before_input_or_output(identity_cli, fraction, tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(identity_cli, "load_target_ids", lambda *_: pytest.fail("read data before validation"))
+    with pytest.raises(SystemExit) as error:
+        identity_cli.main(["--work-dir", str(tmp_path), f"--holdout-fraction={fraction}"])
+    assert error.value.code == 2
+    assert "--holdout-fraction" in capsys.readouterr().err
+    assert not list(tmp_path.iterdir())
+
+
+@pytest.mark.parametrize(
+    ("requested", "expected"),
+    [(None, 0.54), ("0.1", 0.54), ("0.2", 0.96), ("0", 0.0), ("1", 0.0), ("0.100000000001", 0.5400000000048)],
+)
+def test_identity_main_reports_the_requested_split(
+    identity_cli, tmp_path, converter_source, monkeypatch, caplog, requested, expected
+):
+    # Three repeated pairs each leak with probability 2f(1-f). Check the
+    # serialized record and operator log together so they cannot disagree.
     work_dir = tmp_path / "requested-work"
     work_dir.mkdir()
     pq.write_table(
@@ -390,30 +413,30 @@ def test_identity_main_uses_supplied_paths_and_population(tmp_path, converter_so
         str(converter_source),
         "--population-reference",
         "10",
-        "--holdout-fraction",
-        "0.2",
     ]
-    module.main(supplied)
+    if requested is not None:
+        supplied.extend(["--holdout-fraction", requested])
+    fraction = float(requested) if requested is not None else 0.1
+    caplog.set_level("INFO", logger=identity_cli.logger.name)
+    identity_cli.main(supplied)
     summary = json.loads((work_dir / "identity_summary.json").read_text())
     assert summary["totals"]["total_rows"] == 7
     assert summary["gap_accounting"]["population_reference"] == 10
     assert summary["gap_accounting"]["gap"] == 6
     assert summary["gap_accounting"]["converter_filter"]["source_path"] == str(converter_source)
-    assert summary["holdout"]["expected_leakage_naive_90_10"] == pytest.approx(0.96)
+    holdout = summary["holdout"]
+    assert holdout["holdout_fraction"] == fraction
+    assert holdout["expected_leakage_naive"] == pytest.approx(expected, abs=1e-14)
+    assert f"- {fraction}^k" in holdout["naive_split_formula"]
+    if fraction == 0.1:
+        assert holdout["expected_leakage_naive_90_10"] == holdout["expected_leakage_naive"]
+    else:
+        assert "expected_leakage_naive_90_10" not in holdout
+    assert f"holdout fraction {fraction}" in caplog.text
+    assert "90/10" not in caplog.text
 
 
-def test_identity_main_records_supplied_arguments_in_provenance(tmp_path, converter_source, monkeypatch):
-    import importlib.util
-    import sys
-    from pathlib import Path
-
-    import pyarrow as pa
-    import pyarrow.parquet as pq
-
-    path = Path(__file__).resolve().parents[1] / "scripts" / "02_identity_duplication.py"
-    spec = importlib.util.spec_from_file_location("identity_provenance_script", path)
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
+def test_identity_main_records_supplied_arguments_in_provenance(identity_cli, tmp_path, converter_source, monkeypatch):
     work_dir = tmp_path / "requested-work"
     work_dir.mkdir()
     pq.write_table(
@@ -431,9 +454,9 @@ def test_identity_main_records_supplied_arguments_in_provenance(tmp_path, conver
         "0.2",
     ]
     monkeypatch.setattr(sys, "argv", ["hosting-process", "--unrelated-host-option"])
-    module.main(supplied)
+    identity_cli.main(supplied)
     summary = json.loads((work_dir / "identity_summary.json").read_text())
-    assert summary["provenance"]["command"] == shlex.join([str(path), *supplied])
+    assert summary["provenance"]["command"] == shlex.join([identity_cli.__file__, *supplied])
 
 
 @pytest.mark.parametrize(
@@ -444,18 +467,8 @@ def test_identity_main_records_supplied_arguments_in_provenance(tmp_path, conver
     ],
 )
 def test_identity_main_rejects_incomplete_inventory_before_publication(
-    tmp_path, converter_source, open_failures, inventory_rows, expected_error
+    identity_cli, tmp_path, converter_source, open_failures, inventory_rows, expected_error
 ):
-    import importlib.util
-    from pathlib import Path
-
-    import pyarrow as pa
-    import pyarrow.parquet as pq
-
-    path = Path(__file__).resolve().parents[1] / "scripts" / "02_identity_duplication.py"
-    spec = importlib.util.spec_from_file_location("identity_inventory_gate_script", path)
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
     work_dir = tmp_path / "work"
     work_dir.mkdir()
     pq.write_table(
@@ -473,6 +486,6 @@ def test_identity_main_rejects_incomplete_inventory_before_publication(
     )
 
     with pytest.raises(SystemExit, match=expected_error):
-        module.main(["--work-dir", str(work_dir), "--converter-source", str(converter_source)])
+        identity_cli.main(["--work-dir", str(work_dir), "--converter-source", str(converter_source)])
 
     assert not (work_dir / "identity_summary.json").exists()

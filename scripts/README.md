@@ -55,6 +55,14 @@ python scripts/04_scalars_nuisance.py [--corpus-root PATH] [--work-dir PATH] [--
 python scripts/05_build_manifest.py [--corpus-root PATH] [--work-dir PATH] [--output-dir PATH] [--seed N] [--spot-rows N]
 ```
 
+### D2 split and output compatibility
+
+The optional `--holdout-fraction` is a finite probability from 0 through 1. It describes a hypothetical split of rows. It does not select targets or change the study holdout. At either endpoint every row stays on the same side, so expected leakage is zero.
+
+Read `holdout.expected_leakage_naive` together with `holdout.holdout_fraction`. For the default 0.1 only, the summary also carries `expected_leakage_naive_90_10` with the identical value for existing readers. For an older summary, check its recorded fraction before interpreting the old key. Earlier versions also used that name for custom fractions.
+
+The command validates the split before reading input and adapts the summary just before writing. Direct callers of the sealed audit library still receive its historical schema and must validate their own input.
+
 ### D2 external converter-source prerequisite
 
 D2 needs a frozen copy of the upstream converter source, in addition to this repository and the D1 work products. Installing `dqad-audit` or copying the corpus does not supply this file. The ML01 default is:
