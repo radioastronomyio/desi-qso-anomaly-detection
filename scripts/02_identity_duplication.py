@@ -17,7 +17,7 @@ split with the tiles-spanned distribution, duplication rates, the gap
 against the DR1 Main Survey QSO population reference (explained with the
 converter's selection filter quoted verbatim from the frozen converter
 source), and the holdout verdict with the expected leakage of a naive
-90/10 row split. All count arithmetic is exact integer math; only rates,
+row split (90/10 by default). Counts are exact integers. Only rates,
 fractions, and the leakage expectation are floats. Emits
 work/identity_summary.json.
 
@@ -46,6 +46,7 @@ from __future__ import annotations
 import argparse
 import json
 import logging
+import math
 import platform
 import shlex
 import sys
@@ -203,9 +204,33 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         "--holdout-fraction",
         type=float,
         default=NAIVE_HOLDOUT_FRACTION,
-        help="holdout share used for the naive-split leakage quantification",
+        help="holdout fraction for naive row leakage, inclusive range [0, 1]",
     )
-    return parser.parse_args(argv)
+    args = parser.parse_args(argv)
+    # A split at either endpoint has zero leakage. Outside this range the
+    # arithmetic can produce negative counts, even for a valid archive.
+    if not math.isfinite(args.holdout_fraction) or not 0.0 <= args.holdout_fraction <= 1.0:
+        parser.error("--holdout-fraction must be finite and in [0, 1]")
+    return args
+
+
+def published_holdout(holdout: dict) -> dict:
+    """Give the leakage estimate a label that describes the requested split."""
+    # The sealed audit library always returns a legacy key and a rounded
+    # description. Adapt only the outgoing report, retaining its exact value.
+    # AI NOTE: Keep this boundary outside the Spec 06 source lock. Comparing
+    # the rounded label here would silently rename near-10% splits as 90/10.
+    fields = holdout.copy()
+    fraction = fields["holdout_fraction"]
+    legacy_key = "expected_leakage_naive_90_10"
+    fields["expected_leakage_naive"] = fields[legacy_key]
+    if fraction != 0.1:
+        del fields[legacy_key]
+        fields["naive_split_formula"] = (
+            f"sum over duplicated target_ids of (1 - {1.0 - fraction}^k - {fraction}^k), "
+            "computed from the repeat-count distribution as sum over k >= 2 of n_k * p(k)"
+        )
+    return fields
 
 
 def main(argv: list[str] | None = None) -> None:
@@ -295,6 +320,7 @@ def main(argv: list[str] | None = None) -> None:
         holdout_fraction=args.holdout_fraction,
         concerns=concerns,
     )
+    summary["holdout"] = published_holdout(summary["holdout"])
     summary["provenance"]["timing_seconds"] = {"total": round(time.perf_counter() - start, 3)}
     summary_path = args.work_dir / IDENTITY_SUMMARY_FILENAME
     summary_path.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
@@ -309,9 +335,10 @@ def main(argv: list[str] | None = None) -> None:
     )
     holdout = summary["holdout"]
     logger.info(
-        "holdout grouping required=%s; expected leaked ids under naive 90/10 row split: %.2f",
+        "holdout grouping required=%s; naive row split with holdout fraction %s, expected leaked ids=%.2f",
         holdout["required"],
-        holdout["expected_leakage_naive_90_10"],
+        holdout["holdout_fraction"],
+        holdout["expected_leakage_naive"],
     )
 
 
