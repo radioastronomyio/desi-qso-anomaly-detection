@@ -21,6 +21,8 @@ One script per audit stage, numbered in execution order. Each script is thin orc
 
 ## 1. Contents
 
+[08_qualify.py](08_qualify.py) launches an isolated synthetic qualification process. See [the verification instructions](../docs/experiments/2026-12-27-synthetic-qualification/README.md).
+
 ```
 scripts/
 ├── 01_file_inventory.py        # D1 per-file inventory scan
