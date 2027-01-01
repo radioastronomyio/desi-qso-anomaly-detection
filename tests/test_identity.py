@@ -34,6 +34,8 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import math
+import re
 import shlex
 import sys
 from pathlib import Path
@@ -489,3 +491,154 @@ def test_identity_main_rejects_incomplete_inventory_before_publication(
         identity_cli.main(["--work-dir", str(work_dir), "--converter-source", str(converter_source)])
 
     assert not (work_dir / "identity_summary.json").exists()
+
+
+# Invented repeat-count histogram (3 identities seen twice, 2 seen three
+# times, 1 seen five times).
+_INVENTED_HISTOGRAM = {2: 3, 3: 2, 5: 1}
+_LEGACY_SENTINEL = "legacy 90/10 closed-form display"
+# Numeric token before each exponent. Allow spacing and scientific notation.
+_BASE_TOKEN = re.compile(r"(-?(?:\d+(?:\.\d+)?|\.\d+)(?:[eE][+-]?\d+)?)\s*\^\s*k")
+
+
+def _published_fields(identity_cli, fraction):
+    """Build a synthetic holdout payload and adapt it, keeping the exact estimate."""
+    estimate = leakage_expectation(_INVENTED_HISTOGRAM, holdout_fraction=fraction)
+    fields = identity_cli.published_holdout(
+        {
+            "holdout_fraction": fraction,
+            "expected_leakage_naive_90_10": estimate,
+            "naive_split_formula": _LEGACY_SENTINEL,
+        }
+    )
+    return fields, estimate
+
+
+def _independent_leakage(fraction):
+    # Per identity with k observations the leak probability is
+    # 1 - (1-f)^k - f^k: the chance the copies do NOT all land on one side
+    # of the split. Weighting each count by its multiplicity yields the
+    # expected number of duplicated identities straddling the split,
+    # computed without relying on the sealed library's internal ordering.
+    total = 0.0
+    for count in sorted(_INVENTED_HISTOGRAM):
+        total += _INVENTED_HISTOGRAM[count] * (1.0 - (1.0 - fraction) ** count - fraction**count)
+    return total
+
+
+def _refuse_before_read(identity_cli, tmp_path, monkeypatch, spelling):
+    def _trap(*_args, **_kwargs):
+        raise AssertionError("data read attempted before holdout-fraction validation")
+
+    monkeypatch.setattr(identity_cli, "load_target_ids", _trap)
+    with pytest.raises(SystemExit) as excinfo:
+        identity_cli.main(["--work-dir", str(tmp_path), "--holdout-fraction=" + spelling])
+    assert excinfo.value.code == 2
+    assert not list(tmp_path.iterdir())
+
+
+def test_holdout_fraction_default_and_tenth_spellings_parse_exactly(identity_cli):
+    # The 90/10 label gate compares the exact binary64 0.1, so parsing must
+    # round-trip: one ulp off must stay one ulp off and never silently fold
+    # into (or out of) the default.
+    for args in ([], ["--holdout-fraction=0.1"], ["--holdout-fraction=1e-1"]):
+        fraction = identity_cli.parse_args(args).holdout_fraction
+        assert fraction == 0.1
+        fields, estimate = _published_fields(identity_cli, fraction)
+        assert fields["expected_leakage_naive_90_10"] == fields["expected_leakage_naive"] == estimate
+    below = math.nextafter(0.1, 0.0)
+    above = math.nextafter(0.1, math.inf)
+    assert identity_cli.parse_args(["--holdout-fraction=" + repr(below)]).holdout_fraction == below
+    assert identity_cli.parse_args(["--holdout-fraction=" + repr(above)]).holdout_fraction == above
+
+
+def test_holdout_fraction_accepts_closed_endpoint_values(identity_cli):
+    # Both signed zeros are legal, as are the nearest floats inside [0, 1].
+    accepted = {
+        "0.0": 0.0,
+        "-0.0": -0.0,
+        "5e-324": math.nextafter(0.0, math.inf),
+        "1.0": 1.0,
+        repr(math.nextafter(1.0, 0.0)): math.nextafter(1.0, 0.0),
+    }
+    for spelling, expected in accepted.items():
+        assert identity_cli.parse_args(["--holdout-fraction=" + spelling]).holdout_fraction == expected
+
+
+def test_holdout_fraction_refuses_out_of_domain_before_any_read(identity_cli, tmp_path, monkeypatch):
+    # One ulp outside either endpoint and every nonfinite value must be
+    # refused by the parser, and the refusal must precede the first data
+    # read: a mid-run refusal would leave a half-processed split behind.
+    out_of_domain = [
+        "-5e-324",  # one ulp below 0.0, signed CLI notation
+        repr(math.nextafter(1.0, math.inf)),  # one ulp above 1.0
+        "inf",
+        "-inf",
+        "nan",
+        "1e999",  # float() overflows to +inf
+    ]
+    for spelling in out_of_domain:
+        _refuse_before_read(identity_cli, tmp_path, monkeypatch, spelling)
+
+
+@pytest.mark.parametrize("fraction", [0.9, 0.2])
+def test_leakage_expectation_matches_independent_multiplicity_sum(fraction):
+    # Positive control: the sealed estimate must equal the independently
+    # computed multiplicity-weighted sum of 1 - (1-f)^k - f^k. f=0.2 is
+    # deliberately noncomplementary so a one-sided-term defect cannot hide
+    # behind the near-symmetry of a 90/10-style split.
+    estimate = leakage_expectation(_INVENTED_HISTOGRAM, holdout_fraction=fraction)
+    assert estimate == pytest.approx(_independent_leakage(fraction), rel=1e-12)
+
+
+@pytest.mark.parametrize("fraction", [0.2, 0.9, 1e-05])
+def test_published_formula_displays_bases_in_order(identity_cli, fraction):
+    # AI NOTE: 1 - (1-f)^k - f^k is symmetric in its two bases, so the leakage value
+    # cannot reveal exchanged bases. Check 1-f then f before each ^k,
+    # parsed without eval and without template matching. 1e-05 exercises
+    # the scientific-notation token path.
+    fields, _ = _published_fields(identity_cli, fraction)
+    tokens = _BASE_TOKEN.findall(fields["naive_split_formula"])
+    assert len(tokens) == 2
+    assert float(tokens[0]) == 1.0 - fraction
+    assert float(tokens[1]) == fraction
+
+
+def test_published_report_preserves_legacy_display_at_default(identity_cli):
+    # At the exact default the historical 90/10 display must survive
+    # untouched so downstream consumers of the legacy label keep working.
+    fields, estimate = _published_fields(identity_cli, 0.1)
+    assert fields["expected_leakage_naive_90_10"] == estimate
+    assert fields["expected_leakage_naive"] == estimate
+    assert fields["naive_split_formula"] == _LEGACY_SENTINEL
+
+
+@pytest.mark.parametrize(
+    "fraction",
+    [
+        0.1,
+        math.nextafter(0.1, 0.0),
+        math.nextafter(0.1, math.inf),
+        0.2,
+        0.9,
+        0.0,
+        -0.0,
+        math.nextafter(0.0, 1.0),
+        math.nextafter(1.0, 0.0),
+        1.0,
+    ],
+)
+def test_published_report_gate_for_legacy_key_tracks_exact_fraction(identity_cli, fraction):
+    # The legacy key must appear exactly when the parsed fraction equals
+    # 0.1. Adjacent fractions can yield identical rounded estimates, so a
+    # rounded leakage value cannot decide which label to publish.
+    spelling = repr(fraction)
+    parsed = identity_cli.parse_args(["--holdout-fraction=" + spelling]).holdout_fraction
+    assert parsed == fraction
+    fields, estimate = _published_fields(identity_cli, parsed)
+    assert fields["expected_leakage_naive"] == estimate  # exact value retained
+    assert ("expected_leakage_naive_90_10" in fields) == (parsed == 0.1)
+    if abs(parsed - 0.1) == math.ulp(0.1):
+        _, tenth_estimate = _published_fields(identity_cli, 0.1)
+        # At two decimal places both neighbors look like a 90/10 split.
+        assert round(estimate, 2) == round(tenth_estimate, 2)
